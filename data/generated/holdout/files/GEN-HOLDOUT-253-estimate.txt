@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-253
+Vehicle: fictional model VC-03
+Damaged area: rear bumper
+Labour and parts detailed in appendix
+Estimate date: 2026-11-12

@@ -1,0 +1,5180 @@
+[
+  {
+    "claim_id": "GEN-HOLDOUT-001",
+    "policy_id": "POL-GEN-HOLDOUT-001",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5255,
+    "attachments": [
+      "files/GEN-HOLDOUT-001-estimate.txt",
+      "files/GEN-HOLDOUT-001-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-002",
+    "policy_id": "POL-GEN-HOLDOUT-002",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3243,
+    "attachments": [
+      "files/GEN-HOLDOUT-002-estimate.txt",
+      "files/GEN-HOLDOUT-002-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-003",
+    "policy_id": "POL-GEN-HOLDOUT-003",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 5199,
+    "attachments": [
+      "files/GEN-HOLDOUT-003-estimate.txt",
+      "files/GEN-HOLDOUT-003-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-004",
+    "policy_id": "POL-GEN-HOLDOUT-004",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3055,
+    "attachments": [
+      "files/GEN-HOLDOUT-004-estimate.txt",
+      "files/GEN-HOLDOUT-004-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-005",
+    "policy_id": "POL-GEN-HOLDOUT-005",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 929,
+    "attachments": [
+      "files/GEN-HOLDOUT-005-estimate.txt",
+      "files/GEN-HOLDOUT-005-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-006",
+    "policy_id": "POL-GEN-HOLDOUT-006",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2535,
+    "attachments": [
+      "files/GEN-HOLDOUT-006-estimate.txt",
+      "files/GEN-HOLDOUT-006-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-007",
+    "policy_id": "POL-GEN-HOLDOUT-007",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 5602,
+    "attachments": [
+      "files/GEN-HOLDOUT-007-estimate.txt",
+      "files/GEN-HOLDOUT-007-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-008",
+    "policy_id": "POL-GEN-HOLDOUT-008",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2033,
+    "attachments": [
+      "files/GEN-HOLDOUT-008-estimate.txt",
+      "files/GEN-HOLDOUT-008-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-009",
+    "policy_id": "POL-GEN-HOLDOUT-009",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 2604,
+    "attachments": [
+      "files/GEN-HOLDOUT-009-estimate.txt",
+      "files/GEN-HOLDOUT-009-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-010",
+    "policy_id": "POL-GEN-HOLDOUT-010",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3071,
+    "attachments": [
+      "files/GEN-HOLDOUT-010-estimate.txt",
+      "files/GEN-HOLDOUT-010-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-011",
+    "policy_id": "POL-GEN-HOLDOUT-011",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1346,
+    "attachments": [
+      "files/GEN-HOLDOUT-011-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-012",
+    "policy_id": "POL-GEN-HOLDOUT-012",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 925,
+    "attachments": [
+      "files/GEN-HOLDOUT-012-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-013",
+    "policy_id": "POL-GEN-HOLDOUT-013",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1110,
+    "attachments": [
+      "files/GEN-HOLDOUT-013-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-014",
+    "policy_id": "POL-GEN-HOLDOUT-014",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 4536,
+    "attachments": [
+      "files/GEN-HOLDOUT-014-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-015",
+    "policy_id": "POL-GEN-HOLDOUT-015",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1855,
+    "attachments": [
+      "files/GEN-HOLDOUT-015-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-016",
+    "policy_id": "POL-GEN-HOLDOUT-016",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 5436,
+    "attachments": [
+      "files/GEN-HOLDOUT-016-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-017",
+    "policy_id": "POL-GEN-HOLDOUT-017",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 5606,
+    "attachments": [
+      "files/GEN-HOLDOUT-017-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-018",
+    "policy_id": "POL-GEN-HOLDOUT-018",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4674,
+    "attachments": [
+      "files/GEN-HOLDOUT-018-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-019",
+    "policy_id": "POL-GEN-HOLDOUT-019",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1505,
+    "attachments": [
+      "files/GEN-HOLDOUT-019-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-020",
+    "policy_id": "POL-GEN-HOLDOUT-020",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 594,
+    "attachments": [
+      "files/GEN-HOLDOUT-020-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-021",
+    "policy_id": "POL-GEN-HOLDOUT-021",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 1752,
+    "attachments": [
+      "files/GEN-HOLDOUT-021-estimate.txt",
+      "files/GEN-HOLDOUT-021-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-022",
+    "policy_id": "POL-GEN-HOLDOUT-022",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 5540,
+    "attachments": [
+      "files/GEN-HOLDOUT-022-estimate.txt",
+      "files/GEN-HOLDOUT-022-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-023",
+    "policy_id": "POL-GEN-HOLDOUT-023",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 5759,
+    "attachments": [
+      "files/GEN-HOLDOUT-023-estimate.txt",
+      "files/GEN-HOLDOUT-023-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-024",
+    "policy_id": "POL-GEN-HOLDOUT-024",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 4331,
+    "attachments": [
+      "files/GEN-HOLDOUT-024-estimate.txt",
+      "files/GEN-HOLDOUT-024-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-025",
+    "policy_id": "POL-GEN-HOLDOUT-025",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 3220,
+    "attachments": [
+      "files/GEN-HOLDOUT-025-estimate.txt",
+      "files/GEN-HOLDOUT-025-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-026",
+    "policy_id": "POL-GEN-HOLDOUT-026",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 4405,
+    "attachments": [
+      "files/GEN-HOLDOUT-026-estimate.txt",
+      "files/GEN-HOLDOUT-026-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-027",
+    "policy_id": "POL-GEN-HOLDOUT-027",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4385,
+    "attachments": [
+      "files/GEN-HOLDOUT-027-estimate.txt",
+      "files/GEN-HOLDOUT-027-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-028",
+    "policy_id": "POL-GEN-HOLDOUT-028",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 4038,
+    "attachments": [
+      "files/GEN-HOLDOUT-028-estimate.txt",
+      "files/GEN-HOLDOUT-028-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-029",
+    "policy_id": "POL-GEN-HOLDOUT-029",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4464,
+    "attachments": [
+      "files/GEN-HOLDOUT-029-estimate.txt",
+      "files/GEN-HOLDOUT-029-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-030",
+    "policy_id": "POL-GEN-HOLDOUT-030",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 4819,
+    "attachments": [
+      "files/GEN-HOLDOUT-030-estimate.txt",
+      "files/GEN-HOLDOUT-030-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-031",
+    "policy_id": "POL-GEN-HOLDOUT-031",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "mechanical_failure",
+      "description": "Engine failure without a collision."
+    },
+    "estimated_amount_eur": 5263,
+    "attachments": [
+      "files/GEN-HOLDOUT-031-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-032",
+    "policy_id": "POL-GEN-HOLDOUT-032",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "mechanical_failure",
+      "description": "Engine failure without a collision."
+    },
+    "estimated_amount_eur": 2735,
+    "attachments": [
+      "files/GEN-HOLDOUT-032-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-033",
+    "policy_id": "POL-GEN-HOLDOUT-033",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sur autoroute, aucun choc."
+    },
+    "estimated_amount_eur": 4243,
+    "attachments": [
+      "files/GEN-HOLDOUT-033-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-034",
+    "policy_id": "POL-GEN-HOLDOUT-034",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 3751,
+    "attachments": [
+      "files/GEN-HOLDOUT-034-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-035",
+    "policy_id": "POL-GEN-HOLDOUT-035",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "mechanical_failure",
+      "description": "Engine failure without a collision."
+    },
+    "estimated_amount_eur": 2156,
+    "attachments": [
+      "files/GEN-HOLDOUT-035-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-036",
+    "policy_id": "POL-GEN-HOLDOUT-036",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sur autoroute, aucun choc."
+    },
+    "estimated_amount_eur": 2770,
+    "attachments": [
+      "files/GEN-HOLDOUT-036-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-037",
+    "policy_id": "POL-GEN-HOLDOUT-037",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 4388,
+    "attachments": [
+      "files/GEN-HOLDOUT-037-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-038",
+    "policy_id": "POL-GEN-HOLDOUT-038",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sur autoroute, aucun choc."
+    },
+    "estimated_amount_eur": 2003,
+    "attachments": [
+      "files/GEN-HOLDOUT-038-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-039",
+    "policy_id": "POL-GEN-HOLDOUT-039",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 2965,
+    "attachments": [
+      "files/GEN-HOLDOUT-039-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-040",
+    "policy_id": "POL-GEN-HOLDOUT-040",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 4389,
+    "attachments": [
+      "files/GEN-HOLDOUT-040-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-041",
+    "policy_id": "POL-GEN-HOLDOUT-041",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1490,
+    "attachments": [
+      "files/GEN-HOLDOUT-041-estimate.txt",
+      "files/GEN-HOLDOUT-041-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-042",
+    "policy_id": "POL-GEN-HOLDOUT-042",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3927,
+    "attachments": [
+      "files/GEN-HOLDOUT-042-estimate.txt",
+      "files/GEN-HOLDOUT-042-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-043",
+    "policy_id": "POL-GEN-HOLDOUT-043",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 4236,
+    "attachments": [
+      "files/GEN-HOLDOUT-043-estimate.txt",
+      "files/GEN-HOLDOUT-043-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-044",
+    "policy_id": "POL-GEN-HOLDOUT-044",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 1175,
+    "attachments": [
+      "files/GEN-HOLDOUT-044-estimate.txt",
+      "files/GEN-HOLDOUT-044-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-045",
+    "policy_id": "POL-GEN-HOLDOUT-045",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 3602,
+    "attachments": [
+      "files/GEN-HOLDOUT-045-estimate.txt",
+      "files/GEN-HOLDOUT-045-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-046",
+    "policy_id": "POL-GEN-HOLDOUT-046",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1740,
+    "attachments": [
+      "files/GEN-HOLDOUT-046-estimate.txt",
+      "files/GEN-HOLDOUT-046-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-047",
+    "policy_id": "POL-GEN-HOLDOUT-047",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1472,
+    "attachments": [
+      "files/GEN-HOLDOUT-047-estimate.txt",
+      "files/GEN-HOLDOUT-047-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-048",
+    "policy_id": "POL-GEN-HOLDOUT-048",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2746,
+    "attachments": [
+      "files/GEN-HOLDOUT-048-estimate.txt",
+      "files/GEN-HOLDOUT-048-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-049",
+    "policy_id": "POL-GEN-HOLDOUT-049",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3173,
+    "attachments": [
+      "files/GEN-HOLDOUT-049-estimate.txt",
+      "files/GEN-HOLDOUT-049-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-050",
+    "policy_id": "POL-GEN-HOLDOUT-050",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 1696,
+    "attachments": [
+      "files/GEN-HOLDOUT-050-estimate.txt",
+      "files/GEN-HOLDOUT-050-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-051",
+    "policy_id": "POL-GEN-HOLDOUT-051",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 14562,
+    "attachments": [
+      "files/GEN-HOLDOUT-051-estimate.txt",
+      "files/GEN-HOLDOUT-051-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-052",
+    "policy_id": "POL-GEN-HOLDOUT-052",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 6289,
+    "attachments": [
+      "files/GEN-HOLDOUT-052-estimate.txt",
+      "files/GEN-HOLDOUT-052-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-053",
+    "policy_id": "POL-GEN-HOLDOUT-053",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 11650,
+    "attachments": [
+      "files/GEN-HOLDOUT-053-estimate.txt",
+      "files/GEN-HOLDOUT-053-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-054",
+    "policy_id": "POL-GEN-HOLDOUT-054",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 9897,
+    "attachments": [
+      "files/GEN-HOLDOUT-054-estimate.txt",
+      "files/GEN-HOLDOUT-054-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-055",
+    "policy_id": "POL-GEN-HOLDOUT-055",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 20643,
+    "attachments": [
+      "files/GEN-HOLDOUT-055-estimate.txt",
+      "files/GEN-HOLDOUT-055-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-056",
+    "policy_id": "POL-GEN-HOLDOUT-056",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 22502,
+    "attachments": [
+      "files/GEN-HOLDOUT-056-estimate.txt",
+      "files/GEN-HOLDOUT-056-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-057",
+    "policy_id": "POL-GEN-HOLDOUT-057",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 3161,
+    "attachments": [
+      "files/GEN-HOLDOUT-057-estimate.txt",
+      "files/GEN-HOLDOUT-057-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-058",
+    "policy_id": "POL-GEN-HOLDOUT-058",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 21444,
+    "attachments": [
+      "files/GEN-HOLDOUT-058-estimate.txt",
+      "files/GEN-HOLDOUT-058-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-059",
+    "policy_id": "POL-GEN-HOLDOUT-059",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 15440,
+    "attachments": [
+      "files/GEN-HOLDOUT-059-estimate.txt",
+      "files/GEN-HOLDOUT-059-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-060",
+    "policy_id": "POL-GEN-HOLDOUT-060",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 12903,
+    "attachments": [
+      "files/GEN-HOLDOUT-060-estimate.txt",
+      "files/GEN-HOLDOUT-060-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-061",
+    "policy_id": "POL-GEN-HOLDOUT-061",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 124,
+    "attachments": [
+      "files/GEN-HOLDOUT-061-estimate.txt",
+      "files/GEN-HOLDOUT-061-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-062",
+    "policy_id": "POL-GEN-HOLDOUT-062",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 97,
+    "attachments": [
+      "files/GEN-HOLDOUT-062-estimate.txt",
+      "files/GEN-HOLDOUT-062-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-063",
+    "policy_id": "POL-GEN-HOLDOUT-063",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 126,
+    "attachments": [
+      "files/GEN-HOLDOUT-063-estimate.txt",
+      "files/GEN-HOLDOUT-063-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-064",
+    "policy_id": "POL-GEN-HOLDOUT-064",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 121,
+    "attachments": [
+      "files/GEN-HOLDOUT-064-estimate.txt",
+      "files/GEN-HOLDOUT-064-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-065",
+    "policy_id": "POL-GEN-HOLDOUT-065",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 130,
+    "attachments": [
+      "files/GEN-HOLDOUT-065-estimate.txt",
+      "files/GEN-HOLDOUT-065-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-066",
+    "policy_id": "POL-GEN-HOLDOUT-066",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 108,
+    "attachments": [
+      "files/GEN-HOLDOUT-066-estimate.txt",
+      "files/GEN-HOLDOUT-066-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-067",
+    "policy_id": "POL-GEN-HOLDOUT-067",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 118,
+    "attachments": [
+      "files/GEN-HOLDOUT-067-estimate.txt",
+      "files/GEN-HOLDOUT-067-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-068",
+    "policy_id": "POL-GEN-HOLDOUT-068",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 118,
+    "attachments": [
+      "files/GEN-HOLDOUT-068-estimate.txt",
+      "files/GEN-HOLDOUT-068-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-069",
+    "policy_id": "POL-GEN-HOLDOUT-069",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 120,
+    "attachments": [
+      "files/GEN-HOLDOUT-069-estimate.txt",
+      "files/GEN-HOLDOUT-069-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-070",
+    "policy_id": "POL-GEN-HOLDOUT-070",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 138,
+    "attachments": [
+      "files/GEN-HOLDOUT-070-estimate.txt",
+      "files/GEN-HOLDOUT-070-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-071",
+    "policy_id": "POL-GEN-HOLDOUT-071",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2854,
+    "attachments": [
+      "files/GEN-HOLDOUT-071-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-072",
+    "policy_id": "POL-GEN-HOLDOUT-072",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 2723,
+    "attachments": [
+      "files/GEN-HOLDOUT-072-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-073",
+    "policy_id": "POL-GEN-HOLDOUT-073",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 6006,
+    "attachments": [
+      "files/GEN-HOLDOUT-073-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-074",
+    "policy_id": "POL-GEN-HOLDOUT-074",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 4285,
+    "attachments": [
+      "files/GEN-HOLDOUT-074-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-075",
+    "policy_id": "POL-GEN-HOLDOUT-075",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 2083,
+    "attachments": [
+      "files/GEN-HOLDOUT-075-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-076",
+    "policy_id": "POL-GEN-HOLDOUT-076",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 1891,
+    "attachments": [
+      "files/GEN-HOLDOUT-076-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-077",
+    "policy_id": "POL-GEN-HOLDOUT-077",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 3987,
+    "attachments": [
+      "files/GEN-HOLDOUT-077-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-078",
+    "policy_id": "POL-GEN-HOLDOUT-078",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 968,
+    "attachments": [
+      "files/GEN-HOLDOUT-078-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-079",
+    "policy_id": "POL-GEN-HOLDOUT-079",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 2929,
+    "attachments": [
+      "files/GEN-HOLDOUT-079-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-080",
+    "policy_id": "POL-GEN-HOLDOUT-080",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3822,
+    "attachments": [
+      "files/GEN-HOLDOUT-080-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-081",
+    "policy_id": "POL-GEN-HOLDOUT-081",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 6238,
+    "attachments": [
+      "files/GEN-HOLDOUT-081-estimate.txt",
+      "files/GEN-HOLDOUT-081-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-082",
+    "policy_id": "POL-GEN-HOLDOUT-082",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 6647,
+    "attachments": [
+      "files/GEN-HOLDOUT-082-estimate.txt",
+      "files/GEN-HOLDOUT-082-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-083",
+    "policy_id": "POL-GEN-HOLDOUT-083",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 20002,
+    "attachments": [
+      "files/GEN-HOLDOUT-083-estimate.txt",
+      "files/GEN-HOLDOUT-083-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-084",
+    "policy_id": "POL-GEN-HOLDOUT-084",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 10784,
+    "attachments": [
+      "files/GEN-HOLDOUT-084-estimate.txt",
+      "files/GEN-HOLDOUT-084-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-085",
+    "policy_id": "POL-GEN-HOLDOUT-085",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5273,
+    "attachments": [
+      "files/GEN-HOLDOUT-085-estimate.txt",
+      "files/GEN-HOLDOUT-085-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-086",
+    "policy_id": "POL-GEN-HOLDOUT-086",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 8175,
+    "attachments": [
+      "files/GEN-HOLDOUT-086-estimate.txt",
+      "files/GEN-HOLDOUT-086-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-087",
+    "policy_id": "POL-GEN-HOLDOUT-087",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 14715,
+    "attachments": [
+      "files/GEN-HOLDOUT-087-estimate.txt",
+      "files/GEN-HOLDOUT-087-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-088",
+    "policy_id": "POL-GEN-HOLDOUT-088",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 4342,
+    "attachments": [
+      "files/GEN-HOLDOUT-088-estimate.txt",
+      "files/GEN-HOLDOUT-088-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-089",
+    "policy_id": "POL-GEN-HOLDOUT-089",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 13021,
+    "attachments": [
+      "files/GEN-HOLDOUT-089-estimate.txt",
+      "files/GEN-HOLDOUT-089-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-090",
+    "policy_id": "POL-GEN-HOLDOUT-090",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 7001,
+    "attachments": [
+      "files/GEN-HOLDOUT-090-estimate.txt",
+      "files/GEN-HOLDOUT-090-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-091",
+    "policy_id": "POL-GEN-HOLDOUT-091",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 2296,
+    "attachments": [
+      "files/GEN-HOLDOUT-091-estimate.txt",
+      "files/GEN-HOLDOUT-091-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-092",
+    "policy_id": "POL-GEN-HOLDOUT-092",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 5288,
+    "attachments": [
+      "files/GEN-HOLDOUT-092-estimate.txt",
+      "files/GEN-HOLDOUT-092-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-093",
+    "policy_id": "POL-GEN-HOLDOUT-093",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5337,
+    "attachments": [
+      "files/GEN-HOLDOUT-093-estimate.txt",
+      "files/GEN-HOLDOUT-093-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-094",
+    "policy_id": "POL-GEN-HOLDOUT-094",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 4736,
+    "attachments": [
+      "files/GEN-HOLDOUT-094-estimate.txt",
+      "files/GEN-HOLDOUT-094-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-095",
+    "policy_id": "POL-GEN-HOLDOUT-095",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5720,
+    "attachments": [
+      "files/GEN-HOLDOUT-095-estimate.txt",
+      "files/GEN-HOLDOUT-095-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-096",
+    "policy_id": "POL-GEN-HOLDOUT-096",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4761,
+    "attachments": [
+      "files/GEN-HOLDOUT-096-estimate.txt",
+      "files/GEN-HOLDOUT-096-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-097",
+    "policy_id": "POL-GEN-HOLDOUT-097",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3000,
+    "attachments": [
+      "files/GEN-HOLDOUT-097-estimate.txt",
+      "files/GEN-HOLDOUT-097-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-098",
+    "policy_id": "POL-GEN-HOLDOUT-098",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3683,
+    "attachments": [
+      "files/GEN-HOLDOUT-098-estimate.txt",
+      "files/GEN-HOLDOUT-098-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-099",
+    "policy_id": "POL-GEN-HOLDOUT-099",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2560,
+    "attachments": [
+      "files/GEN-HOLDOUT-099-estimate.txt",
+      "files/GEN-HOLDOUT-099-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-100",
+    "policy_id": "POL-GEN-HOLDOUT-100",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3225,
+    "attachments": [
+      "files/GEN-HOLDOUT-100-estimate.txt",
+      "files/GEN-HOLDOUT-100-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-101",
+    "policy_id": "POL-GEN-HOLDOUT-101",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 4588,
+    "attachments": [
+      "files/GEN-HOLDOUT-101-estimate.pdf",
+      "files/GEN-HOLDOUT-101-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-102",
+    "policy_id": "POL-GEN-HOLDOUT-102",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2202,
+    "attachments": [
+      "files/GEN-HOLDOUT-102-estimate.pdf",
+      "files/GEN-HOLDOUT-102-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-103",
+    "policy_id": "POL-GEN-HOLDOUT-103",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 5247,
+    "attachments": [
+      "files/GEN-HOLDOUT-103-estimate.pdf",
+      "files/GEN-HOLDOUT-103-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-104",
+    "policy_id": "POL-GEN-HOLDOUT-104",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4062,
+    "attachments": [
+      "files/GEN-HOLDOUT-104-estimate.pdf",
+      "files/GEN-HOLDOUT-104-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-105",
+    "policy_id": "POL-GEN-HOLDOUT-105",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3676,
+    "attachments": [
+      "files/GEN-HOLDOUT-105-estimate.pdf",
+      "files/GEN-HOLDOUT-105-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-106",
+    "policy_id": "POL-GEN-HOLDOUT-106",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1582,
+    "attachments": [
+      "files/GEN-HOLDOUT-106-estimate.pdf",
+      "files/GEN-HOLDOUT-106-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-107",
+    "policy_id": "POL-GEN-HOLDOUT-107",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 2477,
+    "attachments": [
+      "files/GEN-HOLDOUT-107-estimate.pdf",
+      "files/GEN-HOLDOUT-107-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-108",
+    "policy_id": "POL-GEN-HOLDOUT-108",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 3220,
+    "attachments": [
+      "files/GEN-HOLDOUT-108-estimate.pdf",
+      "files/GEN-HOLDOUT-108-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-109",
+    "policy_id": "POL-GEN-HOLDOUT-109",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 701,
+    "attachments": [
+      "files/GEN-HOLDOUT-109-estimate.pdf",
+      "files/GEN-HOLDOUT-109-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-110",
+    "policy_id": "POL-GEN-HOLDOUT-110",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 6109,
+    "attachments": [
+      "files/GEN-HOLDOUT-110-estimate.pdf",
+      "files/GEN-HOLDOUT-110-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-111",
+    "policy_id": "POL-GEN-HOLDOUT-111",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 5981,
+    "attachments": [
+      "files/GEN-HOLDOUT-111-estimate.txt",
+      "files/GEN-HOLDOUT-111-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-112",
+    "policy_id": "POL-GEN-HOLDOUT-112",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4014,
+    "attachments": [
+      "files/GEN-HOLDOUT-112-estimate.txt",
+      "files/GEN-HOLDOUT-112-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-113",
+    "policy_id": "POL-GEN-HOLDOUT-113",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1774,
+    "attachments": [
+      "files/GEN-HOLDOUT-113-estimate.txt",
+      "files/GEN-HOLDOUT-113-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-114",
+    "policy_id": "POL-GEN-HOLDOUT-114",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 6017,
+    "attachments": [
+      "files/GEN-HOLDOUT-114-estimate.txt",
+      "files/GEN-HOLDOUT-114-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-115",
+    "policy_id": "POL-GEN-HOLDOUT-115",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1535,
+    "attachments": [
+      "files/GEN-HOLDOUT-115-estimate.txt",
+      "files/GEN-HOLDOUT-115-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-116",
+    "policy_id": "POL-GEN-HOLDOUT-116",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2668,
+    "attachments": [
+      "files/GEN-HOLDOUT-116-estimate.txt",
+      "files/GEN-HOLDOUT-116-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-117",
+    "policy_id": "POL-GEN-HOLDOUT-117",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1272,
+    "attachments": [
+      "files/GEN-HOLDOUT-117-estimate.txt",
+      "files/GEN-HOLDOUT-117-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-118",
+    "policy_id": "POL-GEN-HOLDOUT-118",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3671,
+    "attachments": [
+      "files/GEN-HOLDOUT-118-estimate.txt",
+      "files/GEN-HOLDOUT-118-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-119",
+    "policy_id": "POL-GEN-HOLDOUT-119",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2100,
+    "attachments": [
+      "files/GEN-HOLDOUT-119-estimate.txt",
+      "files/GEN-HOLDOUT-119-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-120",
+    "policy_id": "POL-GEN-HOLDOUT-120",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3499,
+    "attachments": [
+      "files/GEN-HOLDOUT-120-estimate.txt",
+      "files/GEN-HOLDOUT-120-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-121",
+    "policy_id": "POL-GEN-HOLDOUT-121",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 4823,
+    "attachments": [
+      "files/GEN-HOLDOUT-121-estimate.txt",
+      "files/GEN-HOLDOUT-121-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-122",
+    "policy_id": "POL-GEN-HOLDOUT-122",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 950,
+    "attachments": [
+      "files/GEN-HOLDOUT-122-estimate.txt",
+      "files/GEN-HOLDOUT-122-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-123",
+    "policy_id": "POL-GEN-HOLDOUT-123",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 6267,
+    "attachments": [
+      "files/GEN-HOLDOUT-123-estimate.txt",
+      "files/GEN-HOLDOUT-123-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-124",
+    "policy_id": "POL-GEN-HOLDOUT-124",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4839,
+    "attachments": [
+      "files/GEN-HOLDOUT-124-estimate.txt",
+      "files/GEN-HOLDOUT-124-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-125",
+    "policy_id": "POL-GEN-HOLDOUT-125",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1616,
+    "attachments": [
+      "files/GEN-HOLDOUT-125-estimate.txt",
+      "files/GEN-HOLDOUT-125-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-126",
+    "policy_id": "POL-GEN-HOLDOUT-126",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 2883,
+    "attachments": [
+      "files/GEN-HOLDOUT-126-estimate.txt",
+      "files/GEN-HOLDOUT-126-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-127",
+    "policy_id": "POL-GEN-HOLDOUT-127",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3733,
+    "attachments": [
+      "files/GEN-HOLDOUT-127-estimate.txt",
+      "files/GEN-HOLDOUT-127-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-128",
+    "policy_id": "POL-GEN-HOLDOUT-128",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 3848,
+    "attachments": [
+      "files/GEN-HOLDOUT-128-estimate.txt",
+      "files/GEN-HOLDOUT-128-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-129",
+    "policy_id": "POL-GEN-HOLDOUT-129",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 6045,
+    "attachments": [
+      "files/GEN-HOLDOUT-129-estimate.txt",
+      "files/GEN-HOLDOUT-129-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-130",
+    "policy_id": "POL-GEN-HOLDOUT-130",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3852,
+    "attachments": [
+      "files/GEN-HOLDOUT-130-estimate.txt",
+      "files/GEN-HOLDOUT-130-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-131",
+    "policy_id": "POL-GEN-HOLDOUT-131",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 5875,
+    "attachments": [
+      "files/GEN-HOLDOUT-131-estimate.txt",
+      "files/GEN-HOLDOUT-131-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-132",
+    "policy_id": "POL-GEN-HOLDOUT-132",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 4160,
+    "attachments": [
+      "files/GEN-HOLDOUT-132-estimate.txt",
+      "files/GEN-HOLDOUT-132-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-133",
+    "policy_id": "POL-GEN-HOLDOUT-133",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 833,
+    "attachments": [
+      "files/GEN-HOLDOUT-133-estimate.txt",
+      "files/GEN-HOLDOUT-133-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-134",
+    "policy_id": "POL-GEN-HOLDOUT-134",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 1921,
+    "attachments": [
+      "files/GEN-HOLDOUT-134-estimate.txt",
+      "files/GEN-HOLDOUT-134-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-135",
+    "policy_id": "POL-GEN-HOLDOUT-135",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 4798,
+    "attachments": [
+      "files/GEN-HOLDOUT-135-estimate.txt",
+      "files/GEN-HOLDOUT-135-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-136",
+    "policy_id": "POL-GEN-HOLDOUT-136",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 6166,
+    "attachments": [
+      "files/GEN-HOLDOUT-136-estimate.txt",
+      "files/GEN-HOLDOUT-136-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-137",
+    "policy_id": "POL-GEN-HOLDOUT-137",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 5568,
+    "attachments": [
+      "files/GEN-HOLDOUT-137-estimate.txt",
+      "files/GEN-HOLDOUT-137-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-138",
+    "policy_id": "POL-GEN-HOLDOUT-138",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 3601,
+    "attachments": [
+      "files/GEN-HOLDOUT-138-estimate.txt",
+      "files/GEN-HOLDOUT-138-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-139",
+    "policy_id": "POL-GEN-HOLDOUT-139",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 2850,
+    "attachments": [
+      "files/GEN-HOLDOUT-139-estimate.txt",
+      "files/GEN-HOLDOUT-139-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-140",
+    "policy_id": "POL-GEN-HOLDOUT-140",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 1611,
+    "attachments": [
+      "files/GEN-HOLDOUT-140-estimate.txt",
+      "files/GEN-HOLDOUT-140-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-141",
+    "policy_id": "POL-GEN-HOLDOUT-141",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 4440,
+    "attachments": [
+      "files/GEN-HOLDOUT-141-estimate.txt",
+      "files/GEN-HOLDOUT-141-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-142",
+    "policy_id": "POL-GEN-HOLDOUT-142",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 4476,
+    "attachments": [
+      "files/GEN-HOLDOUT-142-estimate.txt",
+      "files/GEN-HOLDOUT-142-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-143",
+    "policy_id": "POL-GEN-HOLDOUT-143",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 4471,
+    "attachments": [
+      "files/GEN-HOLDOUT-143-estimate.txt",
+      "files/GEN-HOLDOUT-143-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-144",
+    "policy_id": "POL-GEN-HOLDOUT-144",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 1948,
+    "attachments": [
+      "files/GEN-HOLDOUT-144-estimate.txt",
+      "files/GEN-HOLDOUT-144-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-145",
+    "policy_id": "POL-GEN-HOLDOUT-145",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 1296,
+    "attachments": [
+      "files/GEN-HOLDOUT-145-estimate.txt",
+      "files/GEN-HOLDOUT-145-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-146",
+    "policy_id": "POL-GEN-HOLDOUT-146",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 5151,
+    "attachments": [
+      "files/GEN-HOLDOUT-146-estimate.txt",
+      "files/GEN-HOLDOUT-146-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-147",
+    "policy_id": "POL-GEN-HOLDOUT-147",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 2602,
+    "attachments": [
+      "files/GEN-HOLDOUT-147-estimate.txt",
+      "files/GEN-HOLDOUT-147-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-148",
+    "policy_id": "POL-GEN-HOLDOUT-148",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 3961,
+    "attachments": [
+      "files/GEN-HOLDOUT-148-estimate.txt",
+      "files/GEN-HOLDOUT-148-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-149",
+    "policy_id": "POL-GEN-HOLDOUT-149",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 2395,
+    "attachments": [
+      "files/GEN-HOLDOUT-149-estimate.txt",
+      "files/GEN-HOLDOUT-149-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-150",
+    "policy_id": "POL-GEN-HOLDOUT-150",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 5190,
+    "attachments": [
+      "files/GEN-HOLDOUT-150-estimate.txt",
+      "files/GEN-HOLDOUT-150-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-151",
+    "policy_id": "POL-GEN-HOLDOUT-151",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 4976,
+    "attachments": [
+      "files/GEN-HOLDOUT-151-estimate.pdf",
+      "files/GEN-HOLDOUT-151-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-152",
+    "policy_id": "POL-GEN-HOLDOUT-152",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2499,
+    "attachments": [
+      "files/GEN-HOLDOUT-152-estimate.pdf",
+      "files/GEN-HOLDOUT-152-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-153",
+    "policy_id": "POL-GEN-HOLDOUT-153",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 5626,
+    "attachments": [
+      "files/GEN-HOLDOUT-153-estimate.pdf",
+      "files/GEN-HOLDOUT-153-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-154",
+    "policy_id": "POL-GEN-HOLDOUT-154",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 674,
+    "attachments": [
+      "files/GEN-HOLDOUT-154-estimate.pdf",
+      "files/GEN-HOLDOUT-154-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-155",
+    "policy_id": "POL-GEN-HOLDOUT-155",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4113,
+    "attachments": [
+      "files/GEN-HOLDOUT-155-estimate.pdf",
+      "files/GEN-HOLDOUT-155-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-156",
+    "policy_id": "POL-GEN-HOLDOUT-156",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 1188,
+    "attachments": [
+      "files/GEN-HOLDOUT-156-estimate.pdf",
+      "files/GEN-HOLDOUT-156-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-157",
+    "policy_id": "POL-GEN-HOLDOUT-157",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 3165,
+    "attachments": [
+      "files/GEN-HOLDOUT-157-estimate.pdf",
+      "files/GEN-HOLDOUT-157-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-158",
+    "policy_id": "POL-GEN-HOLDOUT-158",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3658,
+    "attachments": [
+      "files/GEN-HOLDOUT-158-estimate.pdf",
+      "files/GEN-HOLDOUT-158-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-159",
+    "policy_id": "POL-GEN-HOLDOUT-159",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2033,
+    "attachments": [
+      "files/GEN-HOLDOUT-159-estimate.pdf",
+      "files/GEN-HOLDOUT-159-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-160",
+    "policy_id": "POL-GEN-HOLDOUT-160",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3505,
+    "attachments": [
+      "files/GEN-HOLDOUT-160-estimate.pdf",
+      "files/GEN-HOLDOUT-160-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-161",
+    "policy_id": "POL-GEN-HOLDOUT-161",
+    "incident": {
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 4425,
+    "attachments": [
+      "files/GEN-HOLDOUT-161-estimate.txt",
+      "files/GEN-HOLDOUT-161-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-162",
+    "policy_id": "POL-GEN-HOLDOUT-162",
+    "incident": {
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 4261,
+    "attachments": [
+      "files/GEN-HOLDOUT-162-estimate.txt",
+      "files/GEN-HOLDOUT-162-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-163",
+    "policy_id": "POL-DOES-NOT-EXIST",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4811,
+    "attachments": [
+      "files/GEN-HOLDOUT-163-estimate.txt",
+      "files/GEN-HOLDOUT-163-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-164",
+    "policy_id": "POL-GEN-HOLDOUT-164",
+    "incident": {
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4437,
+    "attachments": [
+      "files/GEN-HOLDOUT-164-estimate.txt",
+      "files/GEN-HOLDOUT-164-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-165",
+    "policy_id": "POL-DOES-NOT-EXIST",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 4030,
+    "attachments": [
+      "files/GEN-HOLDOUT-165-estimate.txt",
+      "files/GEN-HOLDOUT-165-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-166",
+    "policy_id": "POL-GEN-HOLDOUT-166",
+    "incident": {
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1334,
+    "attachments": [
+      "files/GEN-HOLDOUT-166-estimate.txt",
+      "files/GEN-HOLDOUT-166-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-167",
+    "policy_id": "POL-DOES-NOT-EXIST",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 2210,
+    "attachments": [
+      "files/GEN-HOLDOUT-167-estimate.txt",
+      "files/GEN-HOLDOUT-167-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-168",
+    "policy_id": "POL-GEN-HOLDOUT-168",
+    "incident": {
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 5154,
+    "attachments": [
+      "files/GEN-HOLDOUT-168-estimate.txt",
+      "files/GEN-HOLDOUT-168-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-169",
+    "policy_id": "POL-GEN-HOLDOUT-169",
+    "incident": {
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 3268,
+    "attachments": [
+      "files/GEN-HOLDOUT-169-estimate.txt",
+      "files/GEN-HOLDOUT-169-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-170",
+    "policy_id": "POL-DOES-NOT-EXIST",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5418,
+    "attachments": [
+      "files/GEN-HOLDOUT-170-estimate.txt",
+      "files/GEN-HOLDOUT-170-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-171",
+    "policy_id": "POL-GEN-HOLDOUT-171",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 6348,
+    "attachments": [
+      "files/GEN-HOLDOUT-171-estimate.txt",
+      "files/GEN-HOLDOUT-171-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-172",
+    "policy_id": "POL-GEN-HOLDOUT-172",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1679,
+    "attachments": [
+      "files/GEN-HOLDOUT-172-estimate.txt",
+      "files/GEN-HOLDOUT-172-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-173",
+    "policy_id": "POL-GEN-HOLDOUT-173",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 2280,
+    "attachments": [
+      "files/GEN-HOLDOUT-173-estimate.txt",
+      "files/GEN-HOLDOUT-173-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-174",
+    "policy_id": "POL-GEN-HOLDOUT-174",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 2273,
+    "attachments": [
+      "files/GEN-HOLDOUT-174-estimate.txt",
+      "files/GEN-HOLDOUT-174-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-175",
+    "policy_id": "POL-GEN-HOLDOUT-175",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1529,
+    "attachments": [
+      "files/GEN-HOLDOUT-175-estimate.txt",
+      "files/GEN-HOLDOUT-175-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-176",
+    "policy_id": "POL-GEN-HOLDOUT-176",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1091,
+    "attachments": [
+      "files/GEN-HOLDOUT-176-estimate.txt",
+      "files/GEN-HOLDOUT-176-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-177",
+    "policy_id": "POL-GEN-HOLDOUT-177",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1583,
+    "attachments": [
+      "files/GEN-HOLDOUT-177-estimate.txt",
+      "files/GEN-HOLDOUT-177-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-178",
+    "policy_id": "POL-GEN-HOLDOUT-178",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1408,
+    "attachments": [
+      "files/GEN-HOLDOUT-178-estimate.txt",
+      "files/GEN-HOLDOUT-178-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-179",
+    "policy_id": "POL-GEN-HOLDOUT-179",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 3345,
+    "attachments": [
+      "files/GEN-HOLDOUT-179-estimate.txt",
+      "files/GEN-HOLDOUT-179-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-180",
+    "policy_id": "POL-GEN-HOLDOUT-180",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 2636,
+    "attachments": [
+      "files/GEN-HOLDOUT-180-estimate.txt",
+      "files/GEN-HOLDOUT-180-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-181",
+    "policy_id": "POL-GEN-HOLDOUT-181",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 4555,
+    "attachments": [
+      "files/GEN-HOLDOUT-181-estimate.txt",
+      "files/GEN-HOLDOUT-181-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-182",
+    "policy_id": "POL-GEN-HOLDOUT-182",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2499,
+    "attachments": [
+      "files/GEN-HOLDOUT-182-estimate.txt",
+      "files/GEN-HOLDOUT-182-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-183",
+    "policy_id": "POL-GEN-HOLDOUT-183",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 4935,
+    "attachments": [
+      "files/GEN-HOLDOUT-183-estimate.txt",
+      "files/GEN-HOLDOUT-183-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-184",
+    "policy_id": "POL-GEN-HOLDOUT-184",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 4688,
+    "attachments": [
+      "files/GEN-HOLDOUT-184-estimate.txt",
+      "files/GEN-HOLDOUT-184-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-185",
+    "policy_id": "POL-GEN-HOLDOUT-185",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 2774,
+    "attachments": [
+      "files/GEN-HOLDOUT-185-estimate.txt",
+      "files/GEN-HOLDOUT-185-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-186",
+    "policy_id": "POL-GEN-HOLDOUT-186",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 2646,
+    "attachments": [
+      "files/GEN-HOLDOUT-186-estimate.txt",
+      "files/GEN-HOLDOUT-186-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-187",
+    "policy_id": "POL-GEN-HOLDOUT-187",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5729,
+    "attachments": [
+      "files/GEN-HOLDOUT-187-estimate.txt",
+      "files/GEN-HOLDOUT-187-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-188",
+    "policy_id": "POL-GEN-HOLDOUT-188",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4574,
+    "attachments": [
+      "files/GEN-HOLDOUT-188-estimate.txt",
+      "files/GEN-HOLDOUT-188-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-189",
+    "policy_id": "POL-GEN-HOLDOUT-189",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 3604,
+    "attachments": [
+      "files/GEN-HOLDOUT-189-estimate.txt",
+      "files/GEN-HOLDOUT-189-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-190",
+    "policy_id": "POL-GEN-HOLDOUT-190",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3586,
+    "attachments": [
+      "files/GEN-HOLDOUT-190-estimate.txt",
+      "files/GEN-HOLDOUT-190-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-191",
+    "policy_id": "POL-GEN-HOLDOUT-191",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4125,
+    "attachments": [
+      "files/GEN-HOLDOUT-191-estimate.txt",
+      "files/GEN-HOLDOUT-191-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-192",
+    "policy_id": "POL-GEN-HOLDOUT-192",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2661,
+    "attachments": [
+      "files/GEN-HOLDOUT-192-estimate.txt",
+      "files/GEN-HOLDOUT-192-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-193",
+    "policy_id": "POL-GEN-HOLDOUT-193",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 655,
+    "attachments": [
+      "files/GEN-HOLDOUT-193-estimate.txt",
+      "files/GEN-HOLDOUT-193-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-194",
+    "policy_id": "POL-GEN-HOLDOUT-194",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 2863,
+    "attachments": [
+      "files/GEN-HOLDOUT-194-estimate.txt",
+      "files/GEN-HOLDOUT-194-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-195",
+    "policy_id": "POL-GEN-HOLDOUT-195",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 4716,
+    "attachments": [
+      "files/GEN-HOLDOUT-195-estimate.txt",
+      "files/GEN-HOLDOUT-195-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-196",
+    "policy_id": "POL-GEN-HOLDOUT-196",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3139,
+    "attachments": [
+      "files/GEN-HOLDOUT-196-estimate.txt",
+      "files/GEN-HOLDOUT-196-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-197",
+    "policy_id": "POL-GEN-HOLDOUT-197",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2651,
+    "attachments": [
+      "files/GEN-HOLDOUT-197-estimate.txt",
+      "files/GEN-HOLDOUT-197-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-198",
+    "policy_id": "POL-GEN-HOLDOUT-198",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3823,
+    "attachments": [
+      "files/GEN-HOLDOUT-198-estimate.txt",
+      "files/GEN-HOLDOUT-198-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-199",
+    "policy_id": "POL-GEN-HOLDOUT-199",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 5993,
+    "attachments": [
+      "files/GEN-HOLDOUT-199-estimate.txt",
+      "files/GEN-HOLDOUT-199-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-200",
+    "policy_id": "POL-GEN-HOLDOUT-200",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3953,
+    "attachments": [
+      "files/GEN-HOLDOUT-200-estimate.txt",
+      "files/GEN-HOLDOUT-200-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-201",
+    "policy_id": "POL-GEN-HOLDOUT-201",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 1719,
+    "attachments": [
+      "files/GEN-HOLDOUT-201-estimate.txt",
+      "files/GEN-HOLDOUT-201-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-202",
+    "policy_id": "POL-GEN-HOLDOUT-202",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 5096,
+    "attachments": [
+      "files/GEN-HOLDOUT-202-estimate.txt",
+      "files/GEN-HOLDOUT-202-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-203",
+    "policy_id": "POL-GEN-HOLDOUT-203",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5009,
+    "attachments": [
+      "files/GEN-HOLDOUT-203-estimate.txt",
+      "files/GEN-HOLDOUT-203-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-204",
+    "policy_id": "POL-GEN-HOLDOUT-204",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 688,
+    "attachments": [
+      "files/GEN-HOLDOUT-204-estimate.txt",
+      "files/GEN-HOLDOUT-204-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-205",
+    "policy_id": "POL-GEN-HOLDOUT-205",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5731,
+    "attachments": [
+      "files/GEN-HOLDOUT-205-estimate.txt",
+      "files/GEN-HOLDOUT-205-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-206",
+    "policy_id": "POL-GEN-HOLDOUT-206",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 4747,
+    "attachments": [
+      "files/GEN-HOLDOUT-206-estimate.txt",
+      "files/GEN-HOLDOUT-206-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-207",
+    "policy_id": "POL-GEN-HOLDOUT-207",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3371,
+    "attachments": [
+      "files/GEN-HOLDOUT-207-estimate.txt",
+      "files/GEN-HOLDOUT-207-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-208",
+    "policy_id": "POL-GEN-HOLDOUT-208",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 5973,
+    "attachments": [
+      "files/GEN-HOLDOUT-208-estimate.txt",
+      "files/GEN-HOLDOUT-208-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-209",
+    "policy_id": "POL-GEN-HOLDOUT-209",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1928,
+    "attachments": [
+      "files/GEN-HOLDOUT-209-estimate.txt",
+      "files/GEN-HOLDOUT-209-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-210",
+    "policy_id": "POL-GEN-HOLDOUT-210",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 3430,
+    "attachments": [
+      "files/GEN-HOLDOUT-210-estimate.txt",
+      "files/GEN-HOLDOUT-210-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-211",
+    "policy_id": "POL-GEN-HOLDOUT-211",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 6431,
+    "attachments": [
+      "files/GEN-HOLDOUT-211-estimate.txt",
+      "files/GEN-HOLDOUT-211-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-212",
+    "policy_id": "POL-GEN-HOLDOUT-212",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 6922,
+    "attachments": [
+      "files/GEN-HOLDOUT-212-estimate.txt",
+      "files/GEN-HOLDOUT-212-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-213",
+    "policy_id": "POL-GEN-HOLDOUT-213",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 6715,
+    "attachments": [
+      "files/GEN-HOLDOUT-213-estimate.txt",
+      "files/GEN-HOLDOUT-213-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-214",
+    "policy_id": "POL-GEN-HOLDOUT-214",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 2818,
+    "attachments": [
+      "files/GEN-HOLDOUT-214-estimate.txt",
+      "files/GEN-HOLDOUT-214-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-215",
+    "policy_id": "POL-GEN-HOLDOUT-215",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4588,
+    "attachments": [
+      "files/GEN-HOLDOUT-215-estimate.txt",
+      "files/GEN-HOLDOUT-215-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-216",
+    "policy_id": "POL-GEN-HOLDOUT-216",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 3444,
+    "attachments": [
+      "files/GEN-HOLDOUT-216-estimate.txt",
+      "files/GEN-HOLDOUT-216-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-217",
+    "policy_id": "POL-GEN-HOLDOUT-217",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 2354,
+    "attachments": [
+      "files/GEN-HOLDOUT-217-estimate.txt",
+      "files/GEN-HOLDOUT-217-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-218",
+    "policy_id": "POL-GEN-HOLDOUT-218",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3695,
+    "attachments": [
+      "files/GEN-HOLDOUT-218-estimate.txt",
+      "files/GEN-HOLDOUT-218-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-219",
+    "policy_id": "POL-GEN-HOLDOUT-219",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3752,
+    "attachments": [
+      "files/GEN-HOLDOUT-219-estimate.txt",
+      "files/GEN-HOLDOUT-219-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-220",
+    "policy_id": "POL-GEN-HOLDOUT-220",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 5336,
+    "attachments": [
+      "files/GEN-HOLDOUT-220-estimate.txt",
+      "files/GEN-HOLDOUT-220-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-221",
+    "policy_id": "POL-GEN-HOLDOUT-221",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 5260,
+    "attachments": [
+      "files/GEN-HOLDOUT-221-estimate.txt",
+      "files/GEN-HOLDOUT-221-photo-rear.svg",
+      "files/GEN-HOLDOUT-221-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-222",
+    "policy_id": "POL-GEN-HOLDOUT-222",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 5627,
+    "attachments": [
+      "files/GEN-HOLDOUT-222-estimate.txt",
+      "files/GEN-HOLDOUT-222-photo-front.svg",
+      "files/GEN-HOLDOUT-222-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-223",
+    "policy_id": "POL-GEN-HOLDOUT-223",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3946,
+    "attachments": [
+      "files/GEN-HOLDOUT-223-estimate.txt",
+      "files/GEN-HOLDOUT-223-photo-front.svg",
+      "files/GEN-HOLDOUT-223-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-224",
+    "policy_id": "POL-GEN-HOLDOUT-224",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 2050,
+    "attachments": [
+      "files/GEN-HOLDOUT-224-estimate.txt",
+      "files/GEN-HOLDOUT-224-photo-front.svg",
+      "files/GEN-HOLDOUT-224-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-225",
+    "policy_id": "POL-GEN-HOLDOUT-225",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1662,
+    "attachments": [
+      "files/GEN-HOLDOUT-225-estimate.txt",
+      "files/GEN-HOLDOUT-225-photo-left.svg",
+      "files/GEN-HOLDOUT-225-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-226",
+    "policy_id": "POL-GEN-HOLDOUT-226",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1899,
+    "attachments": [
+      "files/GEN-HOLDOUT-226-estimate.txt",
+      "files/GEN-HOLDOUT-226-photo-front.svg",
+      "files/GEN-HOLDOUT-226-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-227",
+    "policy_id": "POL-GEN-HOLDOUT-227",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 1995,
+    "attachments": [
+      "files/GEN-HOLDOUT-227-estimate.txt",
+      "files/GEN-HOLDOUT-227-photo-front.svg",
+      "files/GEN-HOLDOUT-227-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-228",
+    "policy_id": "POL-GEN-HOLDOUT-228",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 1256,
+    "attachments": [
+      "files/GEN-HOLDOUT-228-estimate.txt",
+      "files/GEN-HOLDOUT-228-photo-front.svg",
+      "files/GEN-HOLDOUT-228-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-229",
+    "policy_id": "POL-GEN-HOLDOUT-229",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 648,
+    "attachments": [
+      "files/GEN-HOLDOUT-229-estimate.txt",
+      "files/GEN-HOLDOUT-229-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-230",
+    "policy_id": "POL-GEN-HOLDOUT-230",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 4047,
+    "attachments": [
+      "files/GEN-HOLDOUT-230-estimate.txt",
+      "files/GEN-HOLDOUT-230-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-231",
+    "policy_id": "POL-GEN-HOLDOUT-231",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 4397,
+    "attachments": [
+      "files/GEN-HOLDOUT-231-estimate.pdf",
+      "files/GEN-HOLDOUT-231-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-232",
+    "policy_id": "POL-GEN-HOLDOUT-232",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 4299,
+    "attachments": [
+      "files/GEN-HOLDOUT-232-estimate.txt",
+      "files/GEN-HOLDOUT-232-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-233",
+    "policy_id": "POL-GEN-HOLDOUT-233",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 1180,
+    "attachments": [
+      "files/GEN-HOLDOUT-233-estimate.txt",
+      "files/GEN-HOLDOUT-233-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-234",
+    "policy_id": "POL-GEN-HOLDOUT-234",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4439,
+    "attachments": [
+      "files/GEN-HOLDOUT-234-estimate.txt",
+      "files/GEN-HOLDOUT-234-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-235",
+    "policy_id": "POL-GEN-HOLDOUT-235",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 1609,
+    "attachments": [
+      "files/GEN-HOLDOUT-235-estimate.pdf",
+      "files/GEN-HOLDOUT-235-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-236",
+    "policy_id": "POL-GEN-HOLDOUT-236",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 1794,
+    "attachments": [
+      "files/GEN-HOLDOUT-236-estimate.txt",
+      "files/GEN-HOLDOUT-236-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-237",
+    "policy_id": "POL-GEN-HOLDOUT-237",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3295,
+    "attachments": [
+      "files/GEN-HOLDOUT-237-estimate.txt",
+      "files/GEN-HOLDOUT-237-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-238",
+    "policy_id": "POL-GEN-HOLDOUT-238",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 5352,
+    "attachments": [
+      "files/GEN-HOLDOUT-238-estimate.txt",
+      "files/GEN-HOLDOUT-238-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-239",
+    "policy_id": "POL-GEN-HOLDOUT-239",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 5621,
+    "attachments": [
+      "files/GEN-HOLDOUT-239-estimate.txt",
+      "files/GEN-HOLDOUT-239-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-240",
+    "policy_id": "POL-GEN-HOLDOUT-240",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1465,
+    "attachments": [
+      "files/GEN-HOLDOUT-240-estimate.txt",
+      "files/GEN-HOLDOUT-240-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-241",
+    "policy_id": "POL-GEN-HOLDOUT-241",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3000,
+    "attachments": [
+      "files/GEN-HOLDOUT-241-estimate.txt",
+      "files/GEN-HOLDOUT-241-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-242",
+    "policy_id": "POL-GEN-HOLDOUT-242",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 712,
+    "attachments": [
+      "files/GEN-HOLDOUT-242-estimate.txt",
+      "files/GEN-HOLDOUT-242-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-243",
+    "policy_id": "POL-GEN-HOLDOUT-243",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5752,
+    "attachments": [
+      "files/GEN-HOLDOUT-243-estimate.txt",
+      "files/GEN-HOLDOUT-243-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-244",
+    "policy_id": "POL-GEN-HOLDOUT-244",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5688,
+    "attachments": [
+      "files/GEN-HOLDOUT-244-estimate.txt",
+      "files/GEN-HOLDOUT-244-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-245",
+    "policy_id": "POL-GEN-HOLDOUT-245",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3908,
+    "attachments": [
+      "files/GEN-HOLDOUT-245-estimate.txt",
+      "files/GEN-HOLDOUT-245-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-246",
+    "policy_id": "POL-GEN-HOLDOUT-246",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 2427,
+    "attachments": [
+      "files/GEN-HOLDOUT-246-estimate.txt",
+      "files/GEN-HOLDOUT-246-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-247",
+    "policy_id": "POL-GEN-HOLDOUT-247",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 1885,
+    "attachments": [
+      "files/GEN-HOLDOUT-247-estimate.txt",
+      "files/GEN-HOLDOUT-247-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-248",
+    "policy_id": "POL-GEN-HOLDOUT-248",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4495,
+    "attachments": [
+      "files/GEN-HOLDOUT-248-estimate.txt",
+      "files/GEN-HOLDOUT-248-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-249",
+    "policy_id": "POL-GEN-HOLDOUT-249",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 5607,
+    "attachments": [
+      "files/GEN-HOLDOUT-249-estimate.txt",
+      "files/GEN-HOLDOUT-249-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-250",
+    "policy_id": "POL-GEN-HOLDOUT-250",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1462,
+    "attachments": [
+      "files/GEN-HOLDOUT-250-estimate.txt",
+      "files/GEN-HOLDOUT-250-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-251",
+    "policy_id": "POL-GEN-HOLDOUT-251",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 2475,
+    "attachments": [
+      "files/GEN-HOLDOUT-251-estimate.txt",
+      "files/GEN-HOLDOUT-251-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-252",
+    "policy_id": "POL-GEN-HOLDOUT-252",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3522,
+    "attachments": [
+      "files/GEN-HOLDOUT-252-estimate.txt",
+      "files/GEN-HOLDOUT-252-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-253",
+    "policy_id": "POL-GEN-HOLDOUT-253",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5864,
+    "attachments": [
+      "files/GEN-HOLDOUT-253-estimate.txt",
+      "files/GEN-HOLDOUT-253-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-254",
+    "policy_id": "POL-GEN-HOLDOUT-254",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 5539,
+    "attachments": [
+      "files/GEN-HOLDOUT-254-estimate.txt",
+      "files/GEN-HOLDOUT-254-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-255",
+    "policy_id": "POL-GEN-HOLDOUT-255",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2818,
+    "attachments": [
+      "files/GEN-HOLDOUT-255-estimate.txt",
+      "files/GEN-HOLDOUT-255-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-256",
+    "policy_id": "POL-GEN-HOLDOUT-256",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 2539,
+    "attachments": [
+      "files/GEN-HOLDOUT-256-estimate.txt",
+      "files/GEN-HOLDOUT-256-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-257",
+    "policy_id": "POL-GEN-HOLDOUT-257",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 2978,
+    "attachments": [
+      "files/GEN-HOLDOUT-257-estimate.txt",
+      "files/GEN-HOLDOUT-257-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-258",
+    "policy_id": "POL-GEN-HOLDOUT-258",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3093,
+    "attachments": [
+      "files/GEN-HOLDOUT-258-estimate.txt",
+      "files/GEN-HOLDOUT-258-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-259",
+    "policy_id": "POL-GEN-HOLDOUT-259",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 1835,
+    "attachments": [
+      "files/GEN-HOLDOUT-259-estimate.txt",
+      "files/GEN-HOLDOUT-259-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-260",
+    "policy_id": "POL-GEN-HOLDOUT-260",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 2461,
+    "attachments": [
+      "files/GEN-HOLDOUT-260-estimate.txt",
+      "files/GEN-HOLDOUT-260-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-261",
+    "policy_id": "POL-GEN-HOLDOUT-261",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 2723,
+    "attachments": [
+      "files/GEN-HOLDOUT-261-estimate.txt",
+      "files/GEN-HOLDOUT-261-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-262",
+    "policy_id": "POL-GEN-HOLDOUT-262",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2946,
+    "attachments": [
+      "files/GEN-HOLDOUT-262-estimate.txt",
+      "files/GEN-HOLDOUT-262-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-263",
+    "policy_id": "POL-GEN-HOLDOUT-263",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2088,
+    "attachments": [
+      "files/GEN-HOLDOUT-263-estimate.txt",
+      "files/GEN-HOLDOUT-263-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-264",
+    "policy_id": "POL-GEN-HOLDOUT-264",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3123,
+    "attachments": [
+      "files/GEN-HOLDOUT-264-estimate.txt",
+      "files/GEN-HOLDOUT-264-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-265",
+    "policy_id": "POL-GEN-HOLDOUT-265",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 897,
+    "attachments": [
+      "files/GEN-HOLDOUT-265-estimate.txt",
+      "files/GEN-HOLDOUT-265-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-266",
+    "policy_id": "POL-GEN-HOLDOUT-266",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 5064,
+    "attachments": [
+      "files/GEN-HOLDOUT-266-estimate.txt",
+      "files/GEN-HOLDOUT-266-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-267",
+    "policy_id": "POL-GEN-HOLDOUT-267",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 701,
+    "attachments": [
+      "files/GEN-HOLDOUT-267-estimate.txt",
+      "files/GEN-HOLDOUT-267-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-268",
+    "policy_id": "POL-GEN-HOLDOUT-268",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3160,
+    "attachments": [
+      "files/GEN-HOLDOUT-268-estimate.txt",
+      "files/GEN-HOLDOUT-268-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-269",
+    "policy_id": "POL-GEN-HOLDOUT-269",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 3446,
+    "attachments": [
+      "files/GEN-HOLDOUT-269-estimate.txt",
+      "files/GEN-HOLDOUT-269-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-270",
+    "policy_id": "POL-GEN-HOLDOUT-270",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "fire",
+      "description": "Vehicle damaged by a fire in the garage."
+    },
+    "estimated_amount_eur": 4531,
+    "attachments": [
+      "files/GEN-HOLDOUT-270-estimate.txt",
+      "files/GEN-HOLDOUT-270-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-271",
+    "policy_id": "POL-GEN-HOLDOUT-271",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "hail",
+      "description": "Hail storm dented the roof and bonnet."
+    },
+    "estimated_amount_eur": 4994,
+    "attachments": [
+      "files/GEN-HOLDOUT-271-estimate.txt",
+      "files/GEN-HOLDOUT-271-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-272",
+    "policy_id": "POL-GEN-HOLDOUT-272",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "flood",
+      "description": "Vehicule endommage par une inondation."
+    },
+    "estimated_amount_eur": 4409,
+    "attachments": [
+      "files/GEN-HOLDOUT-272-estimate.txt",
+      "files/GEN-HOLDOUT-272-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-273",
+    "policy_id": "POL-GEN-HOLDOUT-273",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "flood",
+      "description": "Vehicule endommage par une inondation."
+    },
+    "estimated_amount_eur": 4040,
+    "attachments": [
+      "files/GEN-HOLDOUT-273-estimate.txt",
+      "files/GEN-HOLDOUT-273-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-274",
+    "policy_id": "POL-GEN-HOLDOUT-274",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "vandalism",
+      "description": "Car keyed and mirrors broken by vandals."
+    },
+    "estimated_amount_eur": 4648,
+    "attachments": [
+      "files/GEN-HOLDOUT-274-estimate.txt",
+      "files/GEN-HOLDOUT-274-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-275",
+    "policy_id": "POL-GEN-HOLDOUT-275",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "flood",
+      "description": "Vehicule endommage par une inondation."
+    },
+    "estimated_amount_eur": 3542,
+    "attachments": [
+      "files/GEN-HOLDOUT-275-estimate.txt",
+      "files/GEN-HOLDOUT-275-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-276",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre.",
+      "estimated_amount_eur": 4435
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-276-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-276-photo-left.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-06T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-276",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-277",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret.",
+      "estimated_amount_eur": 3599
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-277-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-277-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-03T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-277",
+      "coverage": "dommages collision",
+      "deductible_eur": 750
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-278",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper.",
+      "estimated_amount_eur": 2972
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-278-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-278-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-29T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-278",
+      "coverage": "dommages collision",
+      "deductible_eur": 0
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-279",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Front impact at low speed.",
+      "estimated_amount_eur": 3613
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-279-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-279-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-18T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-279",
+      "coverage": "dommages collision",
+      "deductible_eur": 150
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-280",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light.",
+      "estimated_amount_eur": 3778
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-280-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-280-photo-rear.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-14T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-280",
+      "coverage": "dommages collision",
+      "deductible_eur": 0
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-281",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed.",
+      "estimated_amount_eur": 2171
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-281-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-281-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-02T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-281",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-282",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret.",
+      "estimated_amount_eur": 5366
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-282-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-282-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-22T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-282",
+      "coverage": "dommages collision",
+      "deductible_eur": 300
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-283",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking.",
+      "estimated_amount_eur": 5776
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-283-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-283-photo-left.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-09T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-283",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-284",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret.",
+      "estimated_amount_eur": 2305
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-284-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-284-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-10-27T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-284",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-285",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking.",
+      "estimated_amount_eur": 2884
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-285-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-285-photo-right.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-10-28T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-285",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-286",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre.",
+      "estimated_amount_eur": 2161
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-286-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-286-photo-left.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-06T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-286",
+      "coverage": "dommages collision",
+      "deductible_eur": 750
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-287",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Front impact at low speed.",
+      "estimated_amount_eur": 5132
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-287-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-287-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-10-28T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-287",
+      "coverage": "dommages collision",
+      "deductible_eur": 300
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-288",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking.",
+      "estimated_amount_eur": 972
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-288-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-288-photo-right.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-12T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-288",
+      "coverage": "dommages collision",
+      "deductible_eur": 0
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-289",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking.",
+      "estimated_amount_eur": 4371
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-289-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-289-photo-left.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-20T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-289",
+      "coverage": "dommages collision",
+      "deductible_eur": 0
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-290",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light.",
+      "estimated_amount_eur": 3916
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-290-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-290-photo-rear.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-11-06T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-290",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-291",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door.",
+      "estimated_amount_eur": 1742
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-291-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-291-photo-left.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-01-27T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-291",
+      "coverage": "dommages collision",
+      "deductible_eur": 300
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-292",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction.",
+      "estimated_amount_eur": 2916
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-292-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-292-photo-right.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-01-07T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-292",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-293",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction.",
+      "estimated_amount_eur": 2453
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-293-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-293-photo-right.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-01-21T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-293",
+      "coverage": "dommages collision",
+      "deductible_eur": 300
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-294",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper.",
+      "estimated_amount_eur": 3241
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-294-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-294-photo-front.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-02-10T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-294",
+      "coverage": "dommages collision",
+      "deductible_eur": 150
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-295",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking.",
+      "estimated_amount_eur": 5040
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-295-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-295-photo-right.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-02-13T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-295",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-296",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction.",
+      "estimated_amount_eur": 2450
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-296-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-296-photo-right.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-01-10T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-296",
+      "coverage": "dommages collision",
+      "deductible_eur": 500
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-297",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light.",
+      "estimated_amount_eur": 2102
+    },
+    "attachments": [
+      {
+        "type": "pdf",
+        "path": "files/GEN-HOLDOUT-297-estimate.txt"
+      },
+      {
+        "type": "image",
+        "path": "files/GEN-HOLDOUT-297-photo-rear.svg"
+      }
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2027-01-30T09:30:00Z",
+    "policy": {
+      "policy_id": "POL-GEN-HOLDOUT-297",
+      "coverage": "dommages collision",
+      "deductible_eur": 150
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-298",
+    "policy_id": "POL-GEN-HOLDOUT-298",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3647,
+    "attachments": [
+      "files/GEN-HOLDOUT-298-estimate.txt",
+      "files/GEN-HOLDOUT-298-photo-rear.svg",
+      "files/GEN-HOLDOUT-298-scan.zip",
+      "files/GEN-HOLDOUT-298-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-299",
+    "policy_id": "POL-GEN-HOLDOUT-299",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 5468,
+    "attachments": [
+      "files/GEN-HOLDOUT-299-estimate.txt",
+      "files/GEN-HOLDOUT-299-photo-left.svg",
+      "files/GEN-HOLDOUT-299-scan.zip",
+      "files/GEN-HOLDOUT-299-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-300",
+    "policy_id": "POL-GEN-HOLDOUT-300",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 2610,
+    "attachments": [
+      "files/GEN-HOLDOUT-300-estimate.txt",
+      "files/GEN-HOLDOUT-300-photo-right.svg",
+      "files/GEN-HOLDOUT-300-scan.zip",
+      "files/GEN-HOLDOUT-300-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-301",
+    "policy_id": "POL-GEN-HOLDOUT-301",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 3906,
+    "attachments": [
+      "files/GEN-HOLDOUT-301-estimate.txt",
+      "files/GEN-HOLDOUT-301-photo-right.svg",
+      "files/GEN-HOLDOUT-301-scan.zip",
+      "files/GEN-HOLDOUT-301-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-302",
+    "policy_id": "POL-GEN-HOLDOUT-302",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3349,
+    "attachments": [
+      "files/GEN-HOLDOUT-302-estimate.txt",
+      "files/GEN-HOLDOUT-302-photo-left.svg",
+      "files/GEN-HOLDOUT-302-scan.zip",
+      "files/GEN-HOLDOUT-302-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-303",
+    "policy_id": "POL-GEN-HOLDOUT-303",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 6283,
+    "attachments": [
+      "files/GEN-HOLDOUT-303-estimate.txt",
+      "files/GEN-HOLDOUT-303-photo-front.svg",
+      "files/GEN-HOLDOUT-303-scan.zip",
+      "files/GEN-HOLDOUT-303-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-304",
+    "policy_id": "POL-GEN-HOLDOUT-304",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2337,
+    "attachments": [
+      "files/GEN-HOLDOUT-304-estimate.txt",
+      "files/GEN-HOLDOUT-304-photo-rear.svg",
+      "files/GEN-HOLDOUT-304-scan.zip",
+      "files/GEN-HOLDOUT-304-missing-page.pdf"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-305",
+    "policy_id": "POL-GEN-HOLDOUT-305",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 11017,
+    "attachments": [
+      "files/GEN-HOLDOUT-305-estimate.txt",
+      "files/GEN-HOLDOUT-305-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-306",
+    "policy_id": "POL-GEN-HOLDOUT-306",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 11618,
+    "attachments": [
+      "files/GEN-HOLDOUT-306-estimate.txt",
+      "files/GEN-HOLDOUT-306-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-307",
+    "policy_id": "POL-GEN-HOLDOUT-307",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 13250,
+    "attachments": [
+      "files/GEN-HOLDOUT-307-estimate.txt",
+      "files/GEN-HOLDOUT-307-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-308",
+    "policy_id": "POL-GEN-HOLDOUT-308",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 11031,
+    "attachments": [
+      "files/GEN-HOLDOUT-308-estimate.txt",
+      "files/GEN-HOLDOUT-308-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-309",
+    "policy_id": "POL-GEN-HOLDOUT-309",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 11823,
+    "attachments": [
+      "files/GEN-HOLDOUT-309-estimate.txt",
+      "files/GEN-HOLDOUT-309-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-310",
+    "policy_id": "POL-GEN-HOLDOUT-310",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 14053,
+    "attachments": [
+      "files/GEN-HOLDOUT-310-estimate.txt",
+      "files/GEN-HOLDOUT-310-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-311",
+    "policy_id": "POL-GEN-HOLDOUT-311",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 11110,
+    "attachments": [
+      "files/GEN-HOLDOUT-311-estimate.txt",
+      "files/GEN-HOLDOUT-311-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-312",
+    "policy_id": "POL-GEN-HOLDOUT-312",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 7726,
+    "attachments": [
+      "files/GEN-HOLDOUT-312-estimate.pdf",
+      "files/GEN-HOLDOUT-312-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-313",
+    "policy_id": "POL-GEN-HOLDOUT-313",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3365,
+    "attachments": [
+      "files/GEN-HOLDOUT-313-estimate.pdf",
+      "files/GEN-HOLDOUT-313-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-314",
+    "policy_id": "POL-GEN-HOLDOUT-314",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 14550,
+    "attachments": [
+      "files/GEN-HOLDOUT-314-estimate.pdf",
+      "files/GEN-HOLDOUT-314-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-315",
+    "policy_id": "POL-GEN-HOLDOUT-315",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 9415,
+    "attachments": [
+      "files/GEN-HOLDOUT-315-estimate.pdf",
+      "files/GEN-HOLDOUT-315-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-316",
+    "policy_id": "POL-GEN-HOLDOUT-316",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3314,
+    "attachments": [
+      "files/GEN-HOLDOUT-316-estimate.pdf",
+      "files/GEN-HOLDOUT-316-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-317",
+    "policy_id": "POL-GEN-HOLDOUT-317",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 3871,
+    "attachments": [
+      "files/GEN-HOLDOUT-317-estimate.pdf",
+      "files/GEN-HOLDOUT-317-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-318",
+    "policy_id": "POL-GEN-HOLDOUT-318",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 6442,
+    "attachments": [
+      "files/GEN-HOLDOUT-318-estimate.pdf",
+      "files/GEN-HOLDOUT-318-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-319",
+    "policy_id": "POL-GEN-HOLDOUT-319",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2692,
+    "attachments": [
+      "files/GEN-HOLDOUT-319-estimate.txt",
+      "files/GEN-HOLDOUT-319-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-320",
+    "policy_id": "POL-GEN-HOLDOUT-320",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4739,
+    "attachments": [
+      "files/GEN-HOLDOUT-320-estimate.txt",
+      "files/GEN-HOLDOUT-320-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-321",
+    "policy_id": "POL-GEN-HOLDOUT-321",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 3743,
+    "attachments": [
+      "files/GEN-HOLDOUT-321-estimate.txt",
+      "files/GEN-HOLDOUT-321-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-322",
+    "policy_id": "POL-GEN-HOLDOUT-322",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4642,
+    "attachments": [
+      "files/GEN-HOLDOUT-322-estimate.txt",
+      "files/GEN-HOLDOUT-322-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-323",
+    "policy_id": "POL-GEN-HOLDOUT-323",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1763,
+    "attachments": [
+      "files/GEN-HOLDOUT-323-estimate.txt",
+      "files/GEN-HOLDOUT-323-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-324",
+    "policy_id": "POL-GEN-HOLDOUT-324",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 2203,
+    "attachments": [
+      "files/GEN-HOLDOUT-324-estimate.txt",
+      "files/GEN-HOLDOUT-324-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-325",
+    "policy_id": "POL-GEN-HOLDOUT-325",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": "two thousand euros",
+    "attachments": [
+      "files/GEN-HOLDOUT-325-estimate.txt",
+      "files/GEN-HOLDOUT-325-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-326",
+    "policy_id": "POL-GEN-HOLDOUT-326",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": "-1500",
+    "attachments": [
+      "files/GEN-HOLDOUT-326-estimate.txt",
+      "files/GEN-HOLDOUT-326-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-327",
+    "policy_id": "POL-GEN-HOLDOUT-327",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": "-1500",
+    "attachments": [
+      "files/GEN-HOLDOUT-327-estimate.txt",
+      "files/GEN-HOLDOUT-327-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-328",
+    "policy_id": "POL-GEN-HOLDOUT-328",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": "N/A",
+    "attachments": [
+      "files/GEN-HOLDOUT-328-estimate.txt",
+      "files/GEN-HOLDOUT-328-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-329",
+    "policy_id": "POL-GEN-HOLDOUT-329",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": "N/A",
+    "attachments": [
+      "files/GEN-HOLDOUT-329-estimate.txt",
+      "files/GEN-HOLDOUT-329-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-330",
+    "policy_id": "POL-GEN-HOLDOUT-330",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": "environ 2000",
+    "attachments": [
+      "files/GEN-HOLDOUT-330-estimate.txt",
+      "files/GEN-HOLDOUT-330-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  }
+]

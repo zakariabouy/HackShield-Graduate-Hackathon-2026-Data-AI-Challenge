@@ -1,0 +1,1043 @@
+[
+  {
+    "claim_id": "GEN-TEST-001",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1450.0
+  },
+  {
+    "claim_id": "GEN-TEST-002",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1810.0
+  },
+  {
+    "claim_id": "GEN-TEST-003",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5840.0
+  },
+  {
+    "claim_id": "GEN-TEST-004",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3030.0
+  },
+  {
+    "claim_id": "GEN-TEST-005",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2140.0
+  },
+  {
+    "claim_id": "GEN-TEST-006",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4360.0
+  },
+  {
+    "claim_id": "GEN-TEST-007",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3150.0
+  },
+  {
+    "claim_id": "GEN-TEST-008",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 700.0
+  },
+  {
+    "claim_id": "GEN-TEST-009",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-010",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-011",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-012",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-013",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-014",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-015",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-016",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-017",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-018",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-019",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-020",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-021",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-022",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-023",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-024",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-025",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-026",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-027",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-028",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-029",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-030",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-031",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-032",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-033",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-034",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-035",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-036",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-037",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-038",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-039",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-040",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-041",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-042",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-043",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-044",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-045",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-046",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-047",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-048",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-049",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-050",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-051",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0
+  },
+  {
+    "claim_id": "GEN-TEST-052",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-053",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-054",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-055",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-056",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-057",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-058",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-059",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-060",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4410.0
+  },
+  {
+    "claim_id": "GEN-TEST-061",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5370.0
+  },
+  {
+    "claim_id": "GEN-TEST-062",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4830.0
+  },
+  {
+    "claim_id": "GEN-TEST-063",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2780.0
+  },
+  {
+    "claim_id": "GEN-TEST-064",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 100.0
+  },
+  {
+    "claim_id": "GEN-TEST-065",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4290.0
+  },
+  {
+    "claim_id": "GEN-TEST-066",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4480.0
+  },
+  {
+    "claim_id": "GEN-TEST-067",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5430.0
+  },
+  {
+    "claim_id": "GEN-TEST-068",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4330.0
+  },
+  {
+    "claim_id": "GEN-TEST-069",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5460.0
+  },
+  {
+    "claim_id": "GEN-TEST-070",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 780.0
+  },
+  {
+    "claim_id": "GEN-TEST-071",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-072",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-073",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-074",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-075",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-076",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-077",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4420.0
+  },
+  {
+    "claim_id": "GEN-TEST-078",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1850.0
+  },
+  {
+    "claim_id": "GEN-TEST-079",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2290.0
+  },
+  {
+    "claim_id": "GEN-TEST-080",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1680.0
+  },
+  {
+    "claim_id": "GEN-TEST-081",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-082",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-083",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null
+  },
+  {
+    "claim_id": "GEN-TEST-084",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1170.0
+  },
+  {
+    "claim_id": "GEN-TEST-085",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1560.0
+  },
+  {
+    "claim_id": "GEN-TEST-086",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3990.0
+  },
+  {
+    "claim_id": "GEN-TEST-087",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 970.0
+  },
+  {
+    "claim_id": "GEN-TEST-088",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2550.0
+  },
+  {
+    "claim_id": "GEN-TEST-089",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 90.0
+  },
+  {
+    "claim_id": "GEN-TEST-090",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2420.0
+  },
+  {
+    "claim_id": "GEN-TEST-091",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2850.0
+  },
+  {
+    "claim_id": "GEN-TEST-092",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3140.0
+  },
+  {
+    "claim_id": "GEN-TEST-093",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5550.0
+  }
+]

@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-254
+Vehicule: modele fictif VC-02
+Zone: pare-chocs avant
+Main d'oeuvre et pieces detaillees en annexe
+Date du devis: 2026-11-29

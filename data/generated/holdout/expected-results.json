@@ -1,0 +1,5947 @@
+[
+  {
+    "claim_id": "GEN-HOLDOUT-001",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4580.0,
+    "truth": {
+      "estimate_amount": 4880.0,
+      "estimate_date": "2026-12-01",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-002",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3060.0,
+    "truth": {
+      "estimate_amount": 3060.0,
+      "estimate_date": "2026-11-28",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-003",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4840.0,
+    "truth": {
+      "estimate_amount": 4990.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-004",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2740.0,
+    "truth": {
+      "estimate_amount": 3040.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-005",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 670.0,
+    "truth": {
+      "estimate_amount": 970.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-006",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1790.0,
+    "truth": {
+      "estimate_amount": 2540.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-007",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4930.0,
+    "truth": {
+      "estimate_amount": 5680.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-008",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2040.0,
+    "truth": {
+      "estimate_amount": 2040.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-009",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1890.0,
+    "truth": {
+      "estimate_amount": 2640.0,
+      "estimate_date": "2026-11-30",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-010",
+    "family": "clean_covered",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3180.0,
+    "truth": {
+      "estimate_amount": 3180.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-011",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-012",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-013",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-014",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-015",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-016",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-017",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-018",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-019",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-020",
+    "family": "missing_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-021",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1750.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "left",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-022",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5500.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "left",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-023",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5800.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "right",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-024",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4130.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "left",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-025",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3160.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "front",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-026",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4600.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "front",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-027",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4550.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "front",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-028",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4170.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "rear",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-029",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4590.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "rear",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-030",
+    "family": "photo_shows_no_damage",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5010.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "left",
+      "photo_damaged": false,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-031",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5270.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-032",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2630.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-033",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 4410.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-034",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3610.0,
+      "estimate_date": "2026-11-30",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-035",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2010.0,
+      "estimate_date": "2026-11-30",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-036",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2700.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-037",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 4440.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-038",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1950.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-039",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2970.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-040",
+    "family": "excluded_mechanical",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 4290.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-041",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1450.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-042",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 4040.0,
+      "estimate_date": "2026-11-06",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-043",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3950.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-044",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1230.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-045",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3680.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-046",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1760.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-047",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1460.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-048",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2630.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-049",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3240.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-050",
+    "family": "collision_not_in_policy",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1580.0,
+      "estimate_date": "2026-11-24",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-051",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4910.0,
+      "estimate_date": "2026-10-29",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-052",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1770.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-053",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3040.0,
+      "estimate_date": "2026-10-24",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-054",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3910.0,
+      "estimate_date": "2026-10-27",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-055",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3750.0,
+      "estimate_date": "2026-10-30",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-056",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4710.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-057",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 990.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-058",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4510.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-059",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5170.0,
+      "estimate_date": "2026-11-10",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-060",
+    "family": "fraud_timing_and_amount",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4460.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-061",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 120.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-062",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 100.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-063",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 130.0,
+      "estimate_date": "2026-11-10",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-064",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 120.0,
+      "estimate_date": "2026-11-28",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-065",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 130.0,
+      "estimate_date": "2026-11-19",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-066",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 110.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-067",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 120.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-068",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 110.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-069",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 120.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-070",
+    "family": "below_deductible",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 130.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-071",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2990.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-072",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2730.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-073",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5720.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-074",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4450.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "rear",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-075",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2180.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-076",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1950.0,
+      "estimate_date": "2026-11-02",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-077",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3820.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-078",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 900.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-079",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2800.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-080",
+    "family": "missing_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3710.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-081",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2140.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-082",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1740.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-083",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5410.0,
+      "estimate_date": "2026-12-01",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-084",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3400.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-085",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1760.0,
+      "estimate_date": "2026-11-19",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-086",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2440.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-087",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5490.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-088",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1700.0,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-089",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3440.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-090",
+    "family": "inflated_amount_only",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3820.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-091",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2380.0,
+      "estimate_date": "2026-10-13",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-092",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5250.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-093",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5610.0,
+      "estimate_date": "2026-10-27",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-094",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4610.0,
+      "estimate_date": "2026-10-31",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-095",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5480.0,
+      "estimate_date": "2026-11-01",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-096",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5000.0,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-097",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2980.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-098",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3740.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-099",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2440.0,
+      "estimate_date": "2026-10-28",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-100",
+    "family": "estimate_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3160.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-101",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-102",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-103",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-104",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-105",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-106",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-107",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-108",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-109",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-110",
+    "family": "unreadable_estimate",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-111",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5980.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-112",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 4000.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-113",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1740.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-114",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5980.0,
+      "estimate_date": "2026-11-30",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-115",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1490.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-116",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2670.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-117",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1310.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-118",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3740.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-119",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2090.0,
+      "estimate_date": "2026-11-06",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-120",
+    "family": "outside_policy_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3260.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-121",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4680.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-122",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 990.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-123",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5870.0,
+      "estimate_date": "2026-12-01",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-124",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4550.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-125",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1600.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-126",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2980.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-127",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3770.0,
+      "estimate_date": "2026-11-02",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-128",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3930.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-129",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5670.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-130",
+    "family": "zone_mismatch",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3820.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-131",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5500.0,
+      "estimate_date": "2026-11-24",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-132",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4200.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-133",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 780.0,
+      "estimate_date": "2026-11-19",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-134",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1910.0,
+      "estimate_date": "2026-11-06",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-135",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4620.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-136",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5850.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-137",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5260.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-138",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3390.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-139",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2740.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-140",
+    "family": "uncontracted_incident_type",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1550.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-141",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4150.0,
+    "truth": {
+      "estimate_amount": 4150.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-142",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4100.0,
+    "truth": {
+      "estimate_amount": 4400.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-143",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3440.0,
+    "truth": {
+      "estimate_amount": 4190.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-144",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1690.0,
+    "truth": {
+      "estimate_amount": 1990.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-145",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 970.0,
+    "truth": {
+      "estimate_amount": 1270.0,
+      "estimate_date": "2026-11-28",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-146",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4280.0,
+    "truth": {
+      "estimate_amount": 4780.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-147",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1690.0,
+    "truth": {
+      "estimate_amount": 2440.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-148",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3190.0,
+    "truth": {
+      "estimate_amount": 3940.0,
+      "estimate_date": "2026-11-28",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-149",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1760.0,
+    "truth": {
+      "estimate_amount": 2260.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-150",
+    "family": "weak_signals_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4880.0,
+    "truth": {
+      "estimate_amount": 5380.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-151",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4770.0,
+    "truth": {
+      "estimate_amount": 4770.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-152",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2200.0,
+    "truth": {
+      "estimate_amount": 2500.0,
+      "estimate_date": "2026-11-19",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-153",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4980.0,
+    "truth": {
+      "estimate_amount": 5480.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-154",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 170.0,
+    "truth": {
+      "estimate_amount": 670.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-155",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3660.0,
+    "truth": {
+      "estimate_amount": 4160.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-156",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 860.0,
+    "truth": {
+      "estimate_amount": 1160.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-157",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2920.0,
+    "truth": {
+      "estimate_amount": 3070.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-158",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3200.0,
+    "truth": {
+      "estimate_amount": 3500.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-159",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2120.0,
+    "truth": {
+      "estimate_amount": 2120.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-160",
+    "family": "pdf_estimate_clean",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2990.0,
+    "truth": {
+      "estimate_amount": 3290.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-161",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4440.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-162",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4130.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-163",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4590.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-164",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4590.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-165",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4070.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-166",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1300.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-167",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2110.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-168",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5070.0,
+      "estimate_date": "2026-11-10",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-169",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3140.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-170",
+    "family": "invalid_input",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5610.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-171",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5960.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "right",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-172",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1570.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-173",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2300.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-174",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2370.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-175",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1540.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-176",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1100.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "rear",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-177",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1610.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-178",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1420.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-179",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3500.0,
+      "estimate_date": "2026-11-02",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-180",
+    "family": "raster_photo_no_model",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2590.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-181",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3940.0,
+    "truth": {
+      "estimate_amount": 4240.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-182",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2420.0,
+    "truth": {
+      "estimate_amount": 2420.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-183",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4420.0,
+    "truth": {
+      "estimate_amount": 4920.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-184",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4580.0,
+    "truth": {
+      "estimate_amount": 4880.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-185",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2480.0,
+    "truth": {
+      "estimate_amount": 2630.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-186",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2060.0,
+    "truth": {
+      "estimate_amount": 2560.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-187",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5130.0,
+    "truth": {
+      "estimate_amount": 5880.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-188",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3950.0,
+    "truth": {
+      "estimate_amount": 4450.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-189",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2690.0,
+    "truth": {
+      "estimate_amount": 3440.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-190",
+    "family": "photo_without_caption",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2820.0,
+    "truth": {
+      "estimate_amount": 3570.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-191",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3840.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-192",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2580.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-193",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 620.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-194",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2930.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-195",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4390.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-196",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3140.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-197",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2780.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-198",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3920.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-199",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5580.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-200",
+    "family": "caption_contradicts_image",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3960.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-201",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 900.0,
+    "truth": {
+      "estimate_amount": 1650.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-202",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4730.0,
+    "truth": {
+      "estimate_amount": 4880.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-203",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4480.0,
+    "truth": {
+      "estimate_amount": 4780.0,
+      "estimate_date": "2026-11-24",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-204",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 140.0,
+    "truth": {
+      "estimate_amount": 640.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-205",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5670.0,
+    "truth": {
+      "estimate_amount": 5820.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-206",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4650.0,
+    "truth": {
+      "estimate_amount": 4800.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-207",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3150.0,
+    "truth": {
+      "estimate_amount": 3450.0,
+      "estimate_date": "2026-11-06",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-208",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4830.0,
+    "truth": {
+      "estimate_amount": 5580.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-209",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1300.0,
+    "truth": {
+      "estimate_amount": 1800.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-210",
+    "family": "noisy_ocr_estimate",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2680.0,
+    "truth": {
+      "estimate_amount": 3430.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-211",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5530.0,
+    "truth": {
+      "estimate_amount": 5530.0,
+      "estimate_date": "2026-11-19",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-212",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4890.0,
+    "truth": {
+      "estimate_amount": 5640.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-213",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5740.0,
+    "truth": {
+      "estimate_amount": 5740.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-214",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1870.0,
+    "truth": {
+      "estimate_amount": 2370.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-215",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3930.0,
+    "truth": {
+      "estimate_amount": 3930.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-216",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2730.0,
+    "truth": {
+      "estimate_amount": 2880.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-217",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1720.0,
+    "truth": {
+      "estimate_amount": 2020.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-218",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3100.0,
+    "truth": {
+      "estimate_amount": 3100.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-219",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2650.0,
+    "truth": {
+      "estimate_amount": 3150.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-220",
+    "family": "borderline_amount_gap",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4440.0,
+    "truth": {
+      "estimate_amount": 4590.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-221",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5180.0,
+    "truth": {
+      "estimate_amount": 5480.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-222",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4940.0,
+    "truth": {
+      "estimate_amount": 5440.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-223",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3810.0,
+    "truth": {
+      "estimate_amount": 3810.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-224",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1840.0,
+    "truth": {
+      "estimate_amount": 1990.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-225",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 920.0,
+    "truth": {
+      "estimate_amount": 1670.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-226",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1650.0,
+    "truth": {
+      "estimate_amount": 1800.0,
+      "estimate_date": "2026-11-24",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-227",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1180.0,
+    "truth": {
+      "estimate_amount": 1930.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-228",
+    "family": "two_photos_one_intact",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 440.0,
+    "truth": {
+      "estimate_amount": 1190.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-229",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 640.0,
+    "truth": {
+      "estimate_amount": 640.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-230",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3420.0,
+    "truth": {
+      "estimate_amount": 4170.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-231",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4500.0,
+    "truth": {
+      "estimate_amount": 4500.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-232",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4280.0,
+    "truth": {
+      "estimate_amount": 4430.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-233",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 460.0,
+    "truth": {
+      "estimate_amount": 1210.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-234",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4000.0,
+    "truth": {
+      "estimate_amount": 4300.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-235",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 910.0,
+    "truth": {
+      "estimate_amount": 1660.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-236",
+    "family": "estimate_date_month_name",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1730.0,
+    "truth": {
+      "estimate_amount": 1880.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-237",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 3290.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-238",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5310.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-239",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5790.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-240",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 1370.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-241",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 2810.0,
+      "estimate_date": "2026-11-10",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-242",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 690.0,
+      "estimate_date": "2026-11-30",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-243",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5750.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-244",
+    "family": "incident_just_outside_period",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "eligible_amount_eur": 0.0,
+    "truth": {
+      "estimate_amount": 5280.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-245",
+    "family": "empty_estimate_file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-246",
+    "family": "empty_estimate_file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-247",
+    "family": "empty_estimate_file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-248",
+    "family": "empty_estimate_file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-249",
+    "family": "empty_estimate_file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-250",
+    "family": "empty_estimate_file",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": null,
+      "estimate_zone": null,
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-251",
+    "family": "estimate_without_amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-252",
+    "family": "estimate_without_amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-253",
+    "family": "estimate_without_amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-254",
+    "family": "estimate_without_amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-255",
+    "family": "estimate_without_amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-256",
+    "family": "estimate_without_amount",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": null,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-257",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3110.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-258",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3120.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-259",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1800.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-260",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2410.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-261",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2850.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-262",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3000.0,
+      "estimate_date": "2026-11-10",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-263",
+    "family": "estimate_for_other_zone",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2160.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-264",
+    "family": "corrupt_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2960.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "rear",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-265",
+    "family": "corrupt_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 940.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-266",
+    "family": "corrupt_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4810.0,
+      "estimate_date": "2026-11-30",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-267",
+    "family": "corrupt_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 680.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-268",
+    "family": "corrupt_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3110.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "left",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-269",
+    "family": "corrupt_photo",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3310.0,
+      "estimate_date": "2026-11-16",
+      "estimate_zone": "front",
+      "photo_damaged": null,
+      "photo_zone": null
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-270",
+    "family": "incident_type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4750.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-271",
+    "family": "incident_type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4990.0,
+      "estimate_date": "2026-11-19",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-272",
+    "family": "incident_type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4550.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-273",
+    "family": "incident_type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4020.0,
+      "estimate_date": "2026-11-14",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-274",
+    "family": "incident_type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4560.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-275",
+    "family": "incident_type_without_clause",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3330.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-276",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3640.0,
+    "truth": {
+      "estimate_amount": 4140.0,
+      "estimate_date": "2026-11-09",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-277",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2670.0,
+    "truth": {
+      "estimate_amount": 3420.0,
+      "estimate_date": "2026-11-06",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-278",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2800.0,
+    "truth": {
+      "estimate_amount": 2800.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-279",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3470.0,
+    "truth": {
+      "estimate_amount": 3620.0,
+      "estimate_date": "2026-11-17",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-280",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3700.0,
+    "truth": {
+      "estimate_amount": 3700.0,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-281",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1700.0,
+    "truth": {
+      "estimate_amount": 2200.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-282",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5010.0,
+    "truth": {
+      "estimate_amount": 5310.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-283",
+    "family": "embedded_policy_format",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5270.0,
+    "truth": {
+      "estimate_amount": 5770.0,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-284",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2350.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-285",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2750.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-286",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2220.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-287",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4760.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-288",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1020.0,
+      "estimate_date": "2026-11-23",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-289",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4180.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-290",
+    "family": "declared_before_incident",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4050.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-291",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1350.0,
+    "truth": {
+      "estimate_amount": 1650.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-292",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2360.0,
+    "truth": {
+      "estimate_amount": 2860.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-293",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2010.0,
+    "truth": {
+      "estimate_amount": 2310.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-294",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3160.0,
+    "truth": {
+      "estimate_amount": 3310.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-295",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 4240.0,
+    "truth": {
+      "estimate_amount": 4740.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-296",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1980.0,
+    "truth": {
+      "estimate_amount": 2480.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-297",
+    "family": "late_declaration_only",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1840.0,
+    "truth": {
+      "estimate_amount": 1990.0,
+      "estimate_date": "2026-11-24",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-298",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3680.0,
+    "truth": {
+      "estimate_amount": 3830.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-299",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5310.0,
+    "truth": {
+      "estimate_amount": 5610.0,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-300",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 2410.0,
+    "truth": {
+      "estimate_amount": 2560.0,
+      "estimate_date": "2026-11-04",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-301",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3940.0,
+    "truth": {
+      "estimate_amount": 3940.0,
+      "estimate_date": "2026-11-26",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-302",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 3020.0,
+    "truth": {
+      "estimate_amount": 3520.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-303",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 5330.0,
+    "truth": {
+      "estimate_amount": 5830.0,
+      "estimate_date": "2026-11-05",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-304",
+    "family": "clean_with_stray_attachments",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 1920.0,
+    "truth": {
+      "estimate_amount": 2220.0,
+      "estimate_date": "2026-11-27",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-305",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 10150.0,
+    "truth": {
+      "estimate_amount": 10650.0,
+      "estimate_date": "2026-11-21",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-306",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 11100.0,
+    "truth": {
+      "estimate_amount": 11400.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-307",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 13000.0,
+    "truth": {
+      "estimate_amount": 13500.0,
+      "estimate_date": "2026-11-08",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-308",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 10850.0,
+    "truth": {
+      "estimate_amount": 11600.0,
+      "estimate_date": "2026-11-06",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-309",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 11950.0,
+    "truth": {
+      "estimate_amount": 11950.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-310",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 14750.0,
+    "truth": {
+      "estimate_amount": 14750.0,
+      "estimate_date": "2026-11-10",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-311",
+    "family": "high_amount_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "eligible_amount_eur": 10850.0,
+    "truth": {
+      "estimate_amount": 11600.0,
+      "estimate_date": "2026-11-29",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-312",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2700.0,
+      "estimate_date": "2026-11-20",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-313",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 680.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-314",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4370.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-315",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2060.0,
+      "estimate_date": "2026-11-11",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-316",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1240.0,
+      "estimate_date": "2026-11-02",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-317",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 990.0,
+      "estimate_date": "2026-10-12",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-318",
+    "family": "fraud_pattern_pdf",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": [
+      "C-04"
+    ],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1920.0,
+      "estimate_date": "2026-10-27",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-319",
+    "family": "invalid_policy_record",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2510.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-320",
+    "family": "invalid_policy_record",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4630.0,
+      "estimate_date": "2026-11-13",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-321",
+    "family": "invalid_policy_record",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3710.0,
+      "estimate_date": "2026-11-28",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-322",
+    "family": "invalid_policy_record",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 4580.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-323",
+    "family": "invalid_policy_record",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 1810.0,
+      "estimate_date": "2026-11-15",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-324",
+    "family": "invalid_policy_record",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 2130.0,
+      "estimate_date": "2026-11-03",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-325",
+    "family": "declared_amount_not_a_number",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5180.0,
+      "estimate_date": "2026-11-12",
+      "estimate_zone": "front",
+      "photo_damaged": true,
+      "photo_zone": "front"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-326",
+    "family": "declared_amount_not_a_number",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5370.0,
+      "estimate_date": "2026-11-18",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-327",
+    "family": "declared_amount_not_a_number",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 5740.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "rear",
+      "photo_damaged": true,
+      "photo_zone": "rear"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-328",
+    "family": "declared_amount_not_a_number",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3970.0,
+      "estimate_date": "2026-11-25",
+      "estimate_zone": "left",
+      "photo_damaged": true,
+      "photo_zone": "left"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-329",
+    "family": "declared_amount_not_a_number",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 3360.0,
+      "estimate_date": "2026-11-07",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  },
+  {
+    "claim_id": "GEN-HOLDOUT-330",
+    "family": "declared_amount_not_a_number",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "eligible_amount_eur": null,
+    "truth": {
+      "estimate_amount": 630.0,
+      "estimate_date": "2026-11-22",
+      "estimate_zone": "right",
+      "photo_damaged": true,
+      "photo_zone": "right"
+    }
+  }
+]

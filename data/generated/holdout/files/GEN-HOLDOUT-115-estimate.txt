@@ -1,0 +1,7 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-115
+Vehicle: fictional model VC-03
+Damaged area: front bumper
+Labour and parts detailed in appendix
+Total amount: EUR 1,490.00
+Estimate date: 2026-11-04

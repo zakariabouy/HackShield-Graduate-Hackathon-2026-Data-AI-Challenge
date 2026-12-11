@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-252
+Vehicle: fictional model VC-03
+Damaged area: hayon et pare-chocs arriere
+Labour and parts detailed in appendix
+Estimate date: 2026-11-26

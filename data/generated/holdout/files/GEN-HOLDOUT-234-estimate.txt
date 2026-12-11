@@ -1,0 +1,5 @@
+DEVIS DE REPARATION (document synthetique)
+Reference: DEV-234
+Zone: pare-chocs arriere
+Montant total TTC: 4300,00 EUR
+Date du devis: 8 novembre 2026

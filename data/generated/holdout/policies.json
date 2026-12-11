@@ -1,0 +1,3929 @@
+[
+  {
+    "policy_id": "POL-GEN-HOLDOUT-001",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-14",
+    "effective_to": "2027-03-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-002",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-04",
+    "effective_to": "2027-03-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-003",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-02",
+    "effective_to": "2027-07-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-004",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-28",
+    "effective_to": "2027-05-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-005",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-04",
+    "effective_to": "2027-06-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-006",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-24",
+    "effective_to": "2027-06-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-007",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-13",
+    "effective_to": "2027-08-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-008",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-21",
+    "effective_to": "2027-02-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-009",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-17",
+    "effective_to": "2027-03-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-010",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-27",
+    "effective_to": "2027-06-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-011",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-16",
+    "effective_to": "2027-07-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-012",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-05",
+    "effective_to": "2027-04-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-013",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-23",
+    "effective_to": "2027-01-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-014",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-10",
+    "effective_to": "2027-04-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-015",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-12",
+    "effective_to": "2027-08-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-016",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-19",
+    "effective_to": "2027-09-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-017",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-26",
+    "effective_to": "2027-08-26",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-018",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-04",
+    "effective_to": "2027-09-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-019",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-06",
+    "effective_to": "2027-08-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-020",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-01",
+    "effective_to": "2027-05-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-021",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-30",
+    "effective_to": "2027-05-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-022",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-30",
+    "effective_to": "2027-05-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-023",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-06",
+    "effective_to": "2027-03-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-024",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-31",
+    "effective_to": "2027-01-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-025",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-22",
+    "effective_to": "2027-09-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-026",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-23",
+    "effective_to": "2027-06-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-027",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-17",
+    "effective_to": "2027-04-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-028",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-23",
+    "effective_to": "2027-05-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-029",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-21",
+    "effective_to": "2027-08-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-030",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-08",
+    "effective_to": "2027-09-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-031",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-04",
+    "effective_to": "2027-04-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-032",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-25",
+    "effective_to": "2027-03-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-033",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-23",
+    "effective_to": "2027-04-23",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-034",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-15",
+    "effective_to": "2027-07-15",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-035",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-11",
+    "effective_to": "2027-09-11",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-036",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-05",
+    "effective_to": "2027-08-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-037",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-14",
+    "effective_to": "2027-03-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-038",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-27",
+    "effective_to": "2027-07-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-039",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-25",
+    "effective_to": "2027-03-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-040",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-07",
+    "effective_to": "2027-08-07",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-041",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-22",
+    "effective_to": "2027-06-22",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-042",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-19",
+    "effective_to": "2027-08-19",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-043",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-28",
+    "effective_to": "2027-03-28",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-044",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-06",
+    "effective_to": "2027-08-06",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-045",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-17",
+    "effective_to": "2027-07-17",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-046",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-27",
+    "effective_to": "2027-05-27",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-047",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-15",
+    "effective_to": "2027-04-15",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-048",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-25",
+    "effective_to": "2027-01-25",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-049",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-27",
+    "effective_to": "2027-01-27",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-050",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-24",
+    "effective_to": "2027-03-24",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-051",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-02",
+    "effective_to": "2027-07-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-052",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-27",
+    "effective_to": "2027-03-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-053",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-23",
+    "effective_to": "2027-06-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-054",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-23",
+    "effective_to": "2027-05-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-055",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-07",
+    "effective_to": "2027-08-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-056",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-30",
+    "effective_to": "2027-01-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-057",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-25",
+    "effective_to": "2027-06-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-058",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-01",
+    "effective_to": "2027-08-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-059",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-03",
+    "effective_to": "2027-06-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-060",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-20",
+    "effective_to": "2027-08-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-061",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-31",
+    "effective_to": "2027-01-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-062",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-05",
+    "effective_to": "2027-02-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-063",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-02",
+    "effective_to": "2027-03-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-064",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-12",
+    "effective_to": "2027-04-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-065",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-01",
+    "effective_to": "2027-05-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-066",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-09",
+    "effective_to": "2027-09-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-067",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-03",
+    "effective_to": "2027-07-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-068",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-16",
+    "effective_to": "2027-01-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-069",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-13",
+    "effective_to": "2027-03-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-070",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-09",
+    "effective_to": "2027-06-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-071",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-18",
+    "effective_to": "2027-04-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-072",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-17",
+    "effective_to": "2027-06-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-073",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-28",
+    "effective_to": "2027-04-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-074",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-30",
+    "effective_to": "2027-04-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-075",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-18",
+    "effective_to": "2027-05-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-076",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-16",
+    "effective_to": "2027-02-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-077",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-03",
+    "effective_to": "2027-02-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-078",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-13",
+    "effective_to": "2027-03-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-079",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-24",
+    "effective_to": "2027-05-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-080",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-06",
+    "effective_to": "2027-03-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-081",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-19",
+    "effective_to": "2027-02-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-082",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-24",
+    "effective_to": "2027-06-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-083",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-28",
+    "effective_to": "2027-05-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-084",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-10",
+    "effective_to": "2027-03-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-085",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-09",
+    "effective_to": "2027-03-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-086",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-03",
+    "effective_to": "2027-07-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-087",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-11",
+    "effective_to": "2027-05-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-088",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-04",
+    "effective_to": "2027-08-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-089",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-30",
+    "effective_to": "2027-01-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-090",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-17",
+    "effective_to": "2027-04-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-091",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-07",
+    "effective_to": "2027-08-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-092",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-24",
+    "effective_to": "2027-07-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-093",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-25",
+    "effective_to": "2027-01-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-094",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-19",
+    "effective_to": "2027-08-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-095",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-29",
+    "effective_to": "2027-03-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-096",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-04",
+    "effective_to": "2027-05-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-097",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-24",
+    "effective_to": "2027-08-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-098",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-18",
+    "effective_to": "2027-06-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-099",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-22",
+    "effective_to": "2027-07-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-100",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-11",
+    "effective_to": "2027-07-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-101",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-13",
+    "effective_to": "2027-06-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-102",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-29",
+    "effective_to": "2027-07-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-103",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-19",
+    "effective_to": "2027-01-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-104",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-13",
+    "effective_to": "2027-02-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-105",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-11",
+    "effective_to": "2027-03-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-106",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-11",
+    "effective_to": "2027-02-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-107",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-18",
+    "effective_to": "2027-04-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-108",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-30",
+    "effective_to": "2027-07-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-109",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-06",
+    "effective_to": "2027-07-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-110",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-01",
+    "effective_to": "2027-02-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-111",
+    "product": "auto-synthetic",
+    "effective_from": "2025-06-19",
+    "effective_to": "2026-06-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-112",
+    "product": "auto-synthetic",
+    "effective_from": "2025-07-07",
+    "effective_to": "2026-07-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-113",
+    "product": "auto-synthetic",
+    "effective_from": "2025-06-19",
+    "effective_to": "2026-06-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-114",
+    "product": "auto-synthetic",
+    "effective_from": "2025-07-12",
+    "effective_to": "2026-07-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-115",
+    "product": "auto-synthetic",
+    "effective_from": "2025-06-19",
+    "effective_to": "2026-06-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-116",
+    "product": "auto-synthetic",
+    "effective_from": "2025-07-09",
+    "effective_to": "2026-07-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-117",
+    "product": "auto-synthetic",
+    "effective_from": "2025-07-05",
+    "effective_to": "2026-07-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-118",
+    "product": "auto-synthetic",
+    "effective_from": "2025-06-20",
+    "effective_to": "2026-06-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-119",
+    "product": "auto-synthetic",
+    "effective_from": "2025-06-19",
+    "effective_to": "2026-06-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-120",
+    "product": "auto-synthetic",
+    "effective_from": "2025-07-04",
+    "effective_to": "2026-07-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-121",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-29",
+    "effective_to": "2027-03-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-122",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-24",
+    "effective_to": "2027-03-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-123",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-30",
+    "effective_to": "2027-08-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-124",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-12",
+    "effective_to": "2027-02-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-125",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-11",
+    "effective_to": "2027-08-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-126",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-18",
+    "effective_to": "2027-04-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-127",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-21",
+    "effective_to": "2027-08-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-128",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-19",
+    "effective_to": "2027-04-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-129",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-01",
+    "effective_to": "2027-04-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-130",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-31",
+    "effective_to": "2027-05-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-131",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-29",
+    "effective_to": "2027-07-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-132",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-07",
+    "effective_to": "2027-05-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-133",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-22",
+    "effective_to": "2027-02-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-134",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-25",
+    "effective_to": "2027-03-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-135",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-06",
+    "effective_to": "2027-07-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-136",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-30",
+    "effective_to": "2027-05-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-137",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-13",
+    "effective_to": "2027-02-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-138",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-17",
+    "effective_to": "2027-05-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-139",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-15",
+    "effective_to": "2027-07-15",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-140",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-11",
+    "effective_to": "2027-02-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-141",
+    "product": "auto-synthetic",
+    "effective_from": "2026-10-16",
+    "effective_to": "2027-10-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-142",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-12",
+    "effective_to": "2027-11-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-143",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-14",
+    "effective_to": "2027-11-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-144",
+    "product": "auto-synthetic",
+    "effective_from": "2026-10-29",
+    "effective_to": "2027-10-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-145",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-19",
+    "effective_to": "2027-11-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-146",
+    "product": "auto-synthetic",
+    "effective_from": "2026-10-18",
+    "effective_to": "2027-10-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-147",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-01",
+    "effective_to": "2027-11-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-148",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-19",
+    "effective_to": "2027-11-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-149",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-08",
+    "effective_to": "2027-11-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-150",
+    "product": "auto-synthetic",
+    "effective_from": "2026-10-18",
+    "effective_to": "2027-10-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-151",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-12",
+    "effective_to": "2027-09-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-152",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-02",
+    "effective_to": "2027-06-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-153",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-20",
+    "effective_to": "2027-04-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-154",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-19",
+    "effective_to": "2027-01-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-155",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-26",
+    "effective_to": "2027-03-26",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-156",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-15",
+    "effective_to": "2027-02-15",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-157",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-24",
+    "effective_to": "2027-04-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-158",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-26",
+    "effective_to": "2027-01-26",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-159",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-20",
+    "effective_to": "2027-08-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-160",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-18",
+    "effective_to": "2027-03-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-161",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-16",
+    "effective_to": "2027-08-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-162",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-20",
+    "effective_to": "2027-06-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-163",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-09",
+    "effective_to": "2027-09-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-164",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-07",
+    "effective_to": "2027-03-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-165",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-14",
+    "effective_to": "2027-02-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-166",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-26",
+    "effective_to": "2027-08-26",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-167",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-30",
+    "effective_to": "2027-03-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-168",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-01",
+    "effective_to": "2027-05-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-169",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-08",
+    "effective_to": "2027-07-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-170",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-23",
+    "effective_to": "2027-03-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-171",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-01",
+    "effective_to": "2027-09-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-172",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-11",
+    "effective_to": "2027-04-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-173",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-08",
+    "effective_to": "2027-02-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-174",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-21",
+    "effective_to": "2027-04-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-175",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-22",
+    "effective_to": "2027-07-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-176",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-10",
+    "effective_to": "2027-04-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-177",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-23",
+    "effective_to": "2027-05-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-178",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-10",
+    "effective_to": "2027-09-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-179",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-05",
+    "effective_to": "2027-06-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-180",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-04",
+    "effective_to": "2027-06-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-181",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-05",
+    "effective_to": "2027-05-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-182",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-14",
+    "effective_to": "2027-09-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-183",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-31",
+    "effective_to": "2027-07-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-184",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-31",
+    "effective_to": "2027-03-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-185",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-18",
+    "effective_to": "2027-07-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-186",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-25",
+    "effective_to": "2027-09-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-187",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-08",
+    "effective_to": "2027-05-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-188",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-22",
+    "effective_to": "2027-04-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-189",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-17",
+    "effective_to": "2027-04-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-190",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-17",
+    "effective_to": "2027-06-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-191",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-22",
+    "effective_to": "2027-04-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-192",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-28",
+    "effective_to": "2027-02-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-193",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-06",
+    "effective_to": "2027-04-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-194",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-02",
+    "effective_to": "2027-02-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-195",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-17",
+    "effective_to": "2027-04-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-196",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-29",
+    "effective_to": "2027-03-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-197",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-28",
+    "effective_to": "2027-06-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-198",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-02",
+    "effective_to": "2027-09-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-199",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-25",
+    "effective_to": "2027-02-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-200",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-13",
+    "effective_to": "2027-03-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-201",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-06",
+    "effective_to": "2027-09-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-202",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-14",
+    "effective_to": "2027-02-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-203",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-21",
+    "effective_to": "2027-02-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-204",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-08",
+    "effective_to": "2027-02-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-205",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-01",
+    "effective_to": "2027-05-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-206",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-23",
+    "effective_to": "2027-05-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-207",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-11",
+    "effective_to": "2027-05-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-208",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-21",
+    "effective_to": "2027-05-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-209",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-24",
+    "effective_to": "2027-06-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-210",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-01",
+    "effective_to": "2027-02-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-211",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-03",
+    "effective_to": "2027-08-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-212",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-12",
+    "effective_to": "2027-05-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-213",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-09",
+    "effective_to": "2027-05-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-214",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-21",
+    "effective_to": "2027-08-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-215",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-17",
+    "effective_to": "2027-04-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-216",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-27",
+    "effective_to": "2027-03-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-217",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-02",
+    "effective_to": "2027-03-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-218",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-12",
+    "effective_to": "2027-09-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-219",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-03",
+    "effective_to": "2027-07-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-220",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-10",
+    "effective_to": "2027-01-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-221",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-01",
+    "effective_to": "2027-03-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-222",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-15",
+    "effective_to": "2027-04-15",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-223",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-31",
+    "effective_to": "2027-07-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-224",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-21",
+    "effective_to": "2027-07-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-225",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-08",
+    "effective_to": "2027-05-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-226",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-10",
+    "effective_to": "2027-09-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-227",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-11",
+    "effective_to": "2027-04-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-228",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-17",
+    "effective_to": "2027-09-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-229",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-07",
+    "effective_to": "2027-03-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-230",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-14",
+    "effective_to": "2027-09-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-231",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-31",
+    "effective_to": "2027-05-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-232",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-27",
+    "effective_to": "2027-02-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-233",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-18",
+    "effective_to": "2027-04-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-234",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-07",
+    "effective_to": "2027-02-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-235",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-29",
+    "effective_to": "2027-06-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-236",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-08",
+    "effective_to": "2027-04-08",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-237",
+    "product": "auto-synthetic",
+    "effective_from": "2025-11-10",
+    "effective_to": "2026-11-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-238",
+    "product": "auto-synthetic",
+    "effective_from": "2025-11-22",
+    "effective_to": "2026-11-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-239",
+    "product": "auto-synthetic",
+    "effective_from": "2025-11-02",
+    "effective_to": "2026-11-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-240",
+    "product": "auto-synthetic",
+    "effective_from": "2025-11-17",
+    "effective_to": "2026-11-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-241",
+    "product": "auto-synthetic",
+    "effective_from": "2025-11-03",
+    "effective_to": "2026-11-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-242",
+    "product": "auto-synthetic",
+    "effective_from": "2025-11-21",
+    "effective_to": "2026-11-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-243",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-04",
+    "effective_to": "2027-11-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-244",
+    "product": "auto-synthetic",
+    "effective_from": "2026-11-16",
+    "effective_to": "2027-11-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-245",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-02",
+    "effective_to": "2027-08-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-246",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-19",
+    "effective_to": "2027-03-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-247",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-19",
+    "effective_to": "2027-01-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-248",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-09",
+    "effective_to": "2027-06-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-249",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-07",
+    "effective_to": "2027-09-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-250",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-25",
+    "effective_to": "2027-05-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-251",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-18",
+    "effective_to": "2027-08-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-252",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-12",
+    "effective_to": "2027-05-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-253",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-11",
+    "effective_to": "2027-02-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-254",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-22",
+    "effective_to": "2027-08-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-255",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-17",
+    "effective_to": "2027-05-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-256",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-14",
+    "effective_to": "2027-07-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-257",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-09",
+    "effective_to": "2027-07-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-258",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-13",
+    "effective_to": "2027-05-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-259",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-22",
+    "effective_to": "2027-02-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-260",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-09",
+    "effective_to": "2027-07-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-261",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-30",
+    "effective_to": "2027-06-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-262",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-18",
+    "effective_to": "2027-05-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-263",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-25",
+    "effective_to": "2027-04-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-264",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-14",
+    "effective_to": "2027-05-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-265",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-01",
+    "effective_to": "2027-04-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-266",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-19",
+    "effective_to": "2027-03-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-267",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-05",
+    "effective_to": "2027-08-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-268",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-11",
+    "effective_to": "2027-01-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-269",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-23",
+    "effective_to": "2027-04-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-270",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-27",
+    "effective_to": "2027-04-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-271",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-04",
+    "effective_to": "2027-06-04",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-272",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-15",
+    "effective_to": "2027-07-15",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-273",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-20",
+    "effective_to": "2027-06-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-274",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-27",
+    "effective_to": "2027-01-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-275",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-13",
+    "effective_to": "2027-09-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-276",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-03",
+    "effective_to": "2027-05-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-277",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-06",
+    "effective_to": "2027-06-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-278",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-16",
+    "effective_to": "2027-07-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-279",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-07",
+    "effective_to": "2027-07-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-280",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-29",
+    "effective_to": "2027-05-29",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-281",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-11",
+    "effective_to": "2027-07-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-282",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-28",
+    "effective_to": "2027-06-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-283",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-05",
+    "effective_to": "2027-03-05",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-284",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-14",
+    "effective_to": "2027-06-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-285",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-06",
+    "effective_to": "2027-07-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-286",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-26",
+    "effective_to": "2027-04-26",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-287",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-07",
+    "effective_to": "2027-07-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-288",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-14",
+    "effective_to": "2027-05-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-289",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-28",
+    "effective_to": "2027-04-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-290",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-21",
+    "effective_to": "2027-05-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-291",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-21",
+    "effective_to": "2027-07-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-292",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-25",
+    "effective_to": "2027-07-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-293",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-02",
+    "effective_to": "2027-02-02",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-294",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-14",
+    "effective_to": "2027-04-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-295",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-09",
+    "effective_to": "2027-07-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-296",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-03",
+    "effective_to": "2027-02-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-297",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-30",
+    "effective_to": "2027-07-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-298",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-10",
+    "effective_to": "2027-02-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-299",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-19",
+    "effective_to": "2027-03-19",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-300",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-07",
+    "effective_to": "2027-08-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-301",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-01",
+    "effective_to": "2027-07-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-302",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-06",
+    "effective_to": "2027-06-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-303",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-28",
+    "effective_to": "2027-05-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-304",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-25",
+    "effective_to": "2027-05-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-305",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-20",
+    "effective_to": "2027-06-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-306",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-23",
+    "effective_to": "2027-02-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-307",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-23",
+    "effective_to": "2027-04-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-308",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-28",
+    "effective_to": "2027-01-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-309",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-16",
+    "effective_to": "2027-05-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-310",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-20",
+    "effective_to": "2027-08-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-311",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-15",
+    "effective_to": "2027-08-15",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-312",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-18",
+    "effective_to": "2027-05-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-313",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-31",
+    "effective_to": "2027-07-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-314",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-12",
+    "effective_to": "2027-07-12",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-315",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-07",
+    "effective_to": "2027-05-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-316",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-23",
+    "effective_to": "2027-05-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-317",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-13",
+    "effective_to": "2027-07-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-318",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-09",
+    "effective_to": "2027-02-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-319",
+    "product": "auto-synthetic",
+    "effective_from": "to be confirmed",
+    "effective_to": "2027-03-27",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-320",
+    "product": "auto-synthetic",
+    "effective_from": "to be confirmed",
+    "effective_to": "2027-09-01",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-321",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-17",
+    "effective_to": "2027-08-17",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ]
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-322",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-21",
+    "effective_to": "2027-06-21",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ]
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-323",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-21",
+    "effective_to": "2027-06-21",
+    "coverage": [],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-324",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-30",
+    "effective_to": "2027-01-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ]
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-325",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-14",
+    "effective_to": "2027-04-14",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-326",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-23",
+    "effective_to": "2027-02-23",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-327",
+    "product": "auto-synthetic",
+    "effective_from": "2026-09-22",
+    "effective_to": "2027-09-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-328",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-22",
+    "effective_to": "2027-03-22",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-329",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-28",
+    "effective_to": "2027-03-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-HOLDOUT-330",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-25",
+    "effective_to": "2027-05-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  }
+]

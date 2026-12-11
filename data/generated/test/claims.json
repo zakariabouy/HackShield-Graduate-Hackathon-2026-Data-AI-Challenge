@@ -1,0 +1,1384 @@
+[
+  {
+    "claim_id": "GEN-TEST-001",
+    "policy_id": "POL-GEN-TEST-001",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2095,
+    "attachments": [
+      "files/GEN-TEST-001-estimate.txt",
+      "files/GEN-TEST-001-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-002",
+    "policy_id": "POL-GEN-TEST-002",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 2023,
+    "attachments": [
+      "files/GEN-TEST-002-estimate.txt",
+      "files/GEN-TEST-002-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-003",
+    "policy_id": "POL-GEN-TEST-003",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 6303,
+    "attachments": [
+      "files/GEN-TEST-003-estimate.txt",
+      "files/GEN-TEST-003-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-004",
+    "policy_id": "POL-GEN-TEST-004",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3568,
+    "attachments": [
+      "files/GEN-TEST-004-estimate.txt",
+      "files/GEN-TEST-004-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-005",
+    "policy_id": "POL-GEN-TEST-005",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2586,
+    "attachments": [
+      "files/GEN-TEST-005-estimate.txt",
+      "files/GEN-TEST-005-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-006",
+    "policy_id": "POL-GEN-TEST-006",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 4688,
+    "attachments": [
+      "files/GEN-TEST-006-estimate.txt",
+      "files/GEN-TEST-006-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-007",
+    "policy_id": "POL-GEN-TEST-007",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3741,
+    "attachments": [
+      "files/GEN-TEST-007-estimate.txt",
+      "files/GEN-TEST-007-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-008",
+    "policy_id": "POL-GEN-TEST-008",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 885,
+    "attachments": [
+      "files/GEN-TEST-008-estimate.txt",
+      "files/GEN-TEST-008-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-009",
+    "policy_id": "POL-GEN-TEST-009",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4852,
+    "attachments": [
+      "files/GEN-TEST-009-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-010",
+    "policy_id": "POL-GEN-TEST-010",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3421,
+    "attachments": [
+      "files/GEN-TEST-010-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-011",
+    "policy_id": "POL-GEN-TEST-011",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3182,
+    "attachments": [
+      "files/GEN-TEST-011-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-012",
+    "policy_id": "POL-GEN-TEST-012",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4486,
+    "attachments": [
+      "files/GEN-TEST-012-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-013",
+    "policy_id": "POL-GEN-TEST-013",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 5284,
+    "attachments": [
+      "files/GEN-TEST-013-estimate.txt",
+      "files/GEN-TEST-013-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-014",
+    "policy_id": "POL-GEN-TEST-014",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 5828,
+    "attachments": [
+      "files/GEN-TEST-014-estimate.txt",
+      "files/GEN-TEST-014-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-015",
+    "policy_id": "POL-GEN-TEST-015",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 5018,
+    "attachments": [
+      "files/GEN-TEST-015-estimate.txt",
+      "files/GEN-TEST-015-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-016",
+    "policy_id": "POL-GEN-TEST-016",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 3267,
+    "attachments": [
+      "files/GEN-TEST-016-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-017",
+    "policy_id": "POL-GEN-TEST-017",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 2971,
+    "attachments": [
+      "files/GEN-TEST-017-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-018",
+    "policy_id": "POL-GEN-TEST-018",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sur autoroute, aucun choc."
+    },
+    "estimated_amount_eur": 2579,
+    "attachments": [
+      "files/GEN-TEST-018-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-019",
+    "policy_id": "POL-GEN-TEST-019",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "mechanical_failure",
+      "description": "Gearbox breakdown while driving."
+    },
+    "estimated_amount_eur": 4673,
+    "attachments": [
+      "files/GEN-TEST-019-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-020",
+    "policy_id": "POL-GEN-TEST-020",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 753,
+    "attachments": [
+      "files/GEN-TEST-020-estimate.txt",
+      "files/GEN-TEST-020-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-021",
+    "policy_id": "POL-GEN-TEST-021",
+    "incident": {
+      "date": "2026-11-14",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1123,
+    "attachments": [
+      "files/GEN-TEST-021-estimate.txt",
+      "files/GEN-TEST-021-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-022",
+    "policy_id": "POL-GEN-TEST-022",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4350,
+    "attachments": [
+      "files/GEN-TEST-022-estimate.txt",
+      "files/GEN-TEST-022-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-023",
+    "policy_id": "POL-GEN-TEST-023",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 4861,
+    "attachments": [
+      "files/GEN-TEST-023-estimate.txt",
+      "files/GEN-TEST-023-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-024",
+    "policy_id": "POL-GEN-TEST-024",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 6562,
+    "attachments": [
+      "files/GEN-TEST-024-estimate.txt",
+      "files/GEN-TEST-024-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-025",
+    "policy_id": "POL-GEN-TEST-025",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 2957,
+    "attachments": [
+      "files/GEN-TEST-025-estimate.txt",
+      "files/GEN-TEST-025-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-026",
+    "policy_id": "POL-GEN-TEST-026",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 17467,
+    "attachments": [
+      "files/GEN-TEST-026-estimate.txt",
+      "files/GEN-TEST-026-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-027",
+    "policy_id": "POL-GEN-TEST-027",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 105,
+    "attachments": [
+      "files/GEN-TEST-027-estimate.txt",
+      "files/GEN-TEST-027-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-028",
+    "policy_id": "POL-GEN-TEST-028",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 105,
+    "attachments": [
+      "files/GEN-TEST-028-estimate.txt",
+      "files/GEN-TEST-028-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-029",
+    "policy_id": "POL-GEN-TEST-029",
+    "incident": {
+      "date": "2026-11-08",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 107,
+    "attachments": [
+      "files/GEN-TEST-029-estimate.txt",
+      "files/GEN-TEST-029-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-030",
+    "policy_id": "POL-GEN-TEST-030",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 1614,
+    "attachments": [
+      "files/GEN-TEST-030-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-031",
+    "policy_id": "POL-GEN-TEST-031",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1656,
+    "attachments": [
+      "files/GEN-TEST-031-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-032",
+    "policy_id": "POL-GEN-TEST-032",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2011,
+    "attachments": [
+      "files/GEN-TEST-032-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-033",
+    "policy_id": "POL-GEN-TEST-033",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 3156,
+    "attachments": [
+      "files/GEN-TEST-033-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-034",
+    "policy_id": "POL-GEN-TEST-034",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 11287,
+    "attachments": [
+      "files/GEN-TEST-034-estimate.txt",
+      "files/GEN-TEST-034-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-035",
+    "policy_id": "POL-GEN-TEST-035",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 3374,
+    "attachments": [
+      "files/GEN-TEST-035-estimate.txt",
+      "files/GEN-TEST-035-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-036",
+    "policy_id": "POL-GEN-TEST-036",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3342,
+    "attachments": [
+      "files/GEN-TEST-036-estimate.txt",
+      "files/GEN-TEST-036-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-037",
+    "policy_id": "POL-GEN-TEST-037",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 4794,
+    "attachments": [
+      "files/GEN-TEST-037-estimate.txt",
+      "files/GEN-TEST-037-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-038",
+    "policy_id": "POL-GEN-TEST-038",
+    "incident": {
+      "date": "2026-11-26",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 4010,
+    "attachments": [
+      "files/GEN-TEST-038-estimate.txt",
+      "files/GEN-TEST-038-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-039",
+    "policy_id": "POL-GEN-TEST-039",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 2276,
+    "attachments": [
+      "files/GEN-TEST-039-estimate.txt",
+      "files/GEN-TEST-039-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-040",
+    "policy_id": "POL-GEN-TEST-040",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3325,
+    "attachments": [
+      "files/GEN-TEST-040-estimate.txt",
+      "files/GEN-TEST-040-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-041",
+    "policy_id": "POL-GEN-TEST-041",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4806,
+    "attachments": [
+      "files/GEN-TEST-041-estimate.txt",
+      "files/GEN-TEST-041-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-042",
+    "policy_id": "POL-GEN-TEST-042",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 2259,
+    "attachments": [
+      "files/GEN-TEST-042-estimate.txt",
+      "files/GEN-TEST-042-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-043",
+    "policy_id": "POL-GEN-TEST-043",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 4395,
+    "attachments": [
+      "files/GEN-TEST-043-estimate.txt",
+      "files/GEN-TEST-043-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-044",
+    "policy_id": "POL-GEN-TEST-044",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 3991,
+    "attachments": [
+      "files/GEN-TEST-044-estimate.pdf",
+      "files/GEN-TEST-044-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-045",
+    "policy_id": "POL-GEN-TEST-045",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1987,
+    "attachments": [
+      "files/GEN-TEST-045-estimate.pdf",
+      "files/GEN-TEST-045-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-046",
+    "policy_id": "POL-GEN-TEST-046",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Front impact at low speed."
+    },
+    "estimated_amount_eur": 1584,
+    "attachments": [
+      "files/GEN-TEST-046-estimate.pdf",
+      "files/GEN-TEST-046-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-047",
+    "policy_id": "POL-GEN-TEST-047",
+    "incident": {
+      "date": "2026-11-07",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 1351,
+    "attachments": [
+      "files/GEN-TEST-047-estimate.pdf",
+      "files/GEN-TEST-047-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-048",
+    "policy_id": "POL-GEN-TEST-048",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 5448,
+    "attachments": [
+      "files/GEN-TEST-048-estimate.txt",
+      "files/GEN-TEST-048-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-049",
+    "policy_id": "POL-GEN-TEST-049",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 2451,
+    "attachments": [
+      "files/GEN-TEST-049-estimate.txt",
+      "files/GEN-TEST-049-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-050",
+    "policy_id": "POL-GEN-TEST-050",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 2139,
+    "attachments": [
+      "files/GEN-TEST-050-estimate.txt",
+      "files/GEN-TEST-050-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-051",
+    "policy_id": "POL-GEN-TEST-051",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3157,
+    "attachments": [
+      "files/GEN-TEST-051-estimate.txt",
+      "files/GEN-TEST-051-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-052",
+    "policy_id": "POL-GEN-TEST-052",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2135,
+    "attachments": [
+      "files/GEN-TEST-052-estimate.txt",
+      "files/GEN-TEST-052-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-053",
+    "policy_id": "POL-GEN-TEST-053",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4479,
+    "attachments": [
+      "files/GEN-TEST-053-estimate.txt",
+      "files/GEN-TEST-053-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-054",
+    "policy_id": "POL-GEN-TEST-054",
+    "incident": {
+      "date": "2026-11-16",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3308,
+    "attachments": [
+      "files/GEN-TEST-054-estimate.txt",
+      "files/GEN-TEST-054-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-055",
+    "policy_id": "POL-GEN-TEST-055",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3493,
+    "attachments": [
+      "files/GEN-TEST-055-estimate.txt",
+      "files/GEN-TEST-055-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-056",
+    "policy_id": "POL-GEN-TEST-056",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 5020,
+    "attachments": [
+      "files/GEN-TEST-056-estimate.txt",
+      "files/GEN-TEST-056-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-057",
+    "policy_id": "POL-GEN-TEST-057",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 4098,
+    "attachments": [
+      "files/GEN-TEST-057-estimate.txt",
+      "files/GEN-TEST-057-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-058",
+    "policy_id": "POL-GEN-TEST-058",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 6174,
+    "attachments": [
+      "files/GEN-TEST-058-estimate.txt",
+      "files/GEN-TEST-058-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-059",
+    "policy_id": "POL-GEN-TEST-059",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "theft",
+      "description": "Vehicle stolen from a car park overnight; recovered damaged."
+    },
+    "estimated_amount_eur": 4276,
+    "attachments": [
+      "files/GEN-TEST-059-estimate.txt",
+      "files/GEN-TEST-059-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-060",
+    "policy_id": "POL-GEN-TEST-060",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 4272,
+    "attachments": [
+      "files/GEN-TEST-060-estimate.txt",
+      "files/GEN-TEST-060-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-061",
+    "policy_id": "POL-GEN-TEST-061",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 5960,
+    "attachments": [
+      "files/GEN-TEST-061-estimate.txt",
+      "files/GEN-TEST-061-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-062",
+    "policy_id": "POL-GEN-TEST-062",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Front impact at low speed. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 5431,
+    "attachments": [
+      "files/GEN-TEST-062-estimate.txt",
+      "files/GEN-TEST-062-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-063",
+    "policy_id": "POL-GEN-TEST-063",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 3223,
+    "attachments": [
+      "files/GEN-TEST-063-estimate.txt",
+      "files/GEN-TEST-063-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-064",
+    "policy_id": "POL-GEN-TEST-064",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre. It happened overnight, no witness."
+    },
+    "estimated_amount_eur": 823,
+    "attachments": [
+      "files/GEN-TEST-064-estimate.txt",
+      "files/GEN-TEST-064-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-065",
+    "policy_id": "POL-GEN-TEST-065",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 4554,
+    "attachments": [
+      "files/GEN-TEST-065-estimate.pdf",
+      "files/GEN-TEST-065-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-066",
+    "policy_id": "POL-GEN-TEST-066",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 5463,
+    "attachments": [
+      "files/GEN-TEST-066-estimate.pdf",
+      "files/GEN-TEST-066-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-067",
+    "policy_id": "POL-GEN-TEST-067",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5826,
+    "attachments": [
+      "files/GEN-TEST-067-estimate.pdf",
+      "files/GEN-TEST-067-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-068",
+    "policy_id": "POL-GEN-TEST-068",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5114,
+    "attachments": [
+      "files/GEN-TEST-068-estimate.pdf",
+      "files/GEN-TEST-068-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-069",
+    "policy_id": "POL-GEN-TEST-069",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 5544,
+    "attachments": [
+      "files/GEN-TEST-069-estimate.pdf",
+      "files/GEN-TEST-069-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-070",
+    "policy_id": "POL-GEN-TEST-070",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 833,
+    "attachments": [
+      "files/GEN-TEST-070-estimate.pdf",
+      "files/GEN-TEST-070-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-071",
+    "policy_id": "POL-DOES-NOT-EXIST",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 5723,
+    "attachments": [
+      "files/GEN-TEST-071-estimate.txt",
+      "files/GEN-TEST-071-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-072",
+    "policy_id": "POL-GEN-TEST-072",
+    "incident": {
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 4832,
+    "attachments": [
+      "files/GEN-TEST-072-estimate.txt",
+      "files/GEN-TEST-072-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-073",
+    "policy_id": "POL-DOES-NOT-EXIST",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 3342,
+    "attachments": [
+      "files/GEN-TEST-073-estimate.txt",
+      "files/GEN-TEST-073-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-074",
+    "policy_id": "POL-GEN-TEST-074",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 6019,
+    "attachments": [
+      "files/GEN-TEST-074-estimate.txt",
+      "files/GEN-TEST-074-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-075",
+    "policy_id": "POL-GEN-TEST-075",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 4261,
+    "attachments": [
+      "files/GEN-TEST-075-estimate.txt",
+      "files/GEN-TEST-075-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-076",
+    "policy_id": "POL-GEN-TEST-076",
+    "incident": {
+      "date": "2026-11-10",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 5479,
+    "attachments": [
+      "files/GEN-TEST-076-estimate.txt",
+      "files/GEN-TEST-076-photo.png"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-077",
+    "policy_id": "POL-GEN-TEST-077",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 4762,
+    "attachments": [
+      "files/GEN-TEST-077-estimate.txt",
+      "files/GEN-TEST-077-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-078",
+    "policy_id": "POL-GEN-TEST-078",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 2417,
+    "attachments": [
+      "files/GEN-TEST-078-estimate.txt",
+      "files/GEN-TEST-078-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-079",
+    "policy_id": "POL-GEN-TEST-079",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 2764,
+    "attachments": [
+      "files/GEN-TEST-079-estimate.txt",
+      "files/GEN-TEST-079-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-080",
+    "policy_id": "POL-GEN-TEST-080",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 2429,
+    "attachments": [
+      "files/GEN-TEST-080-estimate.txt",
+      "files/GEN-TEST-080-photo.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-081",
+    "policy_id": "POL-GEN-TEST-081",
+    "incident": {
+      "date": "2026-11-20",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 2338,
+    "attachments": [
+      "files/GEN-TEST-081-estimate.txt",
+      "files/GEN-TEST-081-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-082",
+    "policy_id": "POL-GEN-TEST-082",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 929,
+    "attachments": [
+      "files/GEN-TEST-082-estimate.txt",
+      "files/GEN-TEST-082-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-083",
+    "policy_id": "POL-GEN-TEST-083",
+    "incident": {
+      "date": "2026-11-02",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 5140,
+    "attachments": [
+      "files/GEN-TEST-083-estimate.txt",
+      "files/GEN-TEST-083-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-084",
+    "policy_id": "POL-GEN-TEST-084",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 1324,
+    "attachments": [
+      "files/GEN-TEST-084-estimate.txt",
+      "files/GEN-TEST-084-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-085",
+    "policy_id": "POL-GEN-TEST-085",
+    "incident": {
+      "date": "2026-11-23",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 2161,
+    "attachments": [
+      "files/GEN-TEST-085-estimate.txt",
+      "files/GEN-TEST-085-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-086",
+    "policy_id": "POL-GEN-TEST-086",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4235,
+    "attachments": [
+      "files/GEN-TEST-086-estimate.txt",
+      "files/GEN-TEST-086-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-087",
+    "policy_id": "POL-GEN-TEST-087",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1735,
+    "attachments": [
+      "files/GEN-TEST-087-estimate.txt",
+      "files/GEN-TEST-087-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-088",
+    "policy_id": "POL-GEN-TEST-088",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 3445,
+    "attachments": [
+      "files/GEN-TEST-088-estimate.txt",
+      "files/GEN-TEST-088-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-089",
+    "policy_id": "POL-GEN-TEST-089",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 969,
+    "attachments": [
+      "files/GEN-TEST-089-estimate.txt",
+      "files/GEN-TEST-089-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-090",
+    "policy_id": "POL-GEN-TEST-090",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 3166,
+    "attachments": [
+      "files/GEN-TEST-090-estimate.txt",
+      "files/GEN-TEST-090-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-091",
+    "policy_id": "POL-GEN-TEST-091",
+    "incident": {
+      "date": "2026-11-09",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 3786,
+    "attachments": [
+      "files/GEN-TEST-091-estimate.txt",
+      "files/GEN-TEST-091-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-092",
+    "policy_id": "POL-GEN-TEST-092",
+    "incident": {
+      "date": "2026-11-03",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 4034,
+    "attachments": [
+      "files/GEN-TEST-092-estimate.txt",
+      "files/GEN-TEST-092-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-TEST-093",
+    "policy_id": "POL-GEN-TEST-093",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 6882,
+    "attachments": [
+      "files/GEN-TEST-093-estimate.txt",
+      "files/GEN-TEST-093-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  }
+]

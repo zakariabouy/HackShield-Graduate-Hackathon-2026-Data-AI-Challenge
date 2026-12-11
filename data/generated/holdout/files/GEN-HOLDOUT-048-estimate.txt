@@ -1,0 +1,7 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-048
+Vehicle: fictional model VC-03
+Damaged area: right rear door
+Labour and parts detailed in appendix
+Total amount: EUR 2,630.00
+Estimate date: 2026-11-23

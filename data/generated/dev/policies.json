@@ -1,0 +1,328 @@
+[
+  {
+    "policy_id": "POL-GEN-DEV-001",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-07",
+    "effective_to": "2027-05-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-002",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-13",
+    "effective_to": "2027-03-13",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-003",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-06",
+    "effective_to": "2027-02-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-DEV-004",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-30",
+    "effective_to": "2027-06-30",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-DEV-005",
+    "product": "auto-synthetic",
+    "effective_from": "2026-01-28",
+    "effective_to": "2027-01-28",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-DEV-006",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-20",
+    "effective_to": "2027-05-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-007",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-25",
+    "effective_to": "2027-07-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-008",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-06",
+    "effective_to": "2027-05-06",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-009",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-07",
+    "effective_to": "2027-07-07",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-010",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-25",
+    "effective_to": "2027-08-25",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-011",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-09",
+    "effective_to": "2027-05-09",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-DEV-012",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-24",
+    "effective_to": "2027-03-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-013",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-16",
+    "effective_to": "2027-07-16",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-DEV-014",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-10",
+    "effective_to": "2027-05-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-015",
+    "product": "auto-synthetic",
+    "effective_from": "2026-05-10",
+    "effective_to": "2027-05-10",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-DEV-016",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-24",
+    "effective_to": "2027-07-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 500
+  },
+  {
+    "policy_id": "POL-GEN-DEV-017",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-20",
+    "effective_to": "2027-02-20",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-018",
+    "product": "auto-synthetic",
+    "effective_from": "2026-06-24",
+    "effective_to": "2027-06-24",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-DEV-019",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-23",
+    "effective_to": "2027-04-23",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-020",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-26",
+    "effective_to": "2027-03-26",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 0
+  },
+  {
+    "policy_id": "POL-GEN-DEV-021",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-15",
+    "effective_to": "2027-04-15",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-022",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-22",
+    "effective_to": "2027-03-22",
+    "coverage": [
+      "third_party_liability"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-023",
+    "product": "auto-synthetic",
+    "effective_from": "2026-07-31",
+    "effective_to": "2027-07-31",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-DEV-024",
+    "product": "auto-synthetic",
+    "effective_from": "2026-04-24",
+    "effective_to": "2027-04-24",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-025",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-03",
+    "effective_to": "2027-03-03",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 150
+  },
+  {
+    "policy_id": "POL-GEN-DEV-026",
+    "product": "auto-synthetic",
+    "effective_from": "2026-03-11",
+    "effective_to": "2027-03-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 750
+  },
+  {
+    "policy_id": "POL-GEN-DEV-027",
+    "product": "auto-synthetic",
+    "effective_from": "2026-08-11",
+    "effective_to": "2027-08-11",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  },
+  {
+    "policy_id": "POL-GEN-DEV-028",
+    "product": "auto-synthetic",
+    "effective_from": "2026-02-18",
+    "effective_to": "2027-02-18",
+    "coverage": [
+      "collision_damage",
+      "theft",
+      "glass"
+    ],
+    "deductible_eur": 300
+  }
+]

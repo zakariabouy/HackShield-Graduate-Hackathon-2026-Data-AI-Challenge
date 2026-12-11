@@ -1,0 +1,7 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-021
+Vehicule: modele fictif VC-02
+Zone: hayon et pare-chocs arriere
+Main d'oeuvre et pieces detaillees en annexe
+Montant total TTC: 5550,00 EUR
+Date du devis: 2026-11-27

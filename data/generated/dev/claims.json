@@ -1,0 +1,414 @@
+[
+  {
+    "claim_id": "GEN-DEV-001",
+    "policy_id": "POL-GEN-DEV-001",
+    "incident": {
+      "date": "2026-11-11",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1757,
+    "attachments": [
+      "files/GEN-DEV-001-estimate.txt",
+      "files/GEN-DEV-001-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-002",
+    "policy_id": "POL-GEN-DEV-002",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5014,
+    "attachments": [
+      "files/GEN-DEV-002-estimate.txt",
+      "files/GEN-DEV-002-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-003",
+    "policy_id": "POL-GEN-DEV-003",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 3724,
+    "attachments": [
+      "files/GEN-DEV-003-estimate.txt",
+      "files/GEN-DEV-003-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-004",
+    "policy_id": "POL-GEN-DEV-004",
+    "incident": {
+      "date": "2026-11-24",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 3545,
+    "attachments": [
+      "files/GEN-DEV-004-estimate.txt",
+      "files/GEN-DEV-004-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-005",
+    "policy_id": "POL-GEN-DEV-005",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Hit a bollard with the front bumper."
+    },
+    "estimated_amount_eur": 4363,
+    "attachments": [
+      "files/GEN-DEV-005-estimate.txt",
+      "files/GEN-DEV-005-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-006",
+    "policy_id": "POL-GEN-DEV-006",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 5630,
+    "attachments": [
+      "files/GEN-DEV-006-estimate.txt",
+      "files/GEN-DEV-006-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-007",
+    "policy_id": "POL-GEN-DEV-007",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 1183,
+    "attachments": [
+      "files/GEN-DEV-007-estimate.txt",
+      "files/GEN-DEV-007-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-008",
+    "policy_id": "POL-GEN-DEV-008",
+    "incident": {
+      "date": "2026-11-05",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 1898,
+    "attachments": [
+      "files/GEN-DEV-008-estimate.txt",
+      "files/GEN-DEV-008-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-009",
+    "policy_id": "POL-GEN-DEV-009",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 5964,
+    "attachments": [
+      "files/GEN-DEV-009-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-010",
+    "policy_id": "POL-GEN-DEV-010",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 5578,
+    "attachments": [
+      "files/GEN-DEV-010-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-011",
+    "policy_id": "POL-GEN-DEV-011",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Choc arriere en marche arriere."
+    },
+    "estimated_amount_eur": 5153,
+    "attachments": [
+      "files/GEN-DEV-011-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-012",
+    "policy_id": "POL-GEN-DEV-012",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "collision",
+      "description": "Choc lateral gauche lors d'une manoeuvre."
+    },
+    "estimated_amount_eur": 3279,
+    "attachments": [
+      "files/GEN-DEV-012-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-013",
+    "policy_id": "POL-GEN-DEV-013",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "collision",
+      "description": "Lateral impact on the left side while parking."
+    },
+    "estimated_amount_eur": 4226,
+    "attachments": [
+      "files/GEN-DEV-013-estimate.txt",
+      "files/GEN-DEV-013-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-014",
+    "policy_id": "POL-GEN-DEV-014",
+    "incident": {
+      "date": "2026-11-01",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 1493,
+    "attachments": [
+      "files/GEN-DEV-014-estimate.txt",
+      "files/GEN-DEV-014-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-015",
+    "policy_id": "POL-GEN-DEV-015",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Scraped a pillar with the driver side door."
+    },
+    "estimated_amount_eur": 4123,
+    "attachments": [
+      "files/GEN-DEV-015-estimate.txt",
+      "files/GEN-DEV-015-photo-left.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-016",
+    "policy_id": "POL-GEN-DEV-016",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "mechanical_failure",
+      "description": "Engine failure without a collision."
+    },
+    "estimated_amount_eur": 2085,
+    "attachments": [
+      "files/GEN-DEV-016-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-017",
+    "policy_id": "POL-GEN-DEV-017",
+    "incident": {
+      "date": "2026-11-13",
+      "type": "mechanical_failure",
+      "description": "Engine failure without a collision."
+    },
+    "estimated_amount_eur": 6245,
+    "attachments": [
+      "files/GEN-DEV-017-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-018",
+    "policy_id": "POL-GEN-DEV-018",
+    "incident": {
+      "date": "2026-11-21",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sur autoroute, aucun choc."
+    },
+    "estimated_amount_eur": 874,
+    "attachments": [
+      "files/GEN-DEV-018-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-019",
+    "policy_id": "POL-GEN-DEV-019",
+    "incident": {
+      "date": "2026-11-15",
+      "type": "mechanical_failure",
+      "description": "Panne moteur sur autoroute, aucun choc."
+    },
+    "estimated_amount_eur": 2270,
+    "attachments": [
+      "files/GEN-DEV-019-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-020",
+    "policy_id": "POL-GEN-DEV-020",
+    "incident": {
+      "date": "2026-11-22",
+      "type": "collision",
+      "description": "Side impact on the right side at a junction."
+    },
+    "estimated_amount_eur": 4467,
+    "attachments": [
+      "files/GEN-DEV-020-estimate.txt",
+      "files/GEN-DEV-020-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-021",
+    "policy_id": "POL-GEN-DEV-021",
+    "incident": {
+      "date": "2026-11-25",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 5785,
+    "attachments": [
+      "files/GEN-DEV-021-estimate.txt",
+      "files/GEN-DEV-021-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-022",
+    "policy_id": "POL-GEN-DEV-022",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Choc sur le cote droit dans un parking."
+    },
+    "estimated_amount_eur": 4523,
+    "attachments": [
+      "files/GEN-DEV-022-estimate.txt",
+      "files/GEN-DEV-022-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-023",
+    "policy_id": "POL-GEN-DEV-023",
+    "incident": {
+      "date": "2026-11-12",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 23100,
+    "attachments": [
+      "files/GEN-DEV-023-estimate.txt",
+      "files/GEN-DEV-023-photo-right.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-024",
+    "policy_id": "POL-GEN-DEV-024",
+    "incident": {
+      "date": "2026-11-04",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 16184,
+    "attachments": [
+      "files/GEN-DEV-024-estimate.txt",
+      "files/GEN-DEV-024-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-025",
+    "policy_id": "POL-GEN-DEV-025",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 4065,
+    "attachments": [
+      "files/GEN-DEV-025-estimate.txt",
+      "files/GEN-DEV-025-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-026",
+    "policy_id": "POL-GEN-DEV-026",
+    "incident": {
+      "date": "2026-11-18",
+      "type": "collision",
+      "description": "Major damage reported after an alleged overnight incident."
+    },
+    "estimated_amount_eur": 14607,
+    "attachments": [
+      "files/GEN-DEV-026-estimate.txt",
+      "files/GEN-DEV-026-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-027",
+    "policy_id": "POL-GEN-DEV-027",
+    "incident": {
+      "date": "2026-11-06",
+      "type": "collision",
+      "description": "Rear-ended at a traffic light."
+    },
+    "estimated_amount_eur": 105,
+    "attachments": [
+      "files/GEN-DEV-027-estimate.txt",
+      "files/GEN-DEV-027-photo-rear.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "GEN-DEV-028",
+    "policy_id": "POL-GEN-DEV-028",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Choc avant contre un vehicule a l'arret."
+    },
+    "estimated_amount_eur": 119,
+    "attachments": [
+      "files/GEN-DEV-028-estimate.txt",
+      "files/GEN-DEV-028-photo-front.svg"
+    ],
+    "reported_by": "policyholder"
+  }
+]
