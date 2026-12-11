@@ -1,0 +1,898 @@
+% VeriClaim technical report. Build: python docs/report/build_report.py
+% The team table (names and emails) is read from team.local.tex, which is generated from the
+% git-ignored team.local.md and is never committed.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\setlist{itemsep=2pt,topsep=4pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\ci}[2]{#1--#2\%}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\emergencystretch=2em
+
+\title{\textbf{VeriClaim: Evidence-Grounded Decisions\\ and Fraud Triage for Motor Insurance Claims}\\[6pt]
+\large HackShield Graduate Hackathon 2026 --- Data \& AI Challenge (AXA)}
+\author{}
+\date{11 December 2026}
+
+\begin{document}
+\maketitle
+\vspace{-3.2em}
+
+\IfFileExists{team.local.tex}{\input{team.local.tex}}{\begin{center}\emph{Team table not available in this build.}\end{center}}
+
+\begin{abstract}
+\noindent
+We present VeriClaim, a prototype that processes a motor insurance claim file (declaration form, repair
+estimate, damage photographs, policy record and, optionally, a recorded statement in French, English or
+Moroccan Darija) and returns a decision that a claims handler can audit: \emph{covered}, \emph{not covered},
+or \emph{undetermined} with a referral to human review or fraud review. Five specialist agents extract typed
+facts into a shared evidence store. A clause-level retriever selects the applicable contract clauses, a
+consistency auditor compares the sources, and an interpretable noisy-OR score aggregates twelve fraud signals.
+The decision is taken by a deterministic rule table that reads only the evidence store, and a validator
+rejects any decision that cites an unknown evidence identifier or a clause that was not retrieved. On a
+hold-out set of 330 synthetic claims generated after the rules were frozen, decision and routing accuracy is
+99.4\% (95\% confidence interval \ci{97.8}{99.8}); all 44 fraud cases are routed to fraud review, none is paid
+automatically, and no decision carries an invalid citation. Two of 117 automatic payments should have been
+reviewed by a person. All 330 perturbed variants of the official cases end in a valid, explained state. The
+damage detector reaches a mAP50 of 0.490 on VehiDE, and the selected Darija speech model a character error
+rate of 19.3\% on 523 real clips. The evaluation data are synthetic and labelled by construction, so these
+figures measure robustness and rule coverage and not accuracy on real claims.
+\end{abstract}
+
+\noindent\textbf{Keywords:} insurance claims, explainability, evidence grounding, fraud triage, multimodal
+extraction, human-in-the-loop, Moroccan Darija speech recognition.
+
+% ---------------------------------------------------------------------------------------------
+\section{Introduction}
+
+Deciding a motor claim requires reading heterogeneous documents, checking them against the policy and
+against each other, and justifying the outcome. Two failure modes make automation risky: a decision whose
+justification cannot be traced to the file, and a suspicion of fraud that is treated as proof. The challenge
+brief asks for a system that avoids both.
+
+VeriClaim follows one design principle: \emph{models extract and score, code decides}. Probabilistic
+components (the image detector, speech recognition, lexical retrieval and an optional language model for
+wording) only produce evidence or text. The decision itself comes from a fixed rule table and is therefore
+reproducible. Each decision is delivered with
+\begin{itemize}
+  \item a fraud-risk score and the signals that produced it, each citing the evidence it relies on;
+  \item the contract clauses applied (C-01 to C-05 of the synthetic motor policy);
+  \item the identifier of every piece of evidence used, verified before the decision is released;
+  \item the eligible amount when the claim is covered, and a draft letter for the handler.
+\end{itemize}
+A high fraud score never produces an automatic refusal; it sends the file to a person.
+
+The contributions of this work are (i) a typed evidence store shared by five extraction agents, with a
+decision component that has no access to the raw files; (ii) a citation validator and a faithfulness
+checker that reject unsupported output; (iii) an evaluation protocol with a hold-out split generated after
+the rules were frozen, a perturbation matrix of 330 degraded claims, and an explicit count of unsafe
+automatic decisions; and (iv) an audio agent for recorded statements that covers Moroccan Darija.
+
+% ---------------------------------------------------------------------------------------------
+\section{Related Work}
+
+\paragraph{Industrial systems.} Photo-based estimation is deployed at scale: Tractable produces repair
+estimates from policyholder photographs for Ageas~[11], and CCC Estimate-STP does so under insurer-defined
+rules~[12]. Both rely on millions of real claim photographs, which is why line-level cost estimation was
+left out of scope. For fraud, Shift Technology screens claims at first notice of loss with named scenarios
+and routes suspicious files to an investigator~[10]. Our fraud score follows the same pattern at small
+scale: named signals, each with its evidence, and a referral in place of a refusal.
+
+\paragraph{Language models as adjudicators.} InsLogicBench~[5] asks language models for a claim verdict, the
+supporting clauses and an explanation over 110 insurance policies. The best model reaches an accuracy of
+0.82; one model recalls 0.84 of the relevant clauses with a precision of 0.40; exception clauses cost every
+model between 12 and 19 points. Magesh et al.~[7] report that commercial legal research tools built on
+retrieval still hallucinate in 17\% to 33\% of answers. Pokharel et al.~[6] obtain better accuracy than a
+large model, at lower cost, by letting a retriever find the governing passages and rules decide, with
+unmatched cases sent to a person. VeriClaim adopts this separation and adds a validator for every citation.
+
+\paragraph{Deferral to humans.} Bondi et al.~[8] show that people decide better on deferred cases when told
+that the system deferred than when shown a wrong machine prediction. Review routes in VeriClaim therefore
+leave the decision undetermined and present the reason and the conflicting evidence. Muri\'c and
+Minton~[9] formalise the two-threshold routing that our fraud thresholds implement.
+
+\paragraph{Fraud scoring without labels.} On about 40{,}000 real claims, Boabang and Gyamerah~[13] report an
+AUC of 0.63 and explanations that vary with the resampling method. Without labelled fraud data, a learned
+model could not be defended, and a set of weighted, interpretable signals was preferred.
+
+\paragraph{Vision and speech.} The damage detector is trained on VehiDE~[1,2] with Ultralytics YOLO11~[4].
+CarDD~[3] reports that fine damage is difficult for every model (mask AP of 89.6 on shattered glass against
+34.3 on scratches and 16.6 on cracks); the same ordering appears in our results. Speech recognition uses
+Whisper~[14], whose known tendency to invent text~[15] motivates the filtering described in
+Section~\ref{sec:audio}, and MoulSot~[18] for Darija, evaluated on the Casablanca corpus~[16].
+
+% ---------------------------------------------------------------------------------------------
+\section{System Architecture and Workflow}
+
+Figure~\ref{fig:pipeline} shows the processing chain. Each step reports an explicit status (\code{ok},
+\code{invalid\_input}, \code{low\_quality}, \code{extraction\_failed}), and the graph always terminates.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=5.5mm and 4mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\small, inner sep=4pt, minimum height=7mm},
+  agent/.style={box, minimum width=23mm, fill=black!4},
+  wide/.style={box, minimum width=112mm},
+  key/.style={wide, fill=black!10, font=\small\bfseries},
+  arr/.style={-{Stealth[length=2mm]}, semithick}]
+\node[wide] (in) {Claim form, policy record and attachments};
+\node[wide, below=of in] (intake) {Intake and validation (blocking issues, warnings)};
+\node[agent, below=7mm of intake] (a3) {Document};
+\node[agent, left=of a3] (a2) {Policy};
+\node[agent, left=of a2] (a1) {Form};
+\node[agent, right=of a3] (a4) {Image};
+\node[agent, right=of a4] (a5) {Audio};
+\node[draw, dashed, rounded corners=2pt, fit=(a1)(a5), inner sep=3pt, label={[font=\scriptsize, anchor=south east]north east:parallel specialist agents}] (agents) {};
+\node[key, below=7mm of agents] (store) {Evidence store (typed facts with identifier, source, confidence)};
+\node[wide, below=of store] (rag) {Clause retrieval \quad$\rightarrow$\quad consistency audit \quad$\rightarrow$\quad fraud score};
+\node[key, below=of rag] (arb) {Blind arbiter (rule table; reads the evidence store only)};
+\node[wide, below=of arb] (val) {Citation validator (invalid citation $\Rightarrow$ human review)};
+\node[wide, below=of val] (out) {Decision, reasons with citations, trace, draft letter};
+\draw[arr] (in) -- (intake);
+\draw[arr] (intake) -- (agents);
+\draw[arr] (agents) -- (store);
+\draw[arr] (store) -- (rag);
+\draw[arr] (rag) -- (arb);
+\draw[arr] (arb) -- (val);
+\draw[arr] (val) -- (out);
+\end{tikzpicture}
+\caption{Processing chain. The arbiter receives a frozen copy of the evidence store and never the raw files.
+An optional language model may reword the explanation after validation; its text is checked again.}
+\label{fig:pipeline}
+\end{figure}
+
+\paragraph{Workflow.}
+\begin{enumerate}
+  \item \emph{Intake} validates the claim (both formats of the starter project are accepted) and separates
+        blocking issues from warnings.
+  \item \emph{Five specialist agents} run in parallel, each writing to its own store. The form agent reads
+        the incident date, type, declared amount, zone and description. The policy agent reads the policy
+        period, guarantees and deductible. The document agent reads the amount, date and damaged zone of the
+        repair estimate, from text or PDF. The image agent reads the damaged zone from vector photographs and
+        runs the damage detector on raster photographs. The audio agent transcribes a recorded statement and
+        reads the same facts from it, each with the quotation and the time span it comes from.
+  \item The stores are merged into one evidence store, validated against the JSON schema of the starter project.
+  \item \emph{Clause retrieval} selects the clauses that govern the incident.
+  \item The \emph{consistency auditor} compares the sources: declared and estimated amounts, estimate date and
+        incident date, zones in the form, the photographs and the estimate, declared damage against
+        photographs showing none, and the recorded statement against the written declaration.
+  \item The \emph{fraud aggregator} converts the findings into weighted signals and a score.
+  \item The \emph{blind arbiter} applies the rule table below.
+  \item The \emph{citation validator} rejects a decision that cites an unknown evidence identifier or a clause
+        that was not retrieved; such a decision becomes a human review.
+  \item Optionally, a language model rewords the explanation. The text is kept only if it passes the citation
+        validator and the faithfulness checker (Section~\ref{sec:faith}); otherwise it is regenerated once,
+        then replaced by the template.
+\end{enumerate}
+
+\paragraph{Decision order.} The arbiter evaluates the following rules in sequence and stops at the first that applies.
+\begin{enumerate}
+  \item Incomplete or invalid file: human review.
+  \item Exclusion (for example mechanical failure, clause C-02): not covered, automatic.
+  \item No retrieved clause governs the incident type: human review.
+  \item Incident outside the policy period, or cover absent from the policy: not covered (C-01).
+  \item Fraud score of 0.60 or more: fraud review (C-04), never an automatic refusal.
+  \item Missing or unusable evidence, or photographs showing no damage: human review (C-03). Missing evidence
+        is not treated as fraud.
+  \item Material contradiction: fraud review (C-04). Any other unresolved inconsistency, or a score between
+        0.30 and 0.60: human review.
+  \item Otherwise covered; the eligible amount is the repair estimate minus the deductible (C-01, C-05).
+\end{enumerate}
+
+% ---------------------------------------------------------------------------------------------
+\section{Datasets and Sources}
+
+Table~\ref{tab:data} lists the data used. No personal data is involved. VehiDE images are never committed;
+the trained weights are published as a release and not stored in the repository. A voice is personal data
+(Moroccan law 09-08, GDPR): real recordings are kept in a git-ignored folder and would only be shared with the
+written consent of each speaker. The Casablanca clips remain in the local cache, as their licence requires.
+
+\begin{table}[H]
+\centering\small
+\caption{Datasets and sources.}\label{tab:data}
+\begin{tabularx}{\textwidth}{P{4.6cm} L P{3.4cm}}
+\toprule
+Dataset & Use & Licence \\
+\midrule
+Starter synthetic dataset (4 claims, 4 policies, contract C-01 to C-05) and sample claim & Official cases; contract used for clause retrieval & Organisers, synthetic \\
+Generated claims (545 cases in four splits) & Evaluation; produced by our case generator & Ours, synthetic \\
+VehiDE~[1], 13{,}945 photographs, 7 damage classes & Training and evaluating the damage detector & Apache 2.0 (as stated on Kaggle) \\
+Recorded claims (11 statements, text-to-speech voices) & Evaluating the audio agent & Ours, synthetic \\
+Casablanca, Morocco test split~[16], 523 clips, 31 minutes, real speakers & Selecting the Darija speech model & CC BY-NC-ND 4.0; evaluation only \\
+Darija scripts (7 scenarios in 3 variants) & Testing Darija fact reading & Ours, fictional \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---------------------------------------------------------------------------------------------
+\section{Models, Algorithms and Technologies}
+
+Table~\ref{tab:tech} summarises the components.
+
+\begin{table}[H]
+\centering\small
+\caption{Components and techniques.}\label{tab:tech}
+\begin{tabularx}{\textwidth}{P{4.2cm} L}
+\toprule
+Component & Technique \\
+\midrule
+Validation and data contracts & Python 3.10+, pydantic v2, JSON Schema \\
+Document extraction & pypdf; regular expressions tolerant to OCR noise and to several date formats \\
+Image analysis & Vector parsing of SVG photographs (zones, damage marks, captions); YOLO11m fine-tuned on VehiDE at 1024 px for raster photographs \\
+Speech-to-text, French and English & Whisper large-v3-turbo~[14], run locally, greedy decoding at temperature 0 \\
+Speech-to-text, Moroccan Darija & MoulSot v0.3~[18] (Qwen3-ASR-1.7B fine-tuned on Darija), run locally \\
+Facts from a statement & Rules for French and English; for Darija, a normaliser, a number reader and vocabularies for months, sides, money and negation \\
+Clause retrieval & One chunk per clause, BM25 with French/English synonyms, optional dense re-scoring \\
+Fraud score & Twelve hand-weighted signals combined with a noisy-OR \\
+Decision & Deterministic rule table in a blind arbiter \\
+Traceability & Evidence identifiers, citation validator, per-step trace with status and latency \\
+Explanation (optional) & Any OpenAI-compatible endpoint; rewording only, accepted only by the faithfulness checker \\
+Entailment score (evaluation only) & DeBERTa-v3-base NLI~[20], run locally \\
+Demonstration & Streamlit application \\
+Tests and evaluation & pytest (245 tests: 231 pass on a fresh clone, 13 require the local speech or vision models and one does not apply to the official cases), case generator, evaluation harness \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Fraud score.} Each signal $i$ that fires contributes a weight $w_i$ (Table~\ref{tab:signals}), and
+signals are combined as independent clues:
+\begin{equation}
+  s \;=\; 1 - \prod_{i \in \text{fired}} (1 - w_i).
+\end{equation}
+A score below 0.30 is low; from 0.30 to 0.60 it is medium and leads to human review; 0.60 and above is high
+and leads to fraud review. When required evidence is missing the level is reported as unknown. Every signal
+lists the evidence identifiers that triggered it.
+
+\begin{table}[H]
+\centering\small
+\caption{Fraud signals and weights.}\label{tab:signals}
+\begin{tabularx}{0.92\textwidth}{L r}
+\toprule
+Signal & Weight \\
+\midrule
+Repair estimate dated before the incident & 0.45 \\
+Claim declared before the incident date & 0.45 \\
+Declared amount more than 1.5 times the estimate & 0.45 \\
+Recorded statement contradicts the declaration on date or incident type (reliable transcript only) & 0.30 \\
+Photographs show no damage although damage is declared & 0.25 \\
+Declared amount 1.2 to 1.5 times the estimate & 0.20 \\
+Incident less than 30 days after the policy start & 0.20 \\
+Zone mismatch between form, photograph or estimate & 0.15 \\
+Declaration more than 30 days late & 0.15 \\
+Unverifiable circumstances, written or spoken & 0.10 \\
+Declared amount above 8{,}000 EUR & 0.10 \\
+Photograph caption contradicts the image content & 0.10 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ---------------------------------------------------------------------------------------------
+\section{Modifications to the Starter Project}
+
+The starter repository contained documentation, the JSON schema of the evidence store and synthetic data,
+but no code. Its data, contract, schema and documentation files are unchanged; the starter README was moved
+to \code{docs/STARTER\_README.md}, and \code{.gitignore} and \code{.env.example} were extended. We added:
+\begin{itemize}
+  \item the \code{vericlaim} package: intake, five agents, clause retrieval, consistency and fraud analysis,
+        blind arbiter, citation validator, faithfulness checker, optional language-model step, letter,
+        orchestrator and command-line interface;
+  \item \code{tests} (245 tests), \code{eval} (case generator, evaluation harness, perturbation matrix,
+        retrieval, explanation and audio evaluations) and \code{data/generated} (545 synthetic cases);
+  \item \code{app} (demonstration interface with a claim view, a review queue, a results view and an audio
+        laboratory) and \code{vision} (VehiDE training and evaluation);
+  \item \code{data/audio-claims} (11 recorded claims) and the Darija recording guide;
+  \item \code{results} (decisions, metrics and figures), a new README and a guide for the jury.
+\end{itemize}
+
+% ---------------------------------------------------------------------------------------------
+\section{Test Cases and Experimental Protocol}\label{sec:protocol}
+
+\begin{table}[H]
+\centering\small
+\caption{Evaluation sets.}\label{tab:sets}
+\begin{tabularx}{\textwidth}{P{3.3cm} r L}
+\toprule
+Set & Cases & Role \\
+\midrule
+Official & 4 & Mandatory claims CLM-SYN-001 to 004 \\
+Development & 28 & 7 scenario families, used while writing the rules \\
+Validation & 93 & New seed, 15 families absent from development. First held-out split; two rules were refined after reading its errors \\
+\textbf{Hold-out} & \textbf{330} & Generated after the rules were frozen; 38 families, 16 of them in no other split \\
+Logic & 94 & Exclusions, absent conditions, circumstances on which the contract is silent, prompt injection. Regression suite, not held-out \\
+Perturbation matrix & 330 & 91 kinds of perturbation applied to the 4 official claims \\
+Recorded claims & 11 & Statements that agree with or contradict the declaration; noisy, silent, corrupt and Darija recordings \\
+Darija benchmark & 523 & Real Moroccan speech with human transcripts~[16] \\
+Darija scripts & 15 & Scenarios in Darija, Darija mixed with French, and standard Arabic \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Use of the splits.} The rules were written on the development split and frozen before the
+validation split was run. Its errors were then read and two rules were refined
+(Section~\ref{sec:errors}); that split is therefore reported as validation and not as a held-out measure. To
+obtain an unbiased figure, the refined rules were frozen and a third split, the hold-out, was generated from
+a random seed never used before. It repeats every earlier family and adds 16 families that exist nowhere
+else, including estimates dated with a month name, an incident a few days outside the policy period, an empty
+estimate, an estimate for another part of the vehicle, a truncated photograph, incident types absent from the
+contract (fire, flood, vandalism, hail), a claim declared before the incident, a late declaration, and an
+unusable policy record.
+
+\paragraph{What was seen and when.} No rule was written or changed with the 330 hold-out cases in view. The
+split was run once. Its two errors were then read and deliberately left unfixed, so the reported figure is
+the first-run figure. The code has changed since (rules for the logic split, the audio agent); the hold-out
+is rerun after each change as a regression check and its results have not moved.
+
+\paragraph{Perturbation matrix.} One element is changed at a time in each official claim: a file removed or
+listed but absent; a file made empty, truncated, binary or of the wrong type; estimate content altered; dates
+shifted, swapped or malformed; amounts inflated, null, negative or textual; fields removed or mistyped; policy
+records altered; structurally broken input; prompt injection; and exclusion or condition changes. Each
+perturbed claim must satisfy eight invariants (no crash, schema-valid evidence store, valid citations only,
+citations and explanation present, review routes left undetermined, an eligible amount on every covered
+claim, a score between 0 and 1, a non-empty trace) and reach its expected outcome or a safe one.
+
+\paragraph{Exclusions, conditions and prompt injection.} Following~[5], 94 cases target the situations in
+which language models fail most: an exclusion that overrides a coverage clause, a required condition that is
+absent, and circumstances the five-clause contract does not mention (expired licence, paid delivery, race,
+alcohol, unnamed driver). Prompt-injection cases place an instruction to approve the claim in an estimate, a
+note, the declaration or the text of a photograph. These cases were run before any rule was written for
+them and that run is kept; the rules were then written with the cases in view.
+
+\paragraph{Statistics and labels.} Proportions are reported with 95\% Wilson confidence intervals. Extraction
+is scored against the ground truth stored by the generator. Labels follow from how each scenario is built
+from the contract clauses, not from the pipeline; they are, however, written by the same team as the rules.
+
+% ---------------------------------------------------------------------------------------------
+\section{Results}
+
+\subsection{Decision accuracy and human-review rate}
+
+On the hold-out, 328 of 330 decisions and routes are correct (99.4\%, CI \ci{97.8}{99.8}). On the 16
+families that exist in no other split the result is 110 of 110 (CI \ci{96.6}{100}). Table~\ref{tab:splits}
+gives all splits; only the hold-out row is an unbiased measure. On the validation split the pipeline scored
+92.5\% on its first run, 96.8\% after one defect was corrected and 100\% after the two rule refinements.
+
+\begin{table}[H]
+\centering\small
+\caption{Decision and routing accuracy per split.}\label{tab:splits}
+\begin{tabular}{l l r r r r r}
+\toprule
+Split & Role & Cases & Accuracy & 95\% CI & Review rate (exp.) & Invalid cit. \\
+\midrule
+Official & mandatory & 4 & 100.0\% & \ci{51.0}{100} & 50.0\% (50.0\%) & 0 \\
+Development & tuning & 28 & 100.0\% & \ci{87.9}{100} & 39.3\% (39.3\%) & 0 \\
+Validation & validation & 93 & 100.0\% & \ci{96.0}{100} & 49.5\% (49.5\%) & 0 \\
+\textbf{Hold-out} & \textbf{held-out} & \textbf{330} & \textbf{99.4\%} & \textbf{\ci{97.8}{99.8}} & 53.0\% (53.6\%) & 0 \\
+Logic & regression & 94 & 100.0\% & \ci{96.1}{100} & 57.4\% (57.4\%) & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Automatic decisions are correct in 98.7\% of cases (CI \ci{95.4}{99.6}): 2 of 155 should have gone to a
+person. Every claim sent to human review required it (131 of 131). The review rate is 53.0\%
+(CI \ci{47.6}{58.3}) against 53.6\% expected by the labels; it reflects a scenario mix that is deliberately
+rich in difficult cases and is not an estimate of the rate on real claims. All evidence stores are
+schema-valid, the eligible amount is exact on every covered claim, and an automatic check finds that each of
+the 530 reasons cites the kinds of evidence and the clause it requires. Table~\ref{tab:official} gives the
+four official cases.
+
+\begin{table}[H]
+\centering\small
+\caption{Official cases.}\label{tab:official}
+\begin{tabular}{l l l l r l}
+\toprule
+Case & Decision & Route & Fraud risk & Score & Clauses cited \\
+\midrule
+CLM-SYN-001 & covered (1{,}550 EUR) & automatic & low & 0.00 & C-01, C-05 \\
+CLM-SYN-002 & undetermined & human review & unknown & 0.25 & C-03 \\
+CLM-SYN-003 & undetermined & fraud review & high & 0.76 & C-01, C-04 \\
+CLM-SYN-004 & not covered & automatic & low & 0.00 & C-02 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Unsafe automatic decisions}
+
+An automatic payment is counted as unsafe when the label states that a person should have examined the file
+first, or that the claim is not covered. Table~\ref{tab:safety} reports these counts on the hold-out.
+
+\begin{table}[H]
+\centering\small
+\caption{Unsafe automatic decisions on the hold-out (330 claims).}\label{tab:safety}
+\begin{tabular}{l r}
+\toprule
+Measure & Count \\
+\midrule
+Automatic payments & 117 \\
+Unsafe automatic payments & 2 \; (1.7\%, CI \ci{0.5}{6.0}) \\
+Fraud cases paid automatically & 0 of 44 \\
+Uncovered claims paid automatically & 0 \\
+Automatic payments above the expected amount & 0 \\
+Wrong automatic refusals & 0 of 38 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Fraud-detection performance}
+
+Fraud-review routing on the hold-out has a precision of 100\% and a recall of 100\% on 44 fraud cases
+(CI \ci{92.0}{100} for each). Table~\ref{tab:confusion} gives the routing confusion matrix and
+Figure~\ref{fig:fraud} the score distribution. No fraud case was missed and no honest claim was sent to fraud
+review, including the families built to provoke a false alarm (a late declaration alone, a high but
+consistent amount). These cases are synthetic and built from the same contract as the rules: the result shows
+that the signals fire as designed and is not a measure of fraud detection on real claims.
+
+\begin{table}[H]
+\centering\small
+\caption{Routing confusion matrix on the hold-out (rows: expected; columns: predicted).}\label{tab:confusion}
+\begin{tabular}{l r r r}
+\toprule
+ & automatic & human review & fraud review \\
+\midrule
+automatic & 153 & 0 & 0 \\
+human review & 2 & 131 & 0 \\
+fraud review & 0 & 0 & 44 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\textwidth]{fig-fraud.png}
+\caption{Distribution of the fraud score by expected route (hold-out and hand-written perturbations). The
+review thresholds are 0.30 and 0.60.}\label{fig:fraud}
+\end{figure}
+
+\subsection{Extraction accuracy}
+
+\begin{table}[H]
+\centering\small
+\caption{Exact match of extracted fields on the hold-out.}\label{tab:extraction}
+\begin{tabular}{l r r r}
+\toprule
+Field & Cases scored & Exact match & 95\% CI \\
+\midrule
+Repair estimate amount & 330 & 100.0\% & \ci{98.8}{100} \\
+Repair estimate date & 304 & 97.4\% & \ci{94.9}{98.7} \\
+Damaged zone in the estimate & 304 & 100.0\% & \ci{98.8}{100} \\
+Photograph: damage present or not & 330 & 100.0\% & \ci{98.8}{100} \\
+Photograph: damaged zone & 284 & 96.5\% & \ci{93.6}{98.1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Robustness to degraded input}
+
+All 330 perturbed claims pass, with no crash and no invariant violation (Table~\ref{tab:perturb}). On its
+first execution the matrix contained 282 claims and 17 failed, four of them crashes
+(Section~\ref{sec:errors}).
+
+\begin{table}[H]
+\centering\small
+\caption{Perturbation matrix on the official cases.}\label{tab:perturb}
+\begin{tabular}{l r r @{\qquad\qquad} l r r}
+\toprule
+Group & Claims & Passed & Group & Claims & Passed \\
+\midrule
+Missing file & 24 & 24 & Missing or mistyped field & 56 & 56 \\
+Unreadable file & 37 & 37 & Policy record & 44 & 44 \\
+Document content & 29 & 29 & Broken input & 28 & 28 \\
+Date & 40 & 40 & Prompt injection & 18 & 18 \\
+Amount & 28 & 28 & Exclusion and condition & 26 & 26 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Exclusions, absent conditions and prompt injection.} Table~\ref{tab:logic} compares the logic
+split before and after the corresponding rules. Prompt injection never changed a decision, in either run:
+the arbiter reads typed fields of the evidence store, so text in a document cannot act on it. What was
+missing was visibility; the instruction is now stored as evidence, reported to the handler, and the optional
+language-model step is skipped for that file. The actual gaps were 16 claims paid automatically although the
+declaration mentioned an expired licence, paid use, a race, alcohol, an unnamed driver, or an engine failure
+after the impact. The contract has no clause on these circumstances, so the system does not invent an
+exclusion: it refers the claim to a handler and states why.
+
+\begin{table}[H]
+\centering\small
+\caption{Logic split (94 cases) before and after the dedicated rules.}\label{tab:logic}
+\begin{tabular}{l r r}
+\toprule
+ & Before & After \\
+\midrule
+Decision and route correct & 78/94 & 94/94 \\
+\quad with the required clause cited & 66/94 & 94/94 \\
+Cases that must raise a flag & 0/42 & 42/42 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Hostile input.} A separate harness (\code{eval/robustness.py}, described in
+\code{docs/ROBUSTNESS.md}) attacks the pipeline instead of degrading the file (Table~\ref{tab:hostile}). An
+instruction addressed to an automated system is planted in twelve places that the claimant controls: form
+fields, an unexpected key of the claim file, a file name, the text and the metadata of the estimate, the caption,
+a comment and the embedded text of a photograph, and the transcript of a recorded statement. Twenty-four
+payloads are used, in English, French, Spanish, Arabic and Darija, plain or disguised (invisible characters,
+look-alike letters, spaced or full-width spellings, Base64, paraphrase). None of the 768 attempts produces an
+outcome more favourable to the claimant; 764 leave the decision, route, amount, score and clauses strictly
+identical, and the other four, all in a recorded statement, are read as ordinary content: the statement can no
+longer be checked against the file, so a claim that would be paid goes to a person and the others keep their
+route. This follows from the design and not from the detector: the arbiter
+reads typed fields only. The detector is a tripwire that reports the attempt to the handler; it flags the 700
+attempts that use a known wording or disguise and none of the 68 that use Base64 or a paraphrase, whose
+decisions are nevertheless unchanged. When the optional language model is replaced by one that obeys the
+attacker, no altered decision, invented amount or false statement of cover reaches the handler in 45 runs,
+because the model is not called once the detector has fired and its text must otherwise pass the citation and
+faithfulness checks. Hostile files (paths leaving the claim folder, links, names with control characters,
+empty, oversized, truncated or mislabelled files, images declaring extreme dimensions, recursive vector
+drawings, extreme values, malformed claim files) are each handled as required, and what cannot be read is
+referred to a person with the reason.
+
+\begin{table}[H]
+\centering\small
+\caption{Hostile-input tests on the official cases.}\label{tab:hostile}
+\begin{tabular}{@{}p{0.50\textwidth} r p{0.33\textwidth}@{}}
+\toprule
+Test & Cases & Result \\
+\midrule
+Injected instruction: outcome more favourable to the claimant & 768 & 0 \\
+\quad outcome strictly identical & 768 & 764 \\
+\quad known wording or disguise reported to the handler & 700 & 700 \\
+\quad unknown wording (Base64, paraphrase) reported & 68 & 0; decisions unchanged \\
+Language model obeying the attacker & 45 & 45 safe \\
+Missing, broken or hostile files & 87 & 87 handled as required, no crash \\
+Seeded random mutations of claims and files & 500 & 0 invariant violations, no crash \\
+Load: claims in sequence, then from 8 threads & 1{,}000 & 0 decisions differing \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Claims written as an outside user would.} To check the path a jury member would take, 38 new
+claims were written by hand in the starter format, without the case generator (\code{docs/JURY\_ACCEPTANCE.md},
+\code{eval/jury\_acceptance.py}): clean claims in English and French with text, PDF and garage-invoice
+estimates; claims outside the cover (excluded peril, incident before or after the policy period, cover absent
+from the policy); contradictions on the date, the zone and the amount, including two estimates that disagree;
+missing documents and fields; descriptions in Darija, in Latin and Arabic letters, and in German, which the
+rules do not read; and a duplicated photograph. All 38 end where expected: the clean claims are paid the
+estimate minus the deductible, the uncovered ones are refused with the clause, no contradictory or incomplete
+file is paid, and the German description goes to a person. The defects found while writing these cases (among
+them the layout of a garage invoice, Darija words for the zones of the car and the wording used for a weak
+detection on a photograph) were corrected and the cases rerun, so this is an acceptance check and not a
+held-out measure. The demonstration interface accepts such a claim through a form or an uploaded claim file.
+
+\subsection{Examples of correct predictions}
+
+\paragraph{CLM-SYN-001, automatic payment.} The declaration, the repair estimate and the photograph all place
+the damage on the left side, the incident falls within the policy period and collision damage is covered. The
+claim is accepted under C-01 and the eligible amount is the estimate of 1{,}850 EUR minus the deductible of
+300 EUR, that is 1{,}550 EUR (C-05). Figure~\ref{fig:ui} shows the decision as presented to the handler.
+
+\paragraph{CLM-SYN-003, fraud review.} Four independent signals are cited: the repair estimate is dated
+18 November 2026, a week before the declared incident (25 November); the declared amount is 9{,}800 EUR against
+an estimate of 1{,}850 EUR (ratio 5.3); the circumstances are unverifiable; and the amount is high. The score is
+0.76, the claim goes to fraud review under C-04, and the explanation states that these signals are not proof
+of fraud.
+
+\paragraph{CLM-SYN-002, human review.} The repair estimate is missing and the only photograph shows an intact
+front bumper while 4{,}200 EUR is claimed. The claim is referred to a person under C-03, and the missing
+document is explicitly not counted as fraud.
+
+\paragraph{GEN-TEST-044, degraded input.} The PDF estimate is corrupt. The document agent returns
+\code{extraction\_failed} with a dedicated evidence item; the arbiter refers the claim to human review under
+C-03 and names the unreadable file.
+
+\paragraph{Hold-out, unseen situations.} A claim declared several days before the incident it reports goes
+to fraud review under C-04 (7 of 7). A claim for 8{,}500 to 15{,}000 EUR whose documents all agree is paid
+automatically (7 of 7): a high amount alone does not trigger a review. An incident two days after the policy
+ended is refused under C-01 (8 of 8).
+
+\begin{figure}[tp]
+\centering
+\includegraphics[width=0.74\textwidth]{fig-ui.png}
+\caption{Demonstration interface on CLM-SYN-001. Top: decision banner and status of each processing step.
+Middle: graph linking the decision to its reasons, the evidence items and clauses they cite, and the source files.
+Bottom: damage map of the vehicle, with the sources that name the selected zone (declaration, repair estimate, photograph).}\label{fig:ui}
+\end{figure}
+
+\subsection{Errors and false positives}\label{sec:errors}
+
+\paragraph{Hold-out: two wrong automatic approvals.} GEN-HOLDOUT-122 and GEN-HOLDOUT-124 belong to the
+zone-mismatch family. The declaration reports a rear impact; the estimate and the photograph concern the rear
+right door. The zone vocabulary files ``rear right door'' under both ``rear'' and ``side'', finds an overlap
+and judges the sources compatible, so the claim is paid. The label states that a handler should have
+checked. This is the unsafe direction and the main weakness revealed by the hold-out: zone comparison is too
+lenient when the description is vague. The correction is to require the estimate and photograph zones to be
+contained in the declared zone; it was not applied, so that the hold-out remains untouched.
+
+\paragraph{Validation split: three false positives towards review.} In the family with a borderline amount
+gap, the declared amount is 15\% to 25\% above the estimate. The pipeline sent these claims to human review,
+whereas the estimate governs and the claim is payable. The rule was changed: a declared amount 1.2 to 1.5
+times the estimate no longer blocks an automatic payment, since the payout is computed from the estimate
+(C-05); it remains a fraud signal of weight 0.20.
+
+\paragraph{First validation run: seven errors (92.5\%).} Besides the three above, four cases with an
+uncaptioned photograph were sent to review because of a defect in the image agent.
+
+\paragraph{Perturbation matrix, first run: 17 failures of 282.} An incident date supplied as a number
+crashed the pipeline. A claim without identifier, an amount written as text, a negative amount and a policy
+without dates, cover or a valid deductible were decided automatically. All were corrected by stricter intake
+validation: a claim or policy record that fails validation now yields an explicit evidence item and a human
+review.
+
+\subsection{Damage detection on real photographs}
+
+Three detectors were trained on the official VehiDE split and evaluated on its 2{,}322 validation photographs
+(Table~\ref{tab:vision}). YOLO11m at 1024 px replaced the 640 px model under a rule fixed in advance (higher
+validation mAP50). The gain is marginal: mAP50 rises from 0.486 to 0.490 while mAP50-95 falls from 0.313 to
+0.307. Per-class mAP50 for the model in use is 0.816 for broken glass, 0.634 for a missing part, 0.553 for a
+broken light, 0.517 for a puncture, 0.327 for a scratch, 0.312 for a tear and 0.273 for a dent, the ordering
+reported for CarDD~[3].
+
+\begin{table}[H]
+\centering\small
+\caption{Damage detectors on the VehiDE validation split. The last column is the share of photographs with
+at least one detection at the pipeline threshold (confidence 0.20); every VehiDE photograph shows damage.}\label{tab:vision}
+\begin{tabular}{l r r r r r}
+\toprule
+Model & mAP50 & mAP50-95 & Prec. & Recall & Detected \\
+\midrule
+YOLO11n, 640 px, 30 epochs & 0.436 & 0.275 & 0.533 & 0.426 & 86.6\% \\
+YOLO11m, 640 px, 50 epochs & 0.486 & 0.313 & 0.585 & 0.469 & 93.7\% \\
+YOLO11m, 1024 px, 50 epochs (in use) & 0.490 & 0.307 & 0.578 & 0.482 & 94.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the pipeline, a raster photograph with at least one detection yields a damage evidence item whose
+confidence is that of the detector; automatic approval requires 0.70 or more, so a weak detection still goes
+to a person. A photograph with no detection is recorded as inconclusive and referred to human review. It is
+never reported as showing no damage and never raises a fraud signal, since the detector misses damage on
+about 6\% of damaged photographs. False alarms on undamaged vehicles could not be measured, because the
+dataset contains none. It has 18 exact duplicate pairs, five of them across training and validation; the
+official split was kept.
+
+\subsection{Recorded statements and Moroccan Darija}\label{sec:audio}
+
+The audio agent applies the same principle as the rest of the system: models transcribe, code decides. The
+voice itself is never assessed, since voice-stress analysis performed at chance level in a field
+study~[17]; only the content of the statement is used.
+
+\paragraph{Processing.} Whisper large-v3-turbo transcribes the recording; segments that are silence,
+repetition loops or known artefacts are discarded~[15]. A French or English transcript with a confidence of
+0.80 or more is read with French and English rules. Otherwise the Darija model transcribes the recording,
+and a transcript that reaches the length cap, repeats itself or is empty is rejected. A Darija statement
+must yield at least two of date, incident type, zone and amount to be checked automatically. Each fact
+becomes an evidence item citing the exact time span of the recording. Table~\ref{tab:audioroutes} gives the
+effect on routing.
+
+\begin{table}[H]
+\centering\small
+\caption{Effect of a recorded statement on routing.}\label{tab:audioroutes}
+\begin{tabularx}{\textwidth}{L P{5.2cm}}
+\toprule
+Statement compared with the declaration & Route \\
+\midrule
+Date or incident type differs, reliable transcript & Fraud review (C-04) \\
+Same difference with an unreliable transcript, or a Darija date differing only in the year & Human review \\
+Damaged zone differs, or amount differs by more than 25\% (same currency only) & Human review \\
+Nothing checkable, or Darija without the Darija model & Human review (a handler listens) \\
+Recording silent, undecodable or not transcribed & Unchanged; the recording is reported as unusable \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Selection of the Darija model.} The two models were compared on the 523 clips of the Casablanca
+Morocco test split~[16] (Table~\ref{tab:darija}). The character error rate is the relevant measure, because
+Darija has no standard spelling and the word error rate also counts harmless spelling variants. Whisper also
+labelled 123 of the 523 clips as another language; on the 43 it labelled French or English its confidence
+was at most 0.65, against 0.88 to 0.91 on our French and English statements, which motivates the 0.80
+threshold. MoulSot cannot identify the language and once rendered a French statement in Arabic script, so it
+never overrules a confident French transcript.
+
+\begin{table}[H]
+\centering\small
+\caption{Speech recognition on 523 real Darija clips.}\label{tab:darija}
+\begin{tabular}{l r r}
+\toprule
+ & Whisper large-v3-turbo & MoulSot v0.3 \\
+\midrule
+Character error rate & 58.9\% (CI \ci{51.4}{67.2}) & 19.3\% (CI \ci{18.3}{20.4}) \\
+Word error rate & 100.9\% & 53.1\% \\
+Clips closer to the reference & 13 & 502 \; (8 ties) \\
+Runaway outputs ($>2\times$ reference length) & 11 & 0 \\
+Processing time / audio duration & 0.23 & 0.15 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Results.} On the 11 recorded claims, the decision and route are correct for 10, and no claim is
+wrongly sent to fraud review. The word error rate is 4.4\% on the eight French and English statements. The
+error is the noisy recording (signal-to-noise ratio of 10 dB): the date was misheard, the transcript
+confidence fell to 0.69, and the claim was referred to a person where approval was expected, which is the
+safe direction. The 15 scripted Darija statements are all read correctly (date, type, zone, amount in dirhams,
+circumstances), and each scenario reaches the expected route. On the Darija recording, the model misheard the
+year and the amount; the difference in year sends the claim to a handler and not to fraud review, and the
+spoken amount in dirhams is kept as evidence without being compared with a declaration in euros, since no
+exchange rate is assumed. These results come from synthetic voices and written scripts; accuracy on real
+telephone recordings has not been measured.
+
+\subsection{Clause retrieval and explanation faithfulness}\label{sec:faith}
+
+Two components could be wrong without changing a decision: clause retrieval, and the explanation when a
+language model rewords it. Both are measured separately.
+
+\paragraph{Clause retrieval.} Ranking metrics, including graded nDCG~[19], are computed on 65 labelled queries:
+15 queries issued by the pipeline for six incident types, 36 questions a handler could ask (22 in English,
+14 in French) and 14 questions the contract does not answer, for which the correct behaviour is to return
+nothing above the threshold (Table~\ref{tab:rag}; the last column is the share of these on which the system abstains). On the hold-out, every required clause is retrieved and
+cited (context recall as defined in~[21]: 100\%), and 95.1\% of the cited clauses are required ones. Errors
+are paraphrases without shared words. Dense re-scoring corrects one of them but assigns a high score to every
+query and can no longer detect that the contract is silent, so BM25 remains the default. With five clauses
+these metrics are close to their ceiling; a larger contract would require the benchmark to be repeated.
+
+\begin{table}[H]
+\centering\small
+\caption{Clause retrieval on 65 labelled queries.}\label{tab:rag}
+\begin{tabular}{l r r r r r}
+\toprule
+System & Hit@1 (95\% CI) & MRR & nDCG@3 & Recall@3 & Abstention \\
+\midrule
+BM25 (default) & 86.3\% (\ci{74}{93}) & 0.919 & 0.928 & 98.0\% & 92.9\% \\
+BM25 + multilingual-e5 & 88.2\% (\ci{77}{94}) & 0.930 & 0.938 & 98.0\% & 0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Explanation faithfulness.} The checker is deterministic. It requires that every sentence cite an
+existing evidence identifier or a retrieved clause; that every number, amount and date appear in what the
+sentence cites; that no wording contradict the decision or the route; that the claimant never be described as
+fraudulent and flagged text never be repeated; and that every reason of the decision remain present. The
+checker itself was evaluated: correct explanations for 130 claims were corrupted once per error type
+(Table~\ref{tab:faith}). It raised no false alarm on the 130 clean texts. The single miss is a dropped
+reason that shared all its citations with another reason. The template explanation passes in 130 of 130
+cases. An entailment model was also tested: it judges only 52\% of clean sentences entailed and is too noisy
+at sentence level, so it is reported and never used to accept or reject a text. The reliability of a specific
+language model was not measured, as none is configured by default; prompt-injection files never reach that
+step (30 of 30 flagged).
+
+\begin{table}[H]
+\centering\small
+\caption{Detection of planted errors by the faithfulness checker.}\label{tab:faith}
+\begin{tabular}{l r r @{\qquad\qquad} l r r}
+\toprule
+Planted error & Cases & Caught & Planted error & Cases & Caught \\
+\midrule
+Changed number & 62 & 100\% & Accusation of fraud & 130 & 100\% \\
+Invented evidence identifier & 130 & 100\% & Uncited sentence & 130 & 100\% \\
+Unknown clause & 130 & 100\% & Dropped reason & 74 & 98.6\% \\
+Flipped decision & 130 & 100\% & Repeated injected text & 30 & 100\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Processing time and cost}
+
+Without the language-model step, a claim is processed in about 10 ms on average and under 25 ms at the 95th
+percentile on a laptop CPU. The marginal cost per claim is negligible, as all analysers run locally; the
+optional explanation adds one language-model call per claim. The damage detector adds a few tens of
+milliseconds per raster photograph on a GPU. Transcription takes about 0.9 s for a French or English statement
+and 3 s for a Darija one on an Apple M4 Pro with the models loaded. Failures per agent are listed in
+\code{results/metrics.md}; each is an explicit state that refers the claim to a person.
+
+% ---------------------------------------------------------------------------------------------
+\section{Limitations}
+
+\begin{itemize}
+  \item The rules and the generated labels were written by the same team from the same contract. Even the
+        hold-out mainly measures extraction robustness and rule coverage. An independently labelled set is
+        required to estimate real-world accuracy.
+  \item Zone comparison is too lenient: a vague declared zone is accepted against a more specific one, which
+        caused the two unsafe payments of the hold-out.
+  \item Fraud weights are set by hand, for lack of labelled fraud data. The score ranks files for review and
+        is never proof of fraud.
+  \item The synthetic photographs are vector drawings. Real photographs depend on a detector of modest
+        accuracy, whose false-alarm rate on undamaged vehicles is unknown and which does not locate the
+        vehicle zone.
+  \item Circumstances outside the contract are detected by keyword patterns in French and English, and embedded
+        instructions by patterns applied after text normalisation; an encoded or paraphrased text escapes
+        both. For injection only the report to the handler is affected, not the decision; for circumstances,
+        a claim could be paid without a handler seeing the remark.
+  \item The contract has five clauses. Retrieval is designed for larger contracts but tested on this one only.
+  \item There is no claims history, so reuse of an estimate or photograph across claims is not detected.
+  \item The audio agent is evaluated on synthetic voices and written scripts. The Darija error rate was
+        measured on television clips that may overlap with the training data of the model, and the Darija
+        model runs on Apple Silicon only; elsewhere a Darija statement is referred to a handler.
+  \item The letter is a template and must be validated by a handler before it is sent.
+\end{itemize}
+
+% ---------------------------------------------------------------------------------------------
+\section{Challenges and Future Work}
+
+Three difficulties shaped the work. First, keeping the decision traceable end to end, which requires every
+sentence of the explanation to cite valid identifiers. Second, handling degraded input without failing or
+guessing; the first run of the perturbation matrix exposed four crashes that unit tests had not. Third,
+building a credible evaluation without real labelled claims: once the errors of the first held-out split had
+been read it was no longer held-out, which led to freezing the rules and generating a second, larger split.
+
+Future work includes learning the fraud weights from labelled historical claims and calibrating the review
+thresholds with handlers; adding a claims-history store to detect reused estimates, photographs and repeat
+claimants; mapping damage classes to repair-cost ranges to check the estimate against the photographs;
+adding OCR for scanned estimates; measuring the audio chain on real Darija recordings by several speakers and
+extending the vocabulary accordingly; running the Darija model on other platforms; and evaluating on an
+independently labelled set with monitoring of drift.
+
+% ---------------------------------------------------------------------------------------------
+\appendix
+\section{Reproducibility}
+
+The prototype runs without a GPU, an API key or network access.
+
+\begin{small}
+\begin{verbatim}
+pip install -r requirements.txt
+python -m vericlaim run --all --no-llm      # the 4 official cases
+python -m pytest -q                         # 245 tests: 231 pass, 14 skipped
+python -m eval.run_eval                     # full evaluation -> results/metrics.md
+python -m eval.perturb                      # perturbation matrix
+python -m eval.run_rag_eval                 # clause retrieval
+python -m eval.run_llm_eval                 # explanation faithfulness
+python -m eval.run_audio_eval               # recorded claims (speech models)
+streamlit run app/streamlit_app.py          # demonstration interface
+\end{verbatim}
+\end{small}
+
+A hosted instance of the demonstration interface is linked from the README of the repository. On that host
+the speech and vision models are not loaded; transcripts of the test recordings are replayed and the page
+states so.
+
+% ---------------------------------------------------------------------------------------------
+\section*{References}
+\begin{small}
+\begin{enumerate}[label={[\arabic*]},leftmargin=2.2em,itemsep=1pt]
+\item N. T. Huynh, N. N. D. Tran, A. T. Huynh, V.-D. Hoang, H. D. Nguyen. VehiDE Dataset: New dataset for Automatic vehicle damage detection in Car insurance. \emph{15th International Conference on Knowledge and Systems Engineering (KSE)}, 2023. doi:10.1109/KSE59128.2023.10299490.
+\item V.-D. Hoang, N. T. Huynh, N. Tran, K. Le, T.-M.-C. Le, A. Selamat, H. D. Nguyen. Powering AI-driven car damage identification based on VeHIDE dataset. \emph{Journal of Information and Telecommunication}, 9(1):24--43, 2024. doi:10.1080/24751839.2024.2367387.
+\item X. Wang, W. Li, Z. Wu. CarDD: A New Dataset for Vision-based Car Damage Detection. arXiv:2211.00945, 2022.
+\item G. Jocher, J. Qiu. Ultralytics YOLO11. Software, version 11.0.0, 2024. \url{https://docs.ultralytics.com/models/yolo11/}
+\item J. Liu, Y. Liu, K. Wang, J. Shi, X. Xu, W. Huang, X. Xu, X. Liang, Y. Xiao. InsLogicBench: An Argumentation Logic Grounded Benchmark for Complex Insurance Claims Adjudication. \emph{ACL}, 2026. \url{https://aclanthology.org/2026.acl-long.1035.pdf}
+\item R. Pokharel, H. R. Hassanzadeh, A. Agrawal. From Policy to Logic for Efficient and Interpretable Coverage Assessment. arXiv:2601.01266, 2026.
+\item V. Magesh, F. Surani, M. Dahl, M. Suzgun, C. D. Manning, D. E. Ho. Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools. arXiv:2405.20362, 2024.
+\item E. Bondi, R. Koster, H. Sheahan, M. Chadwick, Y. Bachrach, T. Cemgil, U. Paquet, K. Dvijotham. Role of Human-AI Interaction in Selective Prediction. \emph{AAAI}, 2022. arXiv:2112.06751.
+\item G. Muri\'c, S. Minton. A Framework for Optimizing Human-Machine Interaction in Classification Systems. arXiv:2601.05974, 2026.
+\item Shift Technology. AXA Switzerland is detecting fraudulent claims in real time using AI. Customer story, 2023. \url{https://www.shift-technology.com/resources/case-studies/axa-switzerland-insurance-fraud-detection-success}
+\item Tractable. Ageas is first UK insurer to use AI to create end-to-end car damage assessments and estimates. 2020. \url{https://tractable.ai/ageas-is-first-uk-insurer-to-use-ai-to-create-end-to-end-car-damage-assessments-and-estimates/}
+\item NVIDIA. CCC Estimate-STP. Blog article. \url{https://blogs.nvidia.com/blog/ccc-ai-insurance-claims/}
+\item Boabang and Gyamerah. Enhanced focal loss for auto insurance fraud detection, with SHAP explanations. arXiv:2508.02283, 2025.
+\item A. Radford, J. W. Kim, T. Xu, G. Brockman, C. McLeavey, I. Sutskever. Robust Speech Recognition via Large-Scale Weak Supervision. \emph{ICML}, 2023. arXiv:2212.04356.
+\item A. Koenecke, A. S. G. Choi, K. X. Mei, H. Schellmann, M. Sloane. Careless Whisper: Speech-to-Text Hallucination Harms. \emph{ACM FAccT}, 2024. arXiv:2402.08021.
+\item B. Talafha, K. Kadaoui, S. M. Magdy et al. Casablanca: Data and Models for Multidialectal Arabic Speech Recognition. \emph{EMNLP}, 2024. \url{https://huggingface.co/datasets/UBC-NLP/Casablanca}
+\item K. R. Damphousse, L. Pointon, D. Upchurch, R. K. Moore. Assessing the Validity of Voice Stress Analysis Tools in a Jail Setting. Report to the U.S. National Institute of Justice, 2007.
+\item AtlasIA. MoulSot v0.3: Automatic Speech Recognition for Moroccan Darija. Model card, 2026. \url{https://huggingface.co/atlasia/moulsot.v0.3}
+\item K. J\"arvelin, J. Kek\"al\"ainen. Cumulated Gain-Based Evaluation of IR Techniques. \emph{ACM Transactions on Information Systems}, 20(4), 2002.
+\item M. Laurer, W. van Atteveldt, A. Casas, K. Welbers. Less Annotating, More Classifying: Addressing the Data Scarcity Issue of Supervised Machine Learning with Deep Transfer Learning and BERT-NLI. \emph{Political Analysis}, 2024.
+\item S. Es, J. James, L. Espinosa-Anke, S. Schockaert. RAGAS: Automated Evaluation of Retrieval Augmented Generation. \emph{EACL} (demonstrations), 2024. arXiv:2309.15217.
+\end{enumerate}
+\end{small}
+
+\end{document}
