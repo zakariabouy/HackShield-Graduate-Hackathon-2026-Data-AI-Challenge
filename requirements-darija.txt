@@ -1,0 +1,4 @@
+# Extra packages for the Darija speech-to-text benchmark (eval/darija_asr_benchmark.py), on top of
+# requirements.txt and requirements-audio.txt. Apple Silicon only.
+pyarrow>=15
+rapidfuzz>=3

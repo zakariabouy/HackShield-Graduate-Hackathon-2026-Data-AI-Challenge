@@ -1,0 +1,101 @@
+[
+  {
+    "claim_id": "AUD-001",
+    "family": "consistent_fr",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "expected_effect": "none",
+    "voice": "Flo (French (France))",
+    "reference_transcript": "Bonjour, je vous appelle pour déclarer un sinistre. Le 17 novembre 2026, pendant une manœuvre de stationnement sur le parking public, j'ai heurté un poteau avec le côté gauche de ma voiture. La portière avant gauche est enfoncée. Le garage m'a fait un devis de 1850 euros."
+  },
+  {
+    "claim_id": "AUD-002",
+    "family": "consistent_en",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "expected_effect": "none",
+    "voice": "Samantha",
+    "reference_transcript": "Hello, I am calling to report a claim. On November 17th, 2026, while parking in a public car park, I hit a post with the left side of my car. The front left door is dented. The garage quoted 1,850 euros."
+  },
+  {
+    "claim_id": "AUD-003",
+    "family": "date_contradiction",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "expected_effect": "audio_date_mismatch (material, C-04)",
+    "voice": "Flo (French (France))",
+    "reference_transcript": "Le 24 novembre 2026, en me garant sur le parking public, j'ai heurté un poteau avec le côté gauche de ma voiture. La portière avant gauche est enfoncée. Le devis du garage est de 1850 euros."
+  },
+  {
+    "claim_id": "AUD-004",
+    "family": "zone_contradiction",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "expected_effect": "zone_mismatch_form_audio (minor)",
+    "voice": "Eddy (French (France))",
+    "reference_transcript": "Le 17 novembre 2026, j'ai heurté un poteau en reculant sur le parking. C'est le pare-chocs arrière qui est abîmé. Le devis s'élève à 1850 euros."
+  },
+  {
+    "claim_id": "AUD-005",
+    "family": "type_contradiction",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "expected_effect": "audio_type_mismatch (material, C-04)",
+    "voice": "Eddy (French (France))",
+    "reference_transcript": "Le 17 novembre 2026, ma voiture est tombée en panne sur le parking. Le moteur a lâché d'un coup, il n'y a pas eu de choc. Le garage m'a fait un devis de 1850 euros."
+  },
+  {
+    "claim_id": "AUD-006",
+    "family": "amount_contradiction",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "expected_effect": "audio_amount_mismatch (minor)",
+    "voice": "Flo (French (France))",
+    "reference_transcript": "Le 17 novembre 2026, sur le parking, j'ai heurté un poteau avec le côté gauche de ma voiture. Le garage m'a fait un devis de 4200 euros."
+  },
+  {
+    "claim_id": "AUD-007",
+    "family": "weak_circumstances",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "expected_effect": "weak_circumstances signal only (score 0.10, low)",
+    "voice": "Eddy (French (France))",
+    "reference_transcript": "Je ne sais pas exactement comment c'est arrivé, sans doute pendant la nuit sur le parking. J'ai retrouvé la portière gauche enfoncée le 17 novembre 2026 au matin. Le devis est de 1850 euros."
+  },
+  {
+    "claim_id": "AUD-008",
+    "family": "noisy_consistent",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "expected_effect": "none (white noise at 10 dB SNR)",
+    "voice": "Flo (French (France))",
+    "reference_transcript": "Bonjour, je vous appelle pour déclarer un sinistre. Le 17 novembre 2026, pendant une manœuvre de stationnement sur le parking public, j'ai heurté un poteau avec le côté gauche de ma voiture. La portière avant gauche est enfoncée. Le garage m'a fait un devis de 1850 euros."
+  },
+  {
+    "claim_id": "AUD-011",
+    "family": "arabic_voice_darija_text",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "expected_effect": "audio_not_checked: Darija/Arabic is transcribed but not yet analysed",
+    "voice": "Majed",
+    "reference_transcript": "السلام عليكم بغيت نصرح بواحد الحادثة نهار سبعطاش نونبر ألفين وستة وعشرين وأنا كنركن الطوموبيل فالباركينغ ضربت فواحد البوطو بالجنب الليسر ديال الطوموبيل الباب القدامي الليسر تفعص الگاراج عطاني دوفي ديال تمنطاش ألف وخمسمية درهم"
+  },
+  {
+    "claim_id": "AUD-009",
+    "family": "silent_recording",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "expected_effect": "audio_unreadable: an unusable optional recording does not block the claim",
+    "voice": null,
+    "reference_transcript": ""
+  },
+  {
+    "claim_id": "AUD-010",
+    "family": "corrupt_recording",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "expected_effect": "audio_unreadable: an undecodable file does not block the claim",
+    "voice": null,
+    "reference_transcript": ""
+  }
+]

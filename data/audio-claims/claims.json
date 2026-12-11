@@ -1,0 +1,178 @@
+[
+  {
+    "claim_id": "AUD-001",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-001-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-002",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-002-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-003",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-003-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-004",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-004-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-005",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-005-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-006",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-006-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-007",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-007-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-008",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-008-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-011",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-011-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-009",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-009-statement.m4a"
+    ]
+  },
+  {
+    "claim_id": "AUD-010",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Lateral impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "reported_by": "policyholder",
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt",
+      "files/AUD-010-statement.m4a"
+    ]
+  }
+]

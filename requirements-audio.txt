@@ -1,0 +1,12 @@
+# Optional: speech-to-text for the audio agent (vericlaim/agents/audio_agent.py).
+# Whisper large-v3-turbo, run locally (no API key, no data leaves the machine).
+#   Apple Silicon Mac -> GPU through MLX (needs the ffmpeg command: brew install ffmpeg)
+#   Windows / Linux    -> faster-whisper on CPU (int8) or an NVIDIA GPU (CUDA)
+# The model (about 1.6 GB) is downloaded from Hugging Face on first use.
+mlx-whisper>=0.4.3 ; sys_platform == "darwin" and platform_machine == "arm64"
+# Moroccan Darija: MoulSot v0.3 (Qwen3-ASR-1.7B fine-tuned on Darija) through mlx-audio, Apple Silicon only.
+# Its 4 GB of weights are not downloaded automatically (see VERICLAIM_DARIJA_MODEL in .env.example).
+mlx-audio>=0.6.10 ; sys_platform == "darwin" and platform_machine == "arm64"
+faster-whisper>=1.1 ; sys_platform != "darwin" or platform_machine != "arm64"
+# faster-whisper 1.2 calls av.open(metadata_errors=...), which PyAV 16+ no longer accepts
+av>=11,<16 ; sys_platform != "darwin" or platform_machine != "arm64"
