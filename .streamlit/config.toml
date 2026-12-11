@@ -1,0 +1,18 @@
+# VeriClaim demo theme: one blue-and-white look on every host (local, Codespaces, Streamlit Cloud).
+[theme]
+base = "light"
+primaryColor = "#00008F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5FB"
+textColor = "#14193A"
+linkColor = "#00008F"
+borderColor = "#D9DEED"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#F3F5FB"
+secondaryBackgroundColor = "#FFFFFF"
+
+# Hide the developer menu and the Deploy button: the jury sees a product, not a notebook.
+[client]
+toolbarMode = "viewer"

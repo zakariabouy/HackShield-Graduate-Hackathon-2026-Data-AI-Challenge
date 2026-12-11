@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import base64
 import copy
+import hashlib
 import html
 import io
 import re
@@ -30,13 +31,22 @@ sys.path.insert(0, str(ROOT))
 
 from vericlaim.analysis import FRAUD_HIGH, FRAUD_MEDIUM  # noqa: E402
 from vericlaim.intake import load_policies  # noqa: E402
+from vericlaim import llm  # noqa: E402
+from vericlaim.__main__ import _load_dotenv  # noqa: E402
 from vericlaim.orchestrator import process_claim  # noqa: E402
-from app import audio_replay  # noqa: E402
+
+_load_dotenv()  # local .env; on a host the same names come from its secrets as environment variables
+LLM_FALLBACK = {"untrusted_input": "the file contains text addressed to an automated system",
+                "unfaithful": "its text did not match the evidence", "citation_invalid": "its citations were not valid",
+                "llm_error": "the service did not answer", "llm_disabled": "no endpoint is configured"}
+from app import audio_replay, car_diagram, evidence_graph, live_statement, theme  # noqa: E402
 from app.audio_lab import audio_lab_view  # noqa: E402
 
 AUDIO_REPLAY = audio_replay.install()
+live_statement.install_transcript_cache()   # a claim rerun does not transcribe again
 
 st.set_page_config(page_title="VeriClaim · Outliers", page_icon="🛡️", layout="wide")
+theme.install()
 
 SYN = ROOT / "data/synthetic-dataset"
 SAMPLE = ROOT / "data/sample-claim"
@@ -49,11 +59,7 @@ IMAGE_EXT = (".svg", ".png", ".jpg", ".jpeg", ".webp", ".bmp")
 if not os.environ.get("VERICLAIM_VISION_WEIGHTS") and DEFAULT_WEIGHTS.exists():
     os.environ["VERICLAIM_VISION_WEIGHTS"] = str(DEFAULT_WEIGHTS)   # local model, when it has been trained
 
-ROUTE = {
-    "automatic": ("Automatic decision", "#1a7f4b", "#e7f6ee"),
-    "human_review": ("Human review", "#b25e00", "#fff3e0"),
-    "fraud_review": ("Fraud review", "#b3261e", "#fdeceb"),
-}
+ROUTE = {"automatic": "Automatic decision", "human_review": "Human review", "fraud_review": "Fraud review"}
 DECISION = {"covered": "Covered", "not_covered": "Not covered", "undetermined": "No automatic decision"}
 STEP_LABEL = {
     "intake_validation": "Intake", "form_agent": "Form", "policy_agent": "Policy", "document_agent": "Documents",
@@ -61,27 +67,19 @@ STEP_LABEL = {
     "arbiter": "Blind arbiter", "citation_validation": "Citation check", "llm_explanation": "LLM wording",
 }
 SOURCE_ICON = {"form": "📝", "contract": "📄", "pdf": "🧾", "image": "📷", "audio": "🎙️"}
+# One-click demo path: (button, help, claim set, text that identifies the case in that set)
+DEMO_CASES = [
+    ("🎙️ Darija statement", "A statement recorded in Moroccan Darija: its date, damage zone and amount are read and checked against the form",
+     "Recorded statements (audio)", "AUD-011"),
+    ("🎤 Live statement", "The written declaration alone: record a statement with the microphone in the sidebar and "
+     "watch the decision follow what was said", "Darija statements (real voices)", "CLM-DAR-001"),
+    ("✅ Clean claim", "Official case 1: covered, paid automatically, every reason cited", "Official cases", "CLM-SYN-001"),
+    ("🚩 Fraud case", "Official case 3: four fraud signals, sent to fraud review", "Official cases", "CLM-SYN-003"),
+    ("🧩 Broken file", "The repair estimate is a corrupt PDF: no crash, the claim falls back to human review",
+     "Perturbed official cases (330)", "001 · unreadable file · estimate replaced by a corrupt PDF"),
+]
+STATUS_TONE = {"ok": "ok", "skipped": "skip", "needs_human_review": "warn", "low_quality": "warn"}
 
-st.markdown("""
-<style>
-.block-container {padding-top: 3.6rem;}
-.vc-banner {border-radius: 12px; padding: 16px 22px; margin-bottom: 10px; border-left: 8px solid;}
-.vc-banner h2 {margin: 0; padding: 0; font-size: 1.55rem;}
-.vc-banner p {margin: 4px 0 0 0; font-size: 1.0rem;}
-.vc-chip {display: inline-block; border-radius: 999px; padding: 3px 12px; margin: 2px 4px 2px 0; font-size: 0.82rem;
-          border: 1px solid rgba(128,128,128,.35);}
-.vc-ok {background: #e7f6ee; color: #14633b;} .vc-warn {background: #fff3e0; color: #8a4a00;}
-.vc-bad {background: #fdeceb; color: #8f1d17;} .vc-skip {background: #eeeeee; color: #555;}
-.vc-src {border: 1px solid rgba(128,128,128,.35); border-radius: 10px; padding: 12px 14px; margin: 6px 0 12px 0;
-         background: rgba(128,128,128,.06);}
-.vc-doc {font-family: ui-monospace, Consolas, monospace; font-size: 0.85rem; white-space: pre-wrap;
-         background: #fbfbf7; color: #222; border-radius: 8px; padding: 10px 12px; border: 1px solid #ddd;}
-.vc-doc mark {background: #ffe066; padding: 1px 2px;}
-.vc-gauge {position: relative; height: 26px; border-radius: 13px; overflow: hidden;
-           background: linear-gradient(90deg,#cfeedd 0%,#cfeedd 30%,#ffe2b8 30%,#ffe2b8 60%,#f8c9c5 60%,#f8c9c5 100%);}
-.vc-needle {position: absolute; top: -3px; width: 4px; height: 32px; background: #111; border-radius: 2px;}
-.vc-bar {height: 12px; border-radius: 6px; background: #b3261e;}
-</style>""", unsafe_allow_html=True)
 
 
 # ------------------------------------------------------------------------------ claim sources
@@ -148,12 +146,25 @@ def audio_cases():
             (c, AUDIO, policies) for c in json.loads((AUDIO / "claims.json").read_text(encoding="utf-8"))}
 
 
+REAL_VOICES = "Darija statements (real voices)"
+
+
+def real_voice_cases():
+    """The written declaration (to record on, live), then the team's real recordings of data/audio-real."""
+    policies = load_policies(SYN / "policies.json")
+    out = {"CLM-DAR-001 · written declaration only: add the statement live": (live_statement.declaration(), AUDIO, policies)}
+    out.update(live_statement.real_cases(policies))
+    return out
+
+
 def case_sets() -> dict:
     sets = {"Official cases": official_cases, "Perturbed official cases (330)": perturbed_cases}
     if (AUDIO / "claims.json").exists():
         sets["Recorded statements (audio)"] = audio_cases
     if real_photo_cases():
         sets["Real photos (local vision model)"] = real_photo_cases
+    if live_statement.can_transcribe() or live_statement.real_cases({}):   # after the photos: ?set=real stays the photos
+        sets[REAL_VOICES] = real_voice_cases
     for split, label in (("holdout", "Hold-out split (330)"), ("logic", "Exclusions and prompt injection (94)"),
                          ("test", "Validation split (93)"), ("dev", "Dev split (28)")):
         if (GEN / split / "claims.json").exists():
@@ -184,6 +195,70 @@ def apply_what_if(claim: dict, w: dict) -> dict:
         if isinstance(holder.get("estimated_amount_eur"), (int, float)):
             holder["estimated_amount_eur"] = round(holder["estimated_amount_eur"] * w["factor"])
     return c
+
+
+NEW_CLAIM, UPLOAD_CLAIM = "➕ New claim (fill in a form)", "Upload a claim (claim.json)"
+INCIDENT_TYPES = {"Collision": "collision", "Mechanical failure": "mechanical_failure", "Theft": "theft",
+                  "Broken glass": "glass", "Vandalism": "vandalism", "Fire": "fire", "Natural event (flood, hail)": "natural_event",
+                  "Not stated": None}
+
+
+def upload_folder(keyed, files) -> Path:
+    """A folder holding the uploaded files, named from their content so a rerun reuses it."""
+    h = hashlib.sha1()
+    for f in keyed:
+        h.update(Path(f.name).name.encode("utf-8", "replace") + b"\0" + f.getvalue())
+    folder = Path(tempfile.gettempdir()) / "vericlaim-upload" / h.hexdigest()[:16]
+    folder.mkdir(parents=True, exist_ok=True)
+    for f in files:
+        target = folder / Path(f.name.replace("\\", "/")).name
+        if not target.exists():
+            target.write_bytes(f.getvalue())
+    return folder
+
+
+def new_claim_form():
+    """A claim typed in the sidebar: no JSON to write. Returns (claim, folder, policies)."""
+    policies = load_policies(SYN / "policies.json")
+    st.caption("Fill in the declaration, add the photos and the repair estimate, and the decision appears on the right. "
+               "Leave something out to see how a missing piece is handled.")
+
+    def label(pid):
+        p = policies[pid]
+        return (f"{pid} · {', '.join(c.replace('_', ' ') for c in p['coverage'])} · {p['effective_from']} to "
+                f"{p['effective_to']} · deductible {p['deductible_eur']} EUR")
+    pid = st.selectbox("Policy", [*policies, "(no policy)"], format_func=lambda x: label(x) if x in policies else x, key="nc_policy")
+    cid = st.text_input("Claim number", "JURY-001", key="nc_id")
+    has_date = st.checkbox("Incident date known", value=True, key="nc_has_date")
+    when = st.date_input("Incident date", value=date(2026, 11, 17), key="nc_date", disabled=not has_date)
+    kind = st.selectbox("Incident type", list(INCIDENT_TYPES), key="nc_type")
+    text = st.text_area("What happened (French, English or Darija)", "Another car hit my left front door while I was parked.",
+                        key="nc_desc", height=110)
+    amount = st.number_input("Declared amount (EUR, 0 = not stated)", min_value=0, value=1850, step=50, key="nc_amount")
+    files = st.file_uploader("Photos, repair estimate (PDF or text), recording", accept_multiple_files=True, key="nc_files")
+    bare = st.checkbox("Send the claim with no attachment at all", value=False, key="nc_bare", disabled=bool(files))
+    samples = not files and not bare
+    if samples:
+        st.caption("No file added yet, so the sample photo and estimate are used (left front door, 1,850 EUR, dated "
+                   "2026-11-18). Your own files replace them.")
+    folder = upload_folder(files or [], files or [])
+    names = [Path(f.name.replace("\\", "/")).name for f in files or []]
+    if samples:
+        for name in ("damage-left-side.svg", "repair-estimate.txt"):
+            if not (folder / name).exists():
+                shutil.copy(SAMPLE / name, folder / name)
+            names.append(name)
+    claim = {"claim_id": cid.strip(), "incident": {"description": text.strip()}, "attachments": names,
+             "reported_by": "policyholder"}
+    if pid in policies:
+        claim["policy_id"] = pid
+    if has_date:
+        claim["incident"]["date"] = when.isoformat()
+    if INCIDENT_TYPES[kind]:
+        claim["incident"]["type"] = INCIDENT_TYPES[kind]
+    if amount:
+        claim["estimated_amount_eur"] = amount
+    return claim, folder, policies
 
 
 def run(claim, base, policies, use_llm=False):
@@ -255,6 +330,10 @@ def show_photo(path: Path, ev: dict | None, where=st):
         found = (", ".join(sorted({d["type"] for d in attrs.get("detections", [])})) or attrs.get("severity", ""))
         verdict = f"damage found ({found})" if attrs.get("damage_detected") else "no damage found"
         where.caption(f"{path.name} · {verdict} · confidence {ev['confidence']:.2f} · {attrs.get('analyser', '')}")
+        if path.suffix.lower() == ".svg" and attrs.get("zones"):
+            # every synthetic image is the same generic outline: say where its zone comes from
+            where.caption(f"Synthetic test drawing, the same outline for every zone. Its zone ({', '.join(attrs['zones'])}) "
+                          f"is read from the description stored in the image: “{attrs.get('caption', '')}”")
     elif ev:
         where.caption(f"{path.name} · {ev['claim']}")
     else:
@@ -353,25 +432,37 @@ def citations(ids: list[str], key: str, ctx: dict):
 def pipeline_strip(trace: list[dict]):
     chips = []
     for s in trace:
-        cls = {"ok": "vc-ok", "skipped": "vc-skip", "needs_human_review": "vc-warn", "low_quality": "vc-warn"}.get(s["status"], "vc-bad")
         note = "" if s["status"] == "ok" else f" · {s['status'].replace('_', ' ')}"
-        chips.append(f'<span class="vc-chip {cls}">{STEP_LABEL.get(s["step"], s["step"])}{note}</span>')
-    st.markdown(" → ".join(chips), unsafe_allow_html=True)
+        chips.append(theme.chip(STEP_LABEL.get(s["step"], s["step"]) + note, STATUS_TONE.get(s["status"], "bad")))
+    st.markdown('<div class="vc-strip">' + '<span class="vc-arrow">▸</span>'.join(chips) + "</div>", unsafe_allow_html=True)
+
+
+def decision_tone(d: dict) -> str:
+    """Colour of a decision: the route when a person must look, otherwise covered or not covered."""
+    return theme.ROUTE_TONE[d["route"]] if d["route"] != "automatic" else theme.DECISION_TONE[d["decision"]]
 
 
 def banner(d: dict):
-    label, colour, bg = ROUTE[d["route"]]
-    amount = "" if d["eligible_amount_eur"] is None or d["decision"] != "covered" else f" · {d['eligible_amount_eur']:,.0f} EUR payable"
-    st.markdown(f'<div class="vc-banner" style="border-color:{colour};background:{bg};color:#1c1c1c">'
-                f'<h2>{DECISION[d["decision"]]}{amount}</h2><p><b style="color:{colour}">{label}</b> · claim {html.escape(str(d["claim_id"]))}'
-                f' · fraud score {d["fraud_score"]:.2f} ({d["fraud_risk"]})</p></div>', unsafe_allow_html=True)
+    tone = decision_tone(d)
+    kpis = ""
+    if d["eligible_amount_eur"] is not None and d["decision"] == "covered":
+        kpis += theme.kpi("Payable", f"{d['eligible_amount_eur']:,.0f} EUR")
+    kpis += theme.kpi("Fraud score", f"{d['fraud_score']:.2f}", str(d["fraud_risk"]))
+    st.markdown(
+        f'<div class="vc-decision" style="border-left-color:{theme.EDGE[tone]}"><div>'
+        f'<div class="vc-eyebrow">Decision</div><div class="vc-d-title">Claim {html.escape(str(d["claim_id"]))}</div>'
+        + theme.badge(DECISION[d["decision"]], theme.DECISION_TONE[d["decision"]], large=True)
+        + theme.badge(ROUTE[d["route"]], theme.ROUTE_TONE[d["route"]], large=True)
+        + f'</div><div class="vc-kpis">{kpis}</div></div>', unsafe_allow_html=True)
 
 
 def fraud_panel(full: dict, ctx: dict):
     fr = full["fraud"]
     st.markdown(f"**Fraud score {fr['score']:.2f}** · {fr['level']} · below {FRAUD_MEDIUM:.2f} automatic, "
                 f"{FRAUD_MEDIUM:.2f} to {FRAUD_HIGH:.2f} human review, {FRAUD_HIGH:.2f} and above fraud review")
-    st.markdown(f'<div class="vc-gauge"><div class="vc-needle" style="left:calc({min(fr["score"], 1) * 100:.1f}% - 2px)"></div></div>',
+    st.markdown(f'<div class="vc-gauge"><div class="vc-needle" style="left:calc({min(fr["score"], 1) * 100:.1f}% - 2px)"></div></div>'
+                f'<div class="vc-gauge-scale"><span style="width:{FRAUD_MEDIUM * 100:.0f}%">Automatic</span>'
+                f'<span style="width:{(FRAUD_HIGH - FRAUD_MEDIUM) * 100:.0f}%">Human review</span><span>Fraud review</span></div>',
                 unsafe_allow_html=True)
     if not fr["signals"]:
         st.success("No fraud signal on this claim.")
@@ -380,16 +471,18 @@ def fraud_panel(full: dict, ctx: dict):
         st.caption(f"Signals are combined as independent clues: score = 1 − {product} = {fr['score']:.2f}. "
                    "A signal is a reason to look, never proof of fraud (clause C-04).")
         for i, s in enumerate(fr["signals"]):
-            a, b = st.columns([1, 3])
-            a.markdown(f"**+{s['weight']:.2f}** `{s['code']}`")
-            a.markdown(f'<div class="vc-bar" style="width:{max(4, s["weight"] * 200):.0f}%"></div>', unsafe_allow_html=True)
-            with b:
-                st.write(s["description"])
-                citations(s["evidence_ids"], f"sig-{ctx['uid']}-{i}", ctx)
+            with st.container(border=True):
+                a, b = st.columns([1, 3])
+                a.markdown(f"**+{s['weight']:.2f}** `{s['code']}`")
+                a.markdown(f'<div class="vc-bar" style="width:{max(4, s["weight"] * 200):.0f}%"></div>', unsafe_allow_html=True)
+                with b:
+                    st.write(s["description"])
+                    citations(s["evidence_ids"], f"sig-{ctx['uid']}-{i}", ctx)
     cons = full["consistency"]
-    st.markdown(f"**Cross-source consistency:** `{cons['status']}`")
+    st.markdown("**Cross-source consistency** " + theme.badge(cons["status"].replace("_", " "),
+                                                               "ok" if not cons["issues"] else "warn"), unsafe_allow_html=True)
     for i in cons["issues"]:
-        st.markdown(f"- *{i['severity']}* · {i['description']}")
+        st.markdown(theme.card(theme.badge(i["severity"], "warn") + html.escape(i["description"])), unsafe_allow_html=True)
     if full["missing_evidence"]:
         st.warning("Missing evidence: " + ", ".join(m.replace("_", " ") for m in full["missing_evidence"])
                    + ". Missing evidence is not treated as fraud (clause C-03).")
@@ -398,7 +491,7 @@ def fraud_panel(full: dict, ctx: dict):
 # ------------------------------------------------------------------------------ claim view
 def claim_view(claim, base, policies, use_llm, what_if, uid):
     baseline = None
-    if any(v not in (False, 0, 1.0) for v in what_if.values()):
+    if what_if.get("no_estimate") or what_if.get("no_photos") or what_if.get("shift") or what_if.get("factor", 1.0) != 1.0:
         baseline, _ = run(claim, base, policies)
         claim = apply_what_if(claim, what_if)
     res, error = run(claim, base, policies, use_llm)
@@ -411,8 +504,8 @@ def claim_view(claim, base, policies, use_llm, what_if, uid):
     banner(d)
     if baseline:
         b = baseline["decision"]
-        st.info(f"What-if active. Original file: **{DECISION[b['decision']]}**, {ROUTE[b['route']][0].lower()}, fraud score "
-                f"{b['fraud_score']:.2f}. After the change: **{DECISION[d['decision']]}**, {ROUTE[d['route']][0].lower()}, "
+        st.info(f"What-if active. Original file: **{DECISION[b['decision']]}**, {ROUTE[b['route']].lower()}, fraud score "
+                f"{b['fraud_score']:.2f}. After the change: **{DECISION[d['decision']]}**, {ROUTE[d['route']].lower()}, "
                 f"fraud score {d['fraud_score']:.2f}.")
     pipeline_strip(res["trace"])
     st.caption(f"{len(full['evidences'])} pieces of evidence · {len(full['clauses'])} clauses retrieved · "
@@ -421,14 +514,33 @@ def claim_view(claim, base, policies, use_llm, what_if, uid):
     if res["intake_issues"]:
         st.warning("Intake: " + "; ".join(f"{i['code'].replace('_', ' ')} ({i['severity']})" for i in res["intake_issues"]))
 
+    st.subheader("From the decision to its proof")
+    graph = evidence_graph.build(d, full, DECISION[d["decision"]], ROUTE[d["route"]], decision_tone(d))
+    st.iframe(evidence_graph.render(graph), height=evidence_graph.height(graph))
+
+    car = car_diagram.build(full, lambda name: file_of(name, ctx["claim"], base))
+    if car_diagram.has_content(car):
+        st.subheader("Where the damage is")
+        st.iframe(car_diagram.render(car), height=car_diagram.HEIGHT)
+
     left, right = st.columns([3, 2], gap="large")
     with left:
         st.subheader("Why this decision")
         if res["llm"].get("used"):
             st.write(d["explanation"])
+            st.caption(f"Reworded by {os.environ.get('LLM_MODEL', 'a language model')}; citations and numbers "
+                       "were checked against the evidence before display.")
+        elif use_llm:
+            st.caption("The language model was not used for this file ("
+                       + LLM_FALLBACK.get(str(res["llm"].get("fallback")).split(":")[0], "its answer was not accepted")
+                       + "). The standard wording is shown.")
         for n, r in enumerate(d["reasons"]):
-            st.markdown(f"**{n + 1}. {r['code'].replace('_', ' ').capitalize()}.** {r['text']}")
-            citations(r["citations"], f"reason-{uid}-{n}", ctx)
+            with st.container(border=True):
+                st.markdown(f'<div class="vc-c-head" style="display:flex;gap:8px;align-items:center;font-weight:600">'
+                            f'<span class="vc-num">{n + 1}</span>{html.escape(r["code"].replace("_", " ").capitalize())}</div>',
+                            unsafe_allow_html=True)
+                st.write(r["text"])
+                citations(r["citations"], f"reason-{uid}-{n}", ctx)
         if d["route"] != "automatic":
             st.markdown("**Handler action** (the system stops here; a person decides)")
             a, b, c = st.columns(3)
@@ -445,8 +557,9 @@ def claim_view(claim, base, policies, use_llm, what_if, uid):
         st.subheader("The claim file")
         inc = ctx["claim"].get("incident") if isinstance(ctx["claim"].get("incident"), dict) else {}
         amount = ctx["claim"].get("estimated_amount_eur", inc.get("estimated_amount_eur"))
-        st.markdown(f"**{inc.get('type', 'incident')}** on **{inc.get('date', '?')}** · declared amount **{amount} EUR**  \n"
-                    f"“{inc.get('description', '')}”")
+        st.markdown(theme.key_values([("Incident", inc.get("type", "incident")), ("Date", inc.get("date", "?")),
+                                      ("Declared amount", f"{amount} EUR")])
+                    + f'<div class="vc-quote">“{html.escape(str(inc.get("description", "")))}”</div>', unsafe_allow_html=True)
         atts = ctx["claim"].get("attachments") if isinstance(ctx["claim"].get("attachments"), list) else []
         by_file = {e["attributes"].get("file"): e for e in full["evidences"] if e["source_type"] == "image"}
         shown = False
@@ -472,23 +585,43 @@ def claim_view(claim, base, policies, use_llm, what_if, uid):
         fraud_panel(full, ctx)
     with tabs[1]:
         cited = set(d["citations"])
-        rows = [{"cited": "✅" if e["evidence_id"] in cited else "", "evidence_id": e["evidence_id"],
-                 "source": f"{SOURCE_ICON.get(e['source_type'], '')} {e['source_type']}", "where": e["source_ref"],
-                 "what it says": e["claim"], "confidence": e["confidence"]} for e in full["evidences"]]
-        st.caption("Select a row to see where the evidence comes from.")
-        sel = st.dataframe(rows, width="stretch", hide_index=True, on_select="rerun", selection_mode="single-row", key=f"evtab-{uid}")
-        if sel.selection.rows:
-            show_source(rows[sel.selection.rows[0]]["evidence_id"], ctx)
+        n_cited = sum(e["evidence_id"] in cited for e in full["evidences"])
+        st.caption(f"{len(full['evidences'])} pieces of evidence, {n_cited} cited by the decision. "
+                   "Switch on “Show source” under a card to see where it comes from.")
+        cols = st.columns(2, gap="medium")
+        for n, e in enumerate(full["evidences"]):
+            with cols[n % 2]:
+                st.markdown(theme.card(
+                    f'{SOURCE_ICON.get(e["source_type"], "•")} <code>{html.escape(e["evidence_id"])}</code>'
+                    + (theme.badge("Cited", "ok") if e["evidence_id"] in cited else ""),
+                    html.escape(e["claim"]),
+                    f'{html.escape(e["source_ref"])} · {html.escape(e["produced_by"].replace("_", " "))}'
+                    f'<div class="vc-meter"><div style="width:{100 * e["confidence"]:.0f}%"></div></div>',
+                    right=f'confidence {e["confidence"]:.2f}'), unsafe_allow_html=True)
+                if st.toggle("Show source", key=f"evsrc-{uid}-{n}"):
+                    show_source(e["evidence_id"], ctx)
     with tabs[2]:
         for c in full["clauses"]:
-            mark = "✅ cited" if c["clause_id"] in d["citations"] else "retrieved, not cited"
-            st.markdown(f"**{c['clause_id']} · {c['title']}** · {mark} · retrieval score {c['score']:.2f}  \n{c['text']}")
+            is_cited = c["clause_id"] in d["citations"]
+            st.markdown(theme.card(
+                f'📄 <code>{html.escape(c["clause_id"])}</code>{html.escape(c["title"])}'
+                + theme.badge("Cited" if is_cited else "Retrieved, not cited", "ok" if is_cited else "skip"),
+                html.escape(c["text"]), right=f'retrieval score {c["score"]:.2f}'), unsafe_allow_html=True)
     with tabs[3]:
         st.caption("Draft only. A handler validates it before anything is sent.")
         st.text_area("Letter", res["letter"], height=260, label_visibility="collapsed", key=f"letter-{uid}")
         st.download_button("Download letter", res["letter"], f"{d['claim_id']}-letter.txt", key=f"dl-letter-{uid}")
     with tabs[4]:
-        st.dataframe(res["trace"], width="stretch", hide_index=True)
+        rows = []
+        for n, s in enumerate(res["trace"], 1):
+            note = " · ".join(f"{k.replace('_', ' ')}: {json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v}"
+                              for k, v in s.items() if k not in ("step", "status", "latency_ms") and v not in ([], {}, None, ""))
+            rows.append(f'<div class="vc-trace"><span class="vc-num">{n}</span><b>{html.escape(STEP_LABEL.get(s["step"], s["step"]))}</b>'
+                        + theme.chip(s["status"].replace("_", " "), STATUS_TONE.get(s["status"], "bad"))
+                        + f'<span class="vc-t-note">{html.escape(note)}</span>'
+                        + (f'<span class="vc-t-ms">{s["latency_ms"]:.2f} ms</span>' if isinstance(s.get("latency_ms"), (int, float))
+                           else "<span></span>") + "</div>")
+        st.markdown("".join(rows), unsafe_allow_html=True)
         st.caption(f"LLM: {res['llm'].get('fallback') or 'used'} · decision status: {d.get('status', 'ok')}")
     with tabs[5]:
         st.download_button("Download decision JSON", json.dumps(res, indent=2, ensure_ascii=False), f"{d['claim_id']}.json",
@@ -522,11 +655,11 @@ def queue_view(set_name: str):
     n = len(rows)
     count = lambda r: sum(x["route"] == r for x in rows)  # noqa: E731
     c = st.columns(5)
-    c[0].metric("Claims received", n)
-    c[1].metric("Decided automatically", count("automatic"), f"{100 * count('automatic') / max(1, n):.0f}%", delta_color="off")
-    c[2].metric("Human review", count("human_review"))
-    c[3].metric("Fraud review", count("fraud_review"))
-    c[4].metric("Mean time per claim", f"{sum(x.get('ms', 0) for x in rows) / max(1, n):.0f} ms")
+    c[0].metric("Claims received", n, border=True)
+    c[1].metric("Decided automatically", count("automatic"), f"{100 * count('automatic') / max(1, n):.0f}%", delta_color="off", border=True)
+    c[2].metric("Human review", count("human_review"), border=True)
+    c[3].metric("Fraud review", count("fraud_review"), border=True)
+    c[4].metric("Mean time per claim", f"{sum(x.get('ms', 0) for x in rows) / max(1, n):.0f} ms", border=True)
     st.caption("Only claims that need a person are listed. Fraud reviews come first, then by fraud score. "
                "Select a row and open the claim to see its evidence.")
     show = st.segmented_control("Queue", ["Needs a person", "Fraud review", "Human review", "Automatic", "All"],
@@ -562,11 +695,11 @@ def results_view():
     ci = lambda x: f"95% CI {100 * x[0]:.1f} to {100 * x[1]:.1f}%"  # noqa: E731
     st.subheader("Measured on 330 held-out claims, generated after the rules were frozen")
     c = st.columns(4)
-    c[0].metric("Decision and route correct", pct(h["decision_and_route_accuracy"]), ci(h["decision_and_route_ci95"]), delta_color="off")
-    c[1].metric("Fraud-review recall", pct(h["fraud_review"]["recall"]), ci(h["fraud_review_recall_ci95"]), delta_color="off")
-    c[2].metric("Decisions with an invalid citation", pct(h["invalid_citation_rate"]))
+    c[0].metric("Decision and route correct", pct(h["decision_and_route_accuracy"]), ci(h["decision_and_route_ci95"]), delta_color="off", border=True)
+    c[1].metric("Fraud-review recall", pct(h["fraud_review"]["recall"]), ci(h["fraud_review_recall_ci95"]), delta_color="off", border=True)
+    c[2].metric("Decisions with an invalid citation", pct(h["invalid_citation_rate"]), border=True)
     c[3].metric("Perturbed official claims that hold", f"{pm['passed']} / {pm['n_cases']}", f"{pm['n_perturbation_types']} kinds of perturbation",
-                delta_color="off")
+                delta_color="off", border=True)
     a, b = st.columns(2)
     chart = ROOT / "results/fraud_score_distribution.png"
     if chart.exists():
@@ -574,9 +707,10 @@ def results_view():
     vis = ROOT / "results/vision_metrics.json"
     if vis.exists():
         v = json.loads(vis.read_text(encoding="utf-8"))
-        b.markdown(f"**Vision model on VehiDE** ({v.get('model', 'yolo')}, {v.get('val_images', '?')} validation photos)")
-        b.dataframe([{"damage class": k.replace("_", " "), "mAP50": round(x, 2)} for k, x in v.get("per_class_mAP50", {}).items()],
-                    hide_index=True, width="stretch")
+        b.markdown(f"**Vision model on VehiDE** ({v.get('model', 'yolo')}, {v.get('val_images', '?')} validation photos) · "
+                   "mAP50 per damage class")
+        b.markdown("".join(theme.hbar(k.replace("_", " "), x) for k, x in
+                           sorted(v.get("per_class_mAP50", {}).items(), key=lambda kv: -kv[1])), unsafe_allow_html=True)
         b.caption(f"Overall mAP50 {v['mAP50']:.2f}. A photo with no detection is treated as inconclusive and sent to a person.")
     with st.expander("Full evaluation report (results/metrics.md)"):
         st.markdown((ROOT / "results/metrics.md").read_text(encoding="utf-8"))
@@ -603,29 +737,41 @@ if "linked" not in st.session_state:                 # deep link: ?view=queue&se
             st.session_state["case"] = hit
 
 with st.sidebar:
-    st.markdown("## 🛡️ VeriClaim")
     st.caption("Team Outliers · explainable auto-claim decisions · synthetic data only")
     view = st.radio("View", ["Claim", "Review queue", "Results", "Audio lab"], key="view", horizontal=True)
     claim = base = policies = None
     what_if = {}
     use_llm = False
     if view == "Claim":
-        source = st.selectbox("Claims", [*sets, "Upload a claim"], key="set")
-        if source == "Upload a claim":
+        source = st.selectbox("Claims", [*sets, NEW_CLAIM, UPLOAD_CLAIM], key="set")
+        if source == NEW_CLAIM:
+            claim, base, policies = new_claim_form()
+        elif source == UPLOAD_CLAIM:
+            st.caption("Same format as `data/synthetic-dataset/claims.json` (one claim) or `data/sample-claim/claim.json`. "
+                       "Attachments are matched by file name.")
             up_claim = st.file_uploader("claim.json", type=["json"])
-            up_pol = st.file_uploader("policies.json (optional if the policy is embedded)", type=["json"])
-            up_files = st.file_uploader("Attachments (svg, png, jpg, pdf, txt)", accept_multiple_files=True)
+            up_files = st.file_uploader("Attachments (photos, estimate as PDF or text, recording)", accept_multiple_files=True)
+            up_pol = st.file_uploader("policies.json (optional: the official policy register is used otherwise)", type=["json"])
             if up_claim:
-                tmp = Path(tempfile.mkdtemp(prefix="vericlaim-"))
-                for f in up_files or []:
-                    (tmp / Path(f.name).name).write_bytes(f.getvalue())
                 try:
-                    claim = json.loads(up_claim.getvalue())
+                    claim = json.loads(up_claim.getvalue().decode("utf-8", errors="replace"))
+                    if isinstance(claim, list) and len(claim) == 1:
+                        claim = claim[0]                      # a claims.json holding a single claim
                     if isinstance(claim, dict) and isinstance(claim.get("attachments"), list):
-                        claim["attachments"] = [Path(att_path(a)).name for a in claim["attachments"] if isinstance(a, (str, dict))]
-                    policies = {p["policy_id"]: p for p in json.loads(up_pol.getvalue())} if up_pol else {}
-                    base = tmp
-                except (ValueError, KeyError, TypeError) as exc:
+                        claim["attachments"] = [Path(att_path(a).replace("\\", "/")).name
+                                                for a in claim["attachments"] if isinstance(a, (str, dict))]
+                    policies = load_policies(SYN / "policies.json")          # the official register by default
+                    if up_pol:
+                        extra = json.loads(up_pol.getvalue().decode("utf-8", errors="replace"))
+                        policies.update({p["policy_id"]: p for p in extra if isinstance(p, dict) and "policy_id" in p})
+                    base = upload_folder([up_claim, *(up_files or [])], up_files or [])
+                    sent = {Path(f.name).name for f in up_files or []}
+                    listed = claim.get("attachments", []) if isinstance(claim, dict) else []
+                    absent = [a for a in listed if isinstance(a, str) and a not in sent]
+                    if absent:
+                        st.warning("Listed in claim.json but not uploaded: " + ", ".join(absent)
+                                   + ". The claim is processed without them.")
+                except (ValueError, KeyError, TypeError, AttributeError) as exc:
                     st.error(f"Could not read the upload: {exc}")
                     claim = None
         else:
@@ -634,6 +780,22 @@ with st.sidebar:
                 st.session_state["case"] = next(iter(cases))
             label = st.selectbox("Case", list(cases), key="case")
             claim, base, policies = cases[label]
+        if isinstance(claim, dict):
+            with st.expander("🎙️ Add a recorded statement (live)", expanded=source == REAL_VOICES):
+                if live_statement.can_transcribe():
+                    st.caption(f"Transcribed here by {live_statement.engines()}. Say it in Darija, French or "
+                               "English; the recording stays on this computer.")
+                else:
+                    st.warning("No speech model on this machine: the recording is attached but not transcribed. "
+                               "It is recorded as not analysed and the decision rests on the other files.")
+                mic = st.audio_input("Statement", key="live_mic")
+                up = st.file_uploader("or an audio file", type=[e.strip(".") for e in live_statement.AUDIO_EXT],
+                                      key="live_up")
+                rec = mic or up
+                if rec is not None:
+                    ext = Path(getattr(rec, "name", "") or "statement.wav").suffix or ".wav"
+                    claim, base = live_statement.attach(claim, base, rec.getvalue(), ext)
+                    st.caption(f"Attached as {claim['attachments'][-1]} to {claim['claim_id']}.")
         if claim is not None:
             with st.expander("What if… (change the file and watch the decision)"):
                 what_if = {
@@ -642,25 +804,51 @@ with st.sidebar:
                     "shift": st.slider("Move the incident date (days)", -400, 400, 0, step=5),
                     "factor": st.select_slider("Multiply the declared amount", [1.0, 1.3, 2.0, 5.0], value=1.0),
                 }
-            use_llm = st.toggle("LLM wording (needs LLM_* in .env)", value=False)
+            # Offered only when an endpoint is configured; without one the template wording is used.
+            use_llm = llm.enabled() and st.toggle(
+                "Reword the explanation with a language model", value=False,
+                help="The model only rewrites the text. It is kept only if every citation and number checks out; "
+                     "otherwise the template wording below is shown.")
             with st.expander("Raw claim form"):
                 st.json(claim)
     elif view == "Review queue":
         batch = st.selectbox("Batch of claims", list(sets), key="batch")
 
+theme.header(view)
 if view == "Claim":
+    demo = [(b, h, s, next((c for c in sets[s]() if needle in c), None)) for b, h, s, needle in DEMO_CASES if s in sets]
+    demo = [x for x in demo if x[3]]
+    if demo:
+        cols = st.columns([1.5] + [2] * (len(demo) + 1), vertical_alignment="center")
+        if cols[-1].button("➕ Your own claim", key="demo-own", width="stretch",
+                           type="primary" if st.session_state.get("set") in (NEW_CLAIM, UPLOAD_CLAIM) else "secondary",
+                           help="Type a new claim in a form, or upload a claim.json with its files, and see the decision"):
+            st.session_state["goto"] = (NEW_CLAIM, None)
+            st.rerun()
+        cols[0].markdown('<div class="vc-eyebrow" style="white-space:nowrap">Demo in one click</div>', unsafe_allow_html=True)
+        for col, (button, tip, set_name, case) in zip(cols[1:-1], demo):
+            current = st.session_state.get("set") == set_name and st.session_state.get("case") == case
+            if col.button(button, help=tip, key=f"demo-{case}", width="stretch", type="primary" if current else "secondary"):
+                st.session_state["goto"] = (set_name, case)
+                st.rerun()
     if claim is None:
-        st.title("VeriClaim")
-        st.info("Upload a claim.json in the sidebar to start.")
+        st.info("Upload a claim.json in the sidebar to start, with its photos and its repair estimate. "
+                f"No JSON at hand? Choose **{NEW_CLAIM}** in the sidebar and type the claim instead.")
     else:
+        if str(claim.get("claim_id", "")).startswith(("CLM-DAR-001", "REAL-")):
+            st.caption("This file's photo and repair estimate show the **left side**. Name another zone in the "
+                       "statement and the damage map shows the disagreement in orange.")
+        scenario = live_statement.expected_for(claim)
+        if scenario:
+            st.caption(f"Real recording · {scenario['variant']} · speaker {scenario['speaker']} · {scenario['place']}. "
+                       f"Scenario {scenario['scenario']} ({scenario['what']}): expected "
+                       f"**{live_statement.ROUTE_TEXT.get(scenario['expected_route'], 'unknown')}**.")
         if AUDIO_REPLAY and (claim.get("attachments") and any(str(x).lower().endswith(".m4a") for x in map(att_path, claim["attachments"]))):
             st.info(audio_replay.NOTICE)
         claim_view(claim, base, policies, use_llm, what_if, uid=str(abs(hash((st.session_state.get("set"), st.session_state.get("case"))))))
 elif view == "Review queue":
-    st.title("Review queue")
     queue_view(batch)
 elif view == "Audio lab":
     audio_lab_view()
 else:
-    st.title("Results")
     results_view()
