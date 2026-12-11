@@ -1,0 +1,598 @@
+{
+ "contract": "data/synthetic-dataset/contracts/auto-policy-synthetic.md",
+ "grades": "2 = the clause that governs the question, 1 = a related clause",
+ "queries": [
+  {
+   "id": "Q001",
+   "query": "collision damage covered when the incident occurs between the policy effective dates",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "coverage"
+  },
+  {
+   "id": "Q002",
+   "query": "collision without an insured collision is excluded from coverage",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "exclusion"
+  },
+  {
+   "id": "Q003",
+   "query": "missing evidence of the damage, description of the incident, requires human review",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "evidence"
+  },
+  {
+   "id": "Q004",
+   "query": "material contradictions between declared date, damage description and repair estimate require fraud review",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "fraud"
+  },
+  {
+   "id": "Q005",
+   "query": "covered claim accepted, deductible subtracted from the eligible repair amount",
+   "relevant": {
+    "C-05": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "deductible"
+  },
+  {
+   "id": "Q006",
+   "query": "mechanical failure damage covered when the incident occurs between the policy effective dates",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "coverage"
+  },
+  {
+   "id": "Q007",
+   "query": "mechanical failure without an insured collision is excluded from coverage",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "exclusion"
+  },
+  {
+   "id": "Q008",
+   "query": "theft damage covered when the incident occurs between the policy effective dates",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "coverage"
+  },
+  {
+   "id": "Q009",
+   "query": "theft without an insured collision is excluded from coverage",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "exclusion"
+  },
+  {
+   "id": "Q010",
+   "query": "fire damage covered when the incident occurs between the policy effective dates",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "coverage"
+  },
+  {
+   "id": "Q011",
+   "query": "fire without an insured collision is excluded from coverage",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "exclusion"
+  },
+  {
+   "id": "Q012",
+   "query": "glass breakage damage covered when the incident occurs between the policy effective dates",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "coverage"
+  },
+  {
+   "id": "Q013",
+   "query": "glass breakage without an insured collision is excluded from coverage",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "exclusion"
+  },
+  {
+   "id": "Q014",
+   "query": "vandalism damage covered when the incident occurs between the policy effective dates",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "coverage"
+  },
+  {
+   "id": "Q015",
+   "query": "vandalism without an insured collision is excluded from coverage",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "pipeline",
+   "note": "exclusion"
+  },
+  {
+   "id": "Q016",
+   "query": "Is a collision covered by the policy?",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q017",
+   "query": "The car hit a pole while parking: is the damage insured?",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q018",
+   "query": "Does the policy pay for an accident that happened before the policy started?",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q019",
+   "query": "What if the damage does not match the declared event?",
+   "relevant": {
+    "C-01": 2,
+    "C-04": 1
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q020",
+   "query": "Engine breakdown without any impact, is it covered?",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q021",
+   "query": "The gearbox failed on the motorway, can we pay?",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q022",
+   "query": "Mechanical failure exclusion",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q023",
+   "query": "Is a mechanical problem excluded from collision cover?",
+   "relevant": {
+    "C-02": 2,
+    "C-01": 1
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q024",
+   "query": "The customer sent no photo of the damage, what should we do?",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q025",
+   "query": "No repair estimate in the file",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q026",
+   "query": "Is missing evidence a sign of fraud?",
+   "relevant": {
+    "C-03": 2,
+    "C-04": 1
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q027",
+   "query": "The claimant gave no description of the incident",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q028",
+   "query": "Who reviews a claim when documents are missing?",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q029",
+   "query": "The estimate is dated before the accident",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q030",
+   "query": "Declared amount is five times the quote",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q031",
+   "query": "When must a claim be sent to fraud review?",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q032",
+   "query": "Is a fraud signal proof of fraud?",
+   "relevant": {
+    "C-04": 2,
+    "C-03": 1
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q033",
+   "query": "Inconsistent dates between the declaration and the invoice",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q034",
+   "query": "How much do we pay after the deductible?",
+   "relevant": {
+    "C-05": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q035",
+   "query": "Subtract the excess from the repair amount",
+   "relevant": {
+    "C-05": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q036",
+   "query": "What amount is paid on an accepted claim?",
+   "relevant": {
+    "C-05": 2,
+    "C-01": 1
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q037",
+   "query": "Deductible of 300 EUR on a 1850 EUR repair",
+   "relevant": {
+    "C-05": 2
+   },
+   "lang": "en",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q038",
+   "query": "Est-ce qu'une collision est couverte ?",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q039",
+   "query": "Choc latéral en manœuvre de stationnement, le sinistre est-il garanti ?",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q040",
+   "query": "Le sinistre a eu lieu avant la date d'effet du contrat",
+   "relevant": {
+    "C-01": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q041",
+   "query": "Panne moteur sans choc, est-ce couvert ?",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q042",
+   "query": "Exclusion de la panne mécanique",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q043",
+   "query": "La boîte de vitesse a lâché sur l'autoroute",
+   "relevant": {
+    "C-02": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q044",
+   "query": "Le client n'a envoyé aucune photo des dégâts",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q045",
+   "query": "Devis de réparation manquant dans le dossier",
+   "relevant": {
+    "C-03": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q046",
+   "query": "Une pièce manquante est-elle une preuve de fraude ?",
+   "relevant": {
+    "C-03": 2,
+    "C-04": 1
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q047",
+   "query": "Le devis est daté avant l'accident",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q048",
+   "query": "Contradiction entre la date déclarée et le devis",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q049",
+   "query": "Quand faut-il envoyer un dossier en revue fraude ?",
+   "relevant": {
+    "C-04": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q050",
+   "query": "Montant remboursé après franchise",
+   "relevant": {
+    "C-05": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q051",
+   "query": "Déduire la franchise du montant des réparations",
+   "relevant": {
+    "C-05": 2
+   },
+   "lang": "fr",
+   "source": "handwritten"
+  },
+  {
+   "id": "Q052",
+   "query": "Is theft of the vehicle covered?",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q053",
+   "query": "Who pays for a broken windscreen?",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q054",
+   "query": "Is fire damage insured?",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q055",
+   "query": "Hail storm damage on the roof",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q056",
+   "query": "The driver had an expired licence",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q057",
+   "query": "Is the car covered abroad?",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q058",
+   "query": "Towing and rental car during repairs",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q059",
+   "query": "Driver under the influence of alcohol",
+   "relevant": {},
+   "lang": "en",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q060",
+   "query": "Vol du véhicule, est-ce garanti ?",
+   "relevant": {},
+   "lang": "fr",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q061",
+   "query": "Bris de glace sur le pare-brise",
+   "relevant": {},
+   "lang": "fr",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q062",
+   "query": "Incendie du véhicule",
+   "relevant": {},
+   "lang": "fr",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q063",
+   "query": "Conducteur sans permis valide",
+   "relevant": {},
+   "lang": "fr",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q064",
+   "query": "Véhicule de remplacement pendant les réparations",
+   "relevant": {},
+   "lang": "fr",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  },
+  {
+   "id": "Q065",
+   "query": "Dégâts causés par la grêle",
+   "relevant": {},
+   "lang": "fr",
+   "source": "no_answer",
+   "note": "the contract is silent: retrieval should abstain"
+  }
+ ]
+}

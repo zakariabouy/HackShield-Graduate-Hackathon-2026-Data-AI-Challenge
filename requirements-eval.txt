@@ -1,0 +1,8 @@
+# Optional, for the retrieval and explanation evaluations (eval/run_rag_eval.py, eval/run_llm_eval.py).
+# sentence-transformers: BM25 + dense comparison (model intfloat/multilingual-e5-base).
+# The NLI faithfulness score uses transformers + torch (already needed by the vision and audio extras)
+# and the model MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli (MIT), downloaded once with:
+#   python -c "from huggingface_hub import snapshot_download as s; s('MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli'); s('intfloat/multilingual-e5-base')"
+sentence-transformers>=3.0
+transformers>=4.40
+torch>=2.2
