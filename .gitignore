@@ -11,3 +11,21 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+# VeriClaim: local datasets, model weights and training runs never go to Git
+data/vehide/*
+!data/vehide/README.md
+runs/
+*.pt
+*.onnx
+.streamlit/secrets.toml
+# Report: team details (emails) and built PDF stay local
+docs/report/team.local.md
+deliverables/
+.venv*/
+# Real voice recordings are personal data: kept local unless every speaker consents in writing
+data/audio-real/*
+!data/audio-real/README.md
+
+# Public benchmark audio and per-clip transcripts (licence forbids redistribution)
+data/audio-public/
+vision/kaggle/build/
