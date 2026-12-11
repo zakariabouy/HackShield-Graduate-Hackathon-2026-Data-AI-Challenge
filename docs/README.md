@@ -9,7 +9,7 @@ repository and is unchanged; it is listed at the bottom of this page.
 | --- | --- |
 | [README.md](../README.md) | What the prototype does, how to run it, results and limitations |
 | [JURY_GUIDE.md](../JURY_GUIDE.md) | One command or screen per grading criterion |
-| [VeriClaim_Outliers_Report.pdf](../VeriClaim_Outliers_Report.pdf) | The report (18 pages) |
+| [livrables/](../livrables/README.md) | The report (PDF, 18 pages), the presentation video and the slides |
 
 ## Evidence for the jury
 

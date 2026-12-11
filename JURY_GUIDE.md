@@ -39,7 +39,7 @@ streamlit run app/streamlit_app.py                      # demo
 | | `python -m pytest -q tests/test_traceability.py` | An invented evidence id is rejected, an unknown clause is rejected, and the arbiter still decides after the raw files are deleted, because it only reads the EvidenceStore. |
 | | Demo, any case, click a grey citation pill | The exact estimate line, form field, photo area, recording span or contract clause opens. |
 | **Code and documentation (10)** | `python -m pytest -q` | 231 passed, 14 skipped on a fresh clone (245 tests; 13 need the local models). Schemas in `vericlaim/schemas.py` and `contracts/evidence-store.schema.json`, checked on every run. |
-| | [README.md](README.md), [VeriClaim_Outliers_Report.pdf](VeriClaim_Outliers_Report.pdf) | Architecture, technical choices, error states, limits. No key or personal data in the repository. |
+| | [README.md](README.md), [the report (PDF)](livrables/VeriClaim_Outliers_Report.pdf) | Architecture, technical choices, error states, limits. No key or personal data in the repository. |
 | **Presentation and demo (5)** | [docs/demo/DEMO_SCRIPT.md](docs/demo/DEMO_SCRIPT.md) | The 6-minute run-through, the figures quoted and the answers to the defence questions. |
 
 ## 2. The surprise tests of EVALUATOR_GUIDE.md

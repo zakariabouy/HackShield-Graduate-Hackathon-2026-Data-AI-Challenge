@@ -6,7 +6,7 @@
 
 **Jury: start with [JURY_GUIDE.md](JURY_GUIDE.md)**, one command or screen per grading criterion.
 **Hosted demo, nothing to install:** <https://appaxa.streamlit.app/>
-**Report (PDF):** [VeriClaim_Outliers_Report.pdf](VeriClaim_Outliers_Report.pdf)
+**Livrables:** [the report (PDF)](livrables/VeriClaim_Outliers_Report.pdf), [the presentation video](livrables/VeriClaim_Outliers_Demo.mp4) and [the slides](livrables/VeriClaim_Outliers_Pitch.pdf), all in [livrables/](livrables/)
 
 A prototype that processes an auto insurance claim and produces an **explainable, traceable
 decision**: `covered`, `not_covered`, or a referral to **human review** or **fraud review**.
@@ -495,7 +495,7 @@ the vehicle zone, so the zone cross-check only applies to the SVG photos.
 ```
 README.md                      this page
 JURY_GUIDE.md                  one command or screen per grading criterion
-VeriClaim_Outliers_Report.pdf  the report
+livrables/                     the report (PDF), the presentation video and the slides
 vericlaim/            pipeline package (intake, agents/, contract_rag, analysis, arbiter, citations, guard, llm, letter, orchestrator)
 app/                  Streamlit demo
 eval/                 case generator, evaluation harness, perturbation matrix, robustness and acceptance runs
