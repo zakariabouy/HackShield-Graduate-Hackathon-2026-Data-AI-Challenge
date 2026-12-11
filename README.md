@@ -5,7 +5,9 @@
 # VeriClaim: team Outliers
 
 **Jury: start with [JURY_GUIDE.md](JURY_GUIDE.md)**, one command or screen per grading criterion.
-**Hosted demo, nothing to install:** <https://appaxa.streamlit.app/>
+**Hosted demo, nothing to install:** <https://appaxa.streamlit.app/>. **For the full experience, run it locally**: the hosted app cannot
+run the speech models, so recording a live statement and transcribing Darija work only on your machine
+([steps](JURY_GUIDE.md#for-the-full-experience-run-it-on-your-machine-recommended)).
 **Livrables:** [the report (PDF)](livrables/VeriClaim_Outliers_Report.pdf), [the presentation video](livrables/VeriClaim_Outliers_Demo.mp4) and [the slides](livrables/VeriClaim_Outliers_Pitch.pdf), all in [livrables/](livrables/)
 
 A prototype that processes an auto insurance claim and produces an **explainable, traceable

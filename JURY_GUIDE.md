@@ -10,8 +10,30 @@ metric of RESULTS_EXPECTATIONS.md, is in [docs/SCORING_EVIDENCE.md](docs/SCORING
 It runs the same code as this repository. The speech and vision models are too large for the
 free host, so the page says so where it matters: recorded statements replay the transcripts
 produced on our machine, and everything after transcription runs live.
+It is enough for every line of the grid below except the live recording.
 
-**Locally:**
+### For the full experience, run it on your machine (recommended)
+
+The hosted app cannot run the speech models, so it hides **Live statement** (recording or
+uploading a statement on any claim) and cannot transcribe a new Darija recording. On your
+machine everything runs, with no API key and no data leaving it:
+
+```bash
+git clone -b BRANCH_Outliers https://github.com/zakariabouy/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge.git vericlaim
+cd vericlaim
+python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -r requirements.txt -r requirements-audio.txt   # Whisper: French, English, Arabic
+streamlit run app/streamlit_app.py                      # opens http://localhost:8501
+```
+
+Whisper (about 1.6 GB) downloads on first use and runs on a CPU, an NVIDIA GPU or Apple Silicon.
+Two optional extras: **Darija** with the MoulSot model (`pip install qwen_asr` on an NVIDIA GPU,
+included on Apple Silicon; then `huggingface-cli download atlasia/moulsot.v0.3 --exclude rng_state.pth`),
+and **damage detection on real photos** (`pip install -r requirements-vision.txt`, then
+`gh release download vision-yolo11m-1024 -D runs/vehide/weights`; see the README, section "Vision").
+Without them the app still runs, and says where a model is missing.
+
+**Commands for the grid (locally):**
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
