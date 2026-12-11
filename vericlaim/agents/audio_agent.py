@@ -16,7 +16,7 @@ way a photo is handled when no vision model is configured.
 
 Languages: Whisper handles French and English. Moroccan Darija goes to a second model, MoulSot v0.3
 (``atlasia/moulsot.v0.3``, Qwen3-ASR-1.7B fine-tuned on Darija, run through mlx-audio on Apple
-Silicon). On 523 real Moroccan clips it gets 19% of characters wrong against 59% for Whisper; see
+Silicon or through qwen_asr on an NVIDIA GPU). On 523 real Moroccan clips it gets 19% of characters wrong against 59% for Whisper; see
 results/darija_asr_benchmark.md. Whisper always runs first: its silence and noise gate decides
 whether there is speech at all, because MoulSot invents text on silence. A recording is treated as
 Darija when Whisper reports another language than French or English, or when either transcript is
@@ -52,7 +52,7 @@ from typing import Any
 
 from ..intake import Attachment, ClaimFile
 from ..schemas import Evidence, EvidenceStore, StepStatus
-from ..zones import strip_accents, zones_in
+from ..zones import describe, strip_accents, zones_in
 from . import darija as darija_facts
 from .form_agent import _WEAK_CIRCUMSTANCE_WORDS
 
@@ -166,8 +166,20 @@ def _mlx_model_path(name: str) -> str:
         return snapshot_download(name)
 
 
+def _use_torch_cuda_libraries() -> None:
+    """On Windows, let CTranslate2 find the cuBLAS and cuDNN libraries that a CUDA build of PyTorch
+    already ships, so that the separate nvidia-* packages are not needed. No effect elsewhere."""
+    if platform.system() != "Windows" or not importlib.util.find_spec("torch"):
+        return
+    lib = os.path.join(os.path.dirname(importlib.util.find_spec("torch").origin), "lib")
+    if os.path.isfile(os.path.join(lib, "cudnn64_9.dll")) and lib not in os.environ.get("PATH", ""):
+        os.add_dll_directory(lib)
+        os.environ["PATH"] = lib + os.pathsep + os.environ.get("PATH", "")
+
+
 @lru_cache(maxsize=2)
 def _faster_whisper_model(name: str):
+    _use_torch_cuda_libraries()
     import ctranslate2
     from faster_whisper import WhisperModel
 
@@ -214,9 +226,29 @@ def darija_model() -> str | None:
     ``huggingface-cli download atlasia/moulsot.v0.3 --exclude rng_state.pth``.
     """
     want = os.environ.get("VERICLAIM_DARIJA_MODEL", "").strip()
-    if want.lower() == "none" or backend() != "mlx" or not importlib.util.find_spec("mlx_audio"):
+    if want.lower() == "none" or darija_engine() is None:
         return None
     return _darija_model_path(want or DARIJA_MODEL, explicit=bool(want))
+
+
+def darija_engine() -> str | None:
+    """How the Darija model runs here: ``mlx`` (Apple Silicon, mlx-audio), ``cuda`` (NVIDIA GPU,
+    qwen_asr on PyTorch) or None. Without one of them a Darija statement goes to a person."""
+    engine = backend()
+    if engine == "mlx":
+        return "mlx" if importlib.util.find_spec("mlx_audio") else None
+    if engine == "faster-whisper" and importlib.util.find_spec("qwen_asr") and _torch_cuda():
+        return "cuda"
+    return None
+
+
+@lru_cache(maxsize=1)
+def _torch_cuda() -> bool:
+    if not importlib.util.find_spec("torch"):
+        return False
+    import torch
+
+    return bool(torch.cuda.is_available())
 
 
 @lru_cache(maxsize=2)
@@ -227,13 +259,24 @@ def _darija_model_path(name: str, explicit: bool) -> str | None:
 
     patterns = ["*.json", "*.txt", "*.safetensors"]
     try:
-        return snapshot_download(name, local_files_only=True, allow_patterns=patterns)
+        path = snapshot_download(name, local_files_only=True, allow_patterns=patterns)
     except Exception:
-        return snapshot_download(name, allow_patterns=patterns) if explicit else None
+        path = snapshot_download(name, allow_patterns=patterns) if explicit else None
+    # an interrupted download leaves the small files without the weights: that is not a usable model
+    if path and not any(f.endswith(".safetensors") for f in os.listdir(path)):
+        return None
+    return path
 
 
 @lru_cache(maxsize=1)
 def _darija_loaded(path: str):
+    if darija_engine() == "cuda":
+        import torch
+        from qwen_asr import Qwen3ASRModel
+
+        model = Qwen3ASRModel.from_pretrained(path, dtype=torch.bfloat16, device_map="cuda")
+        model.model.generation_config.do_sample = False  # greedy, so that a rerun gives the same text
+        return model
     from mlx_audio.stt.utils import load
 
     return load(path)
@@ -241,6 +284,17 @@ def _darija_loaded(path: str):
 
 def darija_transcribe(path: str, model_path: str) -> dict[str, Any]:
     """Transcribe with the Darija model. Greedy, temperature 0, output capped by the audio length."""
+    if darija_engine() == "cuda":
+        from faster_whisper.audio import decode_audio
+
+        rate = 16000
+        audio = decode_audio(path, sampling_rate=rate)  # PyAV; raises on an undecodable file
+        cap = int(DARIJA_TOKENS_PER_SECOND * len(audio) / rate) + 20
+        model = _darija_loaded(model_path)
+        model.max_new_tokens = cap
+        text = (model.transcribe(audio=(audio, rate), language="Arabic")[0].text or "").strip()
+        tokens = len(model.processor.tokenizer(text, add_special_tokens=False)["input_ids"])
+        return {"text": text, "tokens": tokens, "max_tokens": cap}
     from mlx_whisper.audio import SAMPLE_RATE, load_audio
 
     audio = load_audio(path)
@@ -540,7 +594,7 @@ def analyse_audio(att: Attachment, store: EvidenceStore) -> StepStatus:
         z = facts["zone"]
         store.add(Evidence(
             evidence_id=f"{base}-zone", source_type="audio", source_ref=_ref(name, z["t_start"], z["t_end"]),
-            claim=f"The recorded statement places the damage at {', '.join(z['zones'])}: \"{' '.join(z['quotes'])}\"",
+            claim=f"The recorded statement places the damage on {describe(z['zones'])}: \"{' '.join(z['quotes'])}\"",
             confidence=round(conf * 0.9, 3), attributes={"kind": "audio_zone", "file": name, "zones": z["zones"],
                                                          "quotes": z["quotes"]}, produced_by=NAME))
     if "amount" in facts:

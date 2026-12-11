@@ -1,7 +1,7 @@
 from vericlaim.agents.document_agent import _to_iso, _to_number, classify
 from vericlaim.contract_rag import ContractIndex
 from vericlaim.orchestrator import DEFAULT_CONTRACT
-from vericlaim.zones import compatible, zones_in
+from vericlaim.zones import compatible, describe, zones_in
 
 
 def test_number_parsing():
@@ -27,6 +27,19 @@ def test_zones():
     assert "front" in zones_in("Front impact at low speed.")
     assert not compatible({"front"}, {"rear"})
     assert compatible(set(), {"rear"})
+    # zones_in adds "side" to left and right: opposite sides must not agree through it
+    assert not compatible(zones_in("portiere avant gauche"), zones_in("right door"))
+    assert compatible({"side"}, {"right", "side"})            # a vague "lateral" accepts a precise side
+    assert compatible({"left", "right", "side"}, {"right", "side"})  # photos of both sides
+    assert compatible({"left", "side"}, {"left", "side", "front"})
+
+
+def test_zones_are_described_in_words():
+    assert describe({"right", "side"}) == "the right side"
+    assert describe({"left", "side", "front"}) == "the left side and the front"
+    assert describe({"front", "glass"}) == "the front and the glass"
+    assert describe({"side"}) == "the side"
+    assert describe(set()) == "no zone"
 
 
 def test_rag_retrieves_expected_clauses():

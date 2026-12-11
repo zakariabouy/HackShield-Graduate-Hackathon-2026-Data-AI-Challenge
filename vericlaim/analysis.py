@@ -6,7 +6,7 @@ from __future__ import annotations
 from datetime import date, datetime
 
 from .schemas import Consistency, ConsistencyIssue, EvidenceStore, FraudAssessment, FraudSignal
-from .zones import compatible
+from .zones import compatible, describe
 
 PHYSICAL_DAMAGE_TYPES = {"collision", "vandalism", "glass", "natural_event", "fire"}
 FRAUD_HIGH = 0.60   # >= : fraud review
@@ -181,6 +181,22 @@ def audit_consistency(store: EvidenceStore) -> Consistency:
             description=f"Document {e.attributes['file']} concerns '{zev.attributes['text'] if zev else '?'}', "
                         f"not the declared {f.incident_type or 'incident'}; it is not used as evidence of this damage.",
             evidence_ids=[e.evidence_id] + ([zev.evidence_id] if zev else [])))
+    amounts = sorted({round(e.attributes["amount_eur"], 2) for e in f.relevant_estimates})
+    if len(amounts) > 1 and amounts[-1] > amounts[0] * 1.05:
+        # Two estimates for the same damage with different totals: choosing one would be a guess.
+        issues.append(ConsistencyIssue(
+            code="conflicting_estimates", severity="minor",
+            description=f"{len(f.relevant_estimates)} repair estimates give different totals "
+                        f"({', '.join(f'{a:.0f} EUR' for a in amounts)}); a handler must say which one applies.",
+            evidence_ids=[e.evidence_id for e in f.relevant_estimates]))
+    if f.desc_ev and f.desc_ev.attributes.get("language_unread"):
+        # The declaration could not be read (language the rules do not cover): it may contradict
+        # the photos or the estimate, so nothing is decided automatically on it.
+        issues.append(ConsistencyIssue(
+            code="description_not_understood", severity="minor",
+            description="The declaration is written in a language or wording the system does not read, so it was not "
+                        "checked against the photos and the estimate.",
+            evidence_ids=[f.desc_ev.evidence_id]))
     issues += _audit_statement(f)
     for e in f.bad_images + f.bad_docs + f.bad_audio:
         issues.append(ConsistencyIssue(code="unusable_attachment", severity="minor", description=e.claim,
@@ -229,13 +245,32 @@ def _audit_statement(f: Facts) -> list[ConsistencyIssue]:
             description=f"The recorded statement describes a {f.audio_type.attributes['incident_type'].replace('_', ' ')}, "
                         f"but the declaration says {f.incident_type.replace('_', ' ')}.",
             evidence_ids=[f.audio_type.evidence_id, f.type_ev.evidence_id]))
+    form_zone_issue = False
     if f.audio_zone and f.claim_zones:
         zones = set(f.audio_zone.attributes.get("zones", []))
         if not compatible(f.claim_zones, zones):
+            form_zone_issue = True
             issues.append(ConsistencyIssue(
                 code="zone_mismatch_form_audio", severity="minor",
                 description=f"Declared zone {sorted(f.claim_zones)} differs from the zone in the recorded statement {sorted(zones)}.",
                 evidence_ids=[f.desc_ev.evidence_id, f.audio_zone.evidence_id]))
+    if f.audio_zone and not form_zone_issue:
+        # A vague declaration ("lateral impact") accepts any side said aloud, so the spoken zone is
+        # also compared with what the estimate and the photos show.
+        zones = set(f.audio_zone.attributes.get("zones", []))
+        zev = f.doc_zone_ev(f.estimate) if f.estimate else None
+        against = [(set(zev.attributes.get("zones", [])), "the repair estimate", [zev.evidence_id])] if zev else []
+        if f.damaged_images:
+            against.append((set().union(*(set(e.attributes.get("zones", [])) for e in f.damaged_images)), "the photos",
+                            [e.evidence_id for e in f.damaged_images]))
+        clash = [(z, name, ids) for z, name, ids in against if not compatible(z, zones)]
+        if clash:
+            issues.append(ConsistencyIssue(
+                code="zone_mismatch_statement_evidence", severity="minor",
+                description=f"The recorded statement places the damage on {describe(zones)}, but "
+                            + " and ".join(f"{name} {'show' if name.endswith('s') else 'shows'} {describe(z)}"
+                                           for z, name, _ in clash) + ".",
+                evidence_ids=[f.audio_zone.evidence_id] + [i for _, _, ids in clash for i in ids]))
     for e in f.audio_unchecked:
         # The claimant said something the system could not check (e.g. a statement in Darija).
         # It may contradict the declaration, so it blocks an automatic decision: a handler listens.

@@ -10,3 +10,6 @@ mlx-audio>=0.6.10 ; sys_platform == "darwin" and platform_machine == "arm64"
 faster-whisper>=1.1 ; sys_platform != "darwin" or platform_machine != "arm64"
 # faster-whisper 1.2 calls av.open(metadata_errors=...), which PyAV 16+ no longer accepts
 av>=11,<16 ; sys_platform != "darwin" or platform_machine != "arm64"
+# Darija on an NVIDIA GPU (about 5 GB of video memory): install by hand, it is large and needs a CUDA build of PyTorch.
+#   pip install qwen_asr
+# On Windows the cuBLAS and cuDNN libraries shipped with PyTorch are reused; nothing else to install.
