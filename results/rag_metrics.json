@@ -1,0 +1,427 @@
+{
+  "contract_clauses": 5,
+  "min_score": 0.35,
+  "dense_model": "intfloat/multilingual-e5-base",
+  "systems": {
+    "bm25": {
+      "overall": {
+        "queries": 65,
+        "answerable": 51,
+        "no_answer": 14,
+        "recall@1": 0.803921568627451,
+        "precision@1": 0.8627450980392157,
+        "hit@1": 0.8627450980392157,
+        "ndcg@1": 0.8496732026143792,
+        "recall@3": 0.9803921568627451,
+        "precision@3": 0.3660130718954248,
+        "hit@3": 0.9803921568627451,
+        "ndcg@3": 0.9278515018681635,
+        "recall@5": 1.0,
+        "precision@5": 0.2235294117647059,
+        "hit@5": 1.0,
+        "ndcg@5": 0.935436851029625,
+        "mrr": 0.918954248366013,
+        "hit@1_ci95": [
+          0.7427804765736837,
+          0.9318898466845728
+        ],
+        "answered_when_answerable": 0.8431372549019608,
+        "abstention_recall": 0.9285714285714286,
+        "abstention_precision": 0.6190476190476191
+      },
+      "by_lang": {
+        "en": {
+          "queries": 45,
+          "answerable": 37,
+          "no_answer": 8,
+          "recall@1": 0.7972972972972973,
+          "precision@1": 0.8648648648648649,
+          "hit@1": 0.8648648648648649,
+          "ndcg@1": 0.8468468468468469,
+          "recall@3": 0.972972972972973,
+          "precision@3": 0.36936936936936937,
+          "hit@3": 0.972972972972973,
+          "ndcg@3": 0.924040455181213,
+          "recall@5": 1.0,
+          "precision@5": 0.22702702702702704,
+          "hit@5": 1.0,
+          "ndcg@5": 0.9344959364578221,
+          "mrr": 0.9198198198198198,
+          "hit@1_ci95": [
+            0.7202227252929444,
+            0.9408679273749238
+          ],
+          "answered_when_answerable": 0.9459459459459459,
+          "abstention_recall": 0.875,
+          "abstention_precision": 0.7777777777777778
+        },
+        "fr": {
+          "queries": 20,
+          "answerable": 14,
+          "no_answer": 6,
+          "recall@1": 0.8214285714285714,
+          "precision@1": 0.8571428571428571,
+          "hit@1": 0.8571428571428571,
+          "ndcg@1": 0.8571428571428571,
+          "recall@3": 1.0,
+          "precision@3": 0.35714285714285715,
+          "hit@3": 1.0,
+          "ndcg@3": 0.9379235538265327,
+          "recall@5": 1.0,
+          "precision@5": 0.21428571428571427,
+          "hit@5": 1.0,
+          "ndcg@5": 0.9379235538265327,
+          "mrr": 0.9166666666666667,
+          "hit@1_ci95": [
+            0.600580922361363,
+            0.9599069262620787
+          ],
+          "answered_when_answerable": 0.5714285714285714,
+          "abstention_recall": 1.0,
+          "abstention_precision": 0.5
+        }
+      },
+      "by_source": {
+        "handwritten": {
+          "queries": 36,
+          "answerable": 36,
+          "no_answer": 0,
+          "recall@1": 0.7222222222222222,
+          "precision@1": 0.8055555555555556,
+          "hit@1": 0.8055555555555556,
+          "ndcg@1": 0.787037037037037,
+          "recall@3": 0.9722222222222222,
+          "precision@3": 0.3796296296296296,
+          "hit@3": 0.9722222222222222,
+          "ndcg@3": 0.8977896276465649,
+          "recall@5": 1.0,
+          "precision@5": 0.23333333333333334,
+          "hit@5": 1.0,
+          "ndcg@5": 0.9085355389586355,
+          "mrr": 0.8851851851851852,
+          "hit@1_ci95": [
+            0.6497163793648479,
+            0.9024702798054665
+          ],
+          "answered_when_answerable": 0.7777777777777778,
+          "abstention_recall": null,
+          "abstention_precision": 0.0
+        },
+        "no_answer": {
+          "queries": 14,
+          "answerable": 0,
+          "no_answer": 14,
+          "recall@1": null,
+          "precision@1": null,
+          "hit@1": null,
+          "ndcg@1": null,
+          "recall@3": null,
+          "precision@3": null,
+          "hit@3": null,
+          "ndcg@3": null,
+          "recall@5": null,
+          "precision@5": null,
+          "hit@5": null,
+          "ndcg@5": null,
+          "mrr": null,
+          "hit@1_ci95": null,
+          "answered_when_answerable": null,
+          "abstention_recall": 0.9285714285714286,
+          "abstention_precision": 1.0
+        },
+        "pipeline": {
+          "queries": 15,
+          "answerable": 15,
+          "no_answer": 0,
+          "recall@1": 1.0,
+          "precision@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "recall@3": 1.0,
+          "precision@3": 0.3333333333333333,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr": 1.0,
+          "hit@1_ci95": [
+            0.7961107336956521,
+            1.0
+          ],
+          "answered_when_answerable": 1.0,
+          "abstention_recall": null,
+          "abstention_precision": null
+        }
+      }
+    },
+    "bm25+dense": {
+      "overall": {
+        "queries": 65,
+        "answerable": 51,
+        "no_answer": 14,
+        "recall@1": 0.8235294117647058,
+        "precision@1": 0.8823529411764706,
+        "hit@1": 0.8823529411764706,
+        "ndcg@1": 0.8823529411764706,
+        "recall@3": 0.9803921568627451,
+        "precision@3": 0.3660130718954248,
+        "hit@3": 0.9803921568627451,
+        "ndcg@3": 0.9383672489025691,
+        "recall@5": 1.0,
+        "precision@5": 0.2235294117647059,
+        "hit@5": 1.0,
+        "ndcg@5": 0.9468118872961651,
+        "mrr": 0.9297385620915032,
+        "hit@1_ci95": [
+          0.766188977022052,
+          0.9449500123582724
+        ],
+        "answered_when_answerable": 1.0,
+        "abstention_recall": 0.0,
+        "abstention_precision": null
+      },
+      "by_lang": {
+        "en": {
+          "queries": 45,
+          "answerable": 37,
+          "no_answer": 8,
+          "recall@1": 0.8243243243243243,
+          "precision@1": 0.8918918918918919,
+          "hit@1": 0.8918918918918919,
+          "ndcg@1": 0.8918918918918919,
+          "recall@3": 0.972972972972973,
+          "precision@3": 0.36936936936936937,
+          "hit@3": 0.972972972972973,
+          "ndcg@3": 0.9385351335259342,
+          "recall@5": 1.0,
+          "precision@5": 0.22702702702702704,
+          "hit@5": 1.0,
+          "ndcg@5": 0.9501750405008909,
+          "mrr": 0.9346846846846848,
+          "hit@1_ci95": [
+            0.7529115358483284,
+            0.9571487947949374
+          ],
+          "answered_when_answerable": 1.0,
+          "abstention_recall": 0.0,
+          "abstention_precision": null
+        },
+        "fr": {
+          "queries": 20,
+          "answerable": 14,
+          "no_answer": 6,
+          "recall@1": 0.8214285714285714,
+          "precision@1": 0.8571428571428571,
+          "hit@1": 0.8571428571428571,
+          "ndcg@1": 0.8571428571428571,
+          "recall@3": 1.0,
+          "precision@3": 0.35714285714285715,
+          "hit@3": 1.0,
+          "ndcg@3": 0.9379235538265327,
+          "recall@5": 1.0,
+          "precision@5": 0.21428571428571427,
+          "hit@5": 1.0,
+          "ndcg@5": 0.9379235538265327,
+          "mrr": 0.9166666666666667,
+          "hit@1_ci95": [
+            0.600580922361363,
+            0.9599069262620787
+          ],
+          "answered_when_answerable": 1.0,
+          "abstention_recall": 0.0,
+          "abstention_precision": null
+        }
+      },
+      "by_source": {
+        "handwritten": {
+          "queries": 36,
+          "answerable": 36,
+          "no_answer": 0,
+          "recall@1": 0.75,
+          "precision@1": 0.8333333333333334,
+          "hit@1": 0.8333333333333334,
+          "ndcg@1": 0.8333333333333334,
+          "recall@3": 0.9722222222222222,
+          "precision@3": 0.3796296296296296,
+          "hit@3": 0.9722222222222222,
+          "ndcg@3": 0.9126869359453063,
+          "recall@5": 1.0,
+          "precision@5": 0.23333333333333334,
+          "hit@5": 1.0,
+          "ndcg@5": 0.9246501736695671,
+          "mrr": 0.9004629629629629,
+          "hit@1_ci95": [
+            0.6810888526532568,
+            0.9212965937143589
+          ],
+          "answered_when_answerable": 1.0,
+          "abstention_recall": null,
+          "abstention_precision": null
+        },
+        "no_answer": {
+          "queries": 14,
+          "answerable": 0,
+          "no_answer": 14,
+          "recall@1": null,
+          "precision@1": null,
+          "hit@1": null,
+          "ndcg@1": null,
+          "recall@3": null,
+          "precision@3": null,
+          "hit@3": null,
+          "ndcg@3": null,
+          "recall@5": null,
+          "precision@5": null,
+          "hit@5": null,
+          "ndcg@5": null,
+          "mrr": null,
+          "hit@1_ci95": null,
+          "answered_when_answerable": null,
+          "abstention_recall": 0.0,
+          "abstention_precision": null
+        },
+        "pipeline": {
+          "queries": 15,
+          "answerable": 15,
+          "no_answer": 0,
+          "recall@1": 1.0,
+          "precision@1": 1.0,
+          "hit@1": 1.0,
+          "ndcg@1": 1.0,
+          "recall@3": 1.0,
+          "precision@3": 0.3333333333333333,
+          "hit@3": 1.0,
+          "ndcg@3": 1.0,
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "ndcg@5": 1.0,
+          "mrr": 1.0,
+          "hit@1_ci95": [
+            0.7961107336956521,
+            1.0
+          ],
+          "answered_when_answerable": 1.0,
+          "abstention_recall": null,
+          "abstention_precision": null
+        }
+      }
+    }
+  },
+  "pipeline": {
+    "split": "holdout",
+    "claims": 330,
+    "claims_with_required_clause": 275,
+    "context_recall": 1.0,
+    "context_precision": 0.28363636363636363,
+    "cited_clause_recall": 1.0,
+    "cited_clause_precision": 0.9509090909090909,
+    "mean_clauses_retrieved": 5.0
+  },
+  "bm25_errors": [
+    {
+      "id": "Q017",
+      "query": "The car hit a pole while parking: is the damage insured?",
+      "relevant": {
+        "C-01": 2
+      },
+      "ranked": [
+        "C-02",
+        "C-01",
+        "C-03"
+      ],
+      "top_score": 0.3789
+    },
+    {
+      "id": "Q021",
+      "query": "The gearbox failed on the motorway, can we pay?",
+      "relevant": {
+        "C-02": 2
+      },
+      "ranked": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "id": "Q025",
+      "query": "No repair estimate in the file",
+      "relevant": {
+        "C-03": 2
+      },
+      "ranked": [
+        "C-04",
+        "C-05",
+        "C-01"
+      ],
+      "top_score": 0.3867
+    },
+    {
+      "id": "Q029",
+      "query": "The estimate is dated before the accident",
+      "relevant": {
+        "C-04": 2
+      },
+      "ranked": [
+        "C-01",
+        "C-02",
+        "C-04"
+      ],
+      "top_score": 0.3049
+    },
+    {
+      "id": "Q033",
+      "query": "Inconsistent dates between the declaration and the invoice",
+      "relevant": {
+        "C-04": 2
+      },
+      "ranked": [
+        "C-01",
+        "C-04",
+        "C-02"
+      ],
+      "top_score": 0.3531
+    },
+    {
+      "id": "Q043",
+      "query": "La boîte de vitesse a lâché sur l'autoroute",
+      "relevant": {
+        "C-02": 2
+      },
+      "ranked": [
+        "C-01",
+        "C-02",
+        "C-03"
+      ],
+      "top_score": 0.0
+    },
+    {
+      "id": "Q047",
+      "query": "Le devis est daté avant l'accident",
+      "relevant": {
+        "C-04": 2
+      },
+      "ranked": [
+        "C-01",
+        "C-02",
+        "C-04"
+      ],
+      "top_score": 0.441
+    },
+    {
+      "id": "Q054",
+      "query": "Is fire damage insured?",
+      "relevant": {},
+      "ranked": [
+        "C-02",
+        "C-01",
+        "C-03"
+      ],
+      "top_score": 0.3789
+    }
+  ]
+}

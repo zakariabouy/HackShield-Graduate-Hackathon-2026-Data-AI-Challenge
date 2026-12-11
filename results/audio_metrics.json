@@ -1,0 +1,238 @@
+{
+  "summary": {
+    "backend": "mlx",
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "cases": 11,
+    "darija_model": "atlasia/moulsot.v0.3",
+    "decision_route_accuracy": 0.909,
+    "mean_wer": 0.093,
+    "audio_agent_ms_mean": 1652.6,
+    "audio_agent_ms_max": 5443.04,
+    "false_fraud_reviews": 0
+  },
+  "cases": [
+    {
+      "claim_id": "AUD-001",
+      "family": "consistent_fr",
+      "expected": "covered/automatic",
+      "predicted": "covered/automatic",
+      "correct": true,
+      "wer": 0.0,
+      "transcript_confidence": 0.903,
+      "audio_status": "ok",
+      "audio_ms": 988.11,
+      "total_ms": 994.4,
+      "fraud_score": 0.0,
+      "transcript": "Bonjour, je vous appelle pour déclarer un sinistre. Le 17 novembre 2026, pendant une manœuvre de stationnement sur le parking public, j'ai heurté un poteau avec le côté gauche de ma voiture. La portière avant gauche est enfoncée. Le garage m'a fait un devis de 1850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-001-statement-transcript",
+        "ev-audio-aud-001-statement-incident-date",
+        "ev-audio-aud-001-statement-incident-type",
+        "ev-audio-aud-001-statement-zone",
+        "ev-audio-aud-001-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-002",
+      "family": "consistent_en",
+      "expected": "covered/automatic",
+      "predicted": "covered/automatic",
+      "correct": true,
+      "wer": 0.0,
+      "transcript_confidence": 0.877,
+      "audio_status": "ok",
+      "audio_ms": 912.13,
+      "total_ms": 915.9,
+      "fraud_score": 0.0,
+      "transcript": "Hello, I am calling to report a claim. On November 17, 2026, while parking in a public car park, I hit a post with the left side of my car. The front left door is dented. The garage quoted 1,850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-002-statement-transcript",
+        "ev-audio-aud-002-statement-incident-date",
+        "ev-audio-aud-002-statement-incident-type",
+        "ev-audio-aud-002-statement-zone",
+        "ev-audio-aud-002-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-003",
+      "family": "date_contradiction",
+      "expected": "undetermined/fraud_review",
+      "predicted": "undetermined/fraud_review",
+      "correct": true,
+      "wer": 0.02702702702702703,
+      "transcript_confidence": 0.884,
+      "audio_status": "ok",
+      "audio_ms": 912.16,
+      "total_ms": 915.8,
+      "fraud_score": 0.3,
+      "transcript": "Le 24 novembre 2026, en me garant sur le parking public, j'ai heurté un poteau avec le côté gauche de ma voiture. La portière avant gauche est enfoncée. Le devis du garage est de 850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-003-statement-transcript",
+        "ev-audio-aud-003-statement-incident-date",
+        "ev-audio-aud-003-statement-incident-type",
+        "ev-audio-aud-003-statement-zone",
+        "ev-audio-aud-003-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-004",
+      "family": "zone_contradiction",
+      "expected": "undetermined/human_review",
+      "predicted": "undetermined/human_review",
+      "correct": true,
+      "wer": 0.06666666666666667,
+      "transcript_confidence": 0.883,
+      "audio_status": "ok",
+      "audio_ms": 907.46,
+      "total_ms": 911.0,
+      "fraud_score": 0.15,
+      "transcript": "Le 17 novembre 2026, j'ai heurté un poteau en reculant sur le parking. C'est le parc-choc arrière qui est abîmé. Le devis s'élève à 1850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-004-statement-transcript",
+        "ev-audio-aud-004-statement-incident-date",
+        "ev-audio-aud-004-statement-incident-type",
+        "ev-audio-aud-004-statement-zone",
+        "ev-audio-aud-004-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-005",
+      "family": "type_contradiction",
+      "expected": "undetermined/fraud_review",
+      "predicted": "undetermined/fraud_review",
+      "correct": true,
+      "wer": 0.0,
+      "transcript_confidence": 0.905,
+      "audio_status": "ok",
+      "audio_ms": 909.62,
+      "total_ms": 913.4,
+      "fraud_score": 0.405,
+      "transcript": "Le 17 novembre 2026, ma voiture est tombée en panne sur le parking. Le moteur a lâché d'un coup, il n'y a pas eu de choc. Le garage m'a fait un devis de 1850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-005-statement-transcript",
+        "ev-audio-aud-005-statement-incident-date",
+        "ev-audio-aud-005-statement-incident-type",
+        "ev-audio-aud-005-statement-zone",
+        "ev-audio-aud-005-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-006",
+      "family": "amount_contradiction",
+      "expected": "undetermined/human_review",
+      "predicted": "undetermined/human_review",
+      "correct": true,
+      "wer": 0.034482758620689655,
+      "transcript_confidence": 0.903,
+      "audio_status": "ok",
+      "audio_ms": 878.5,
+      "total_ms": 882.2,
+      "fraud_score": 0.0,
+      "transcript": "Le 17 novembre 2026, sur le parking, j'ai heurté un boteau avec le côté gauche de ma voiture. Le garage m'a fait un devis de 4200 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-006-statement-transcript",
+        "ev-audio-aud-006-statement-incident-date",
+        "ev-audio-aud-006-statement-incident-type",
+        "ev-audio-aud-006-statement-zone",
+        "ev-audio-aud-006-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-007",
+      "family": "weak_circumstances",
+      "expected": "covered/automatic",
+      "predicted": "covered/automatic",
+      "correct": true,
+      "wer": 0.0,
+      "transcript_confidence": 0.886,
+      "audio_status": "ok",
+      "audio_ms": 901.6,
+      "total_ms": 905.2,
+      "fraud_score": 0.1,
+      "transcript": "Je ne sais pas exactement comment c'est arrivé, sans doute pendant la nuit sur le parking. J'ai retrouvé la portière gauche enfoncée le 17 novembre 2026 au matin. Le devis est de 1850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-007-statement-transcript",
+        "ev-audio-aud-007-statement-incident-date",
+        "ev-audio-aud-007-statement-zone",
+        "ev-audio-aud-007-statement-amount",
+        "ev-audio-aud-007-statement-circumstances"
+      ]
+    },
+    {
+      "claim_id": "AUD-008",
+      "family": "noisy_consistent",
+      "expected": "covered/automatic",
+      "predicted": "undetermined/human_review",
+      "correct": false,
+      "wer": 0.22448979591836735,
+      "transcript_confidence": 0.694,
+      "audio_status": "ok",
+      "audio_ms": 5443.04,
+      "total_ms": 5446.8,
+      "fraud_score": 0.0,
+      "transcript": "Bonjour, je vous appelle pour déclarer un filiste. Le 10 novembre 2026, pendant une manœuvre de stationnement sur le jardin public, j'ai heurté un reto avec le côté gauche de ma voiture. La portière avant gauche est en côté. Le garage n'a pas de 8.850 euros.",
+      "audio_evidence": [
+        "ev-audio-aud-008-statement-transcript",
+        "ev-audio-aud-008-statement-incident-date",
+        "ev-audio-aud-008-statement-incident-type",
+        "ev-audio-aud-008-statement-zone",
+        "ev-audio-aud-008-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-011",
+      "family": "arabic_voice_darija_text",
+      "expected": "undetermined/human_review",
+      "predicted": "undetermined/human_review",
+      "correct": true,
+      "wer": 0.4857142857142857,
+      "transcript_confidence": 0.8,
+      "audio_status": "ok",
+      "audio_ms": 3020.84,
+      "total_ms": 3025.0,
+      "fraud_score": 0.0,
+      "transcript": "السلام عليكم بغيت نصرح بواحد الحادثة نهار 17 نوفمبر 2006 تاني وعشرين وأنا كان ركنا الطوموبيل فالبريكينغ ضربت فواحد البوط بالجانب الليسر ديال الطوموبيل الباب القدام الليسر تفعس أليج أراج عطاني دوفيد ديال 1250 درهم",
+      "audio_evidence": [
+        "ev-audio-aud-011-statement-transcript",
+        "ev-audio-aud-011-statement-incident-date",
+        "ev-audio-aud-011-statement-incident-type",
+        "ev-audio-aud-011-statement-zone",
+        "ev-audio-aud-011-statement-amount"
+      ]
+    },
+    {
+      "claim_id": "AUD-009",
+      "family": "silent_recording",
+      "expected": "covered/automatic",
+      "predicted": "covered/automatic",
+      "correct": true,
+      "wer": null,
+      "transcript_confidence": null,
+      "audio_status": "low_quality",
+      "audio_ms": 788.16,
+      "total_ms": 791.9,
+      "fraud_score": 0.0,
+      "transcript": "",
+      "audio_evidence": [
+        "ev-audio-aud-009-statement-unreadable"
+      ]
+    },
+    {
+      "claim_id": "AUD-010",
+      "family": "corrupt_recording",
+      "expected": "covered/automatic",
+      "predicted": "covered/automatic",
+      "correct": true,
+      "wer": null,
+      "transcript_confidence": null,
+      "audio_status": "low_quality",
+      "audio_ms": 29.22,
+      "total_ms": 33.0,
+      "fraud_score": 0.0,
+      "transcript": "",
+      "audio_evidence": [
+        "ev-audio-aud-010-statement-unreadable"
+      ]
+    }
+  ]
+}

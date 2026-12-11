@@ -1,0 +1,589 @@
+{
+  "decision": {
+    "claim_id": "GEN-TEST-020",
+    "decision": "not_covered",
+    "route": "automatic",
+    "fraud_score": 0.0,
+    "fraud_risk": "low",
+    "fraud_signals": [],
+    "eligible_amount_eur": 0.0,
+    "citations": [
+      "ev-form-incident-type",
+      "ev-policy-coverage",
+      "C-01"
+    ],
+    "confidence": 0.93,
+    "needs_human_review": false,
+    "explanation": "The policy does not include collision_damage cover required by clause C-01.",
+    "reasons": [
+      {
+        "code": "not_in_policy",
+        "text": "The policy does not include collision_damage cover required by clause C-01.",
+        "citations": [
+          "ev-form-incident-type",
+          "ev-policy-coverage",
+          "C-01"
+        ]
+      }
+    ],
+    "status": "ok"
+  },
+  "evidence_store": {
+    "claim_id": "GEN-TEST-020",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-03.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-03",
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The declared incident type is 'collision'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "collision",
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The declaration describes: \"Scraped a pillar with the driver side door.\"",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Scraped a pillar with the driver side door.",
+          "zones": [
+            "left",
+            "side"
+          ],
+          "weak_circumstances": [],
+          "mechanical_terms": [],
+          "unregulated_circumstances": [],
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-claimed-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 753 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "claimed_amount",
+          "amount_eur": 753.0,
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-coverage",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-TEST-020/coverage",
+        "claim": "Policy POL-GEN-TEST-020 covers: third_party_liability.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_coverage",
+          "policy_id": "POL-GEN-TEST-020",
+          "coverage": [
+            "third_party_liability"
+          ],
+          "product": "auto-synthetic",
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-deductible",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-TEST-020/deductible_eur",
+        "claim": "The policy deductible is 750 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_deductible",
+          "deductible_eur": 750.0,
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-period",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-TEST-020/effective_dates",
+        "claim": "Policy effective from 2026-06-24 to 2027-06-24; the incident date is within this period.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_period",
+          "effective_from": "2026-06-24",
+          "effective_to": "2027-06-24",
+          "active_at_incident": true,
+          "tenure_days": 132,
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-type",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt",
+        "claim": "Document GEN-TEST-020-estimate.txt is classified as 'repair_estimate'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_type",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#Montant total TTC",
+        "claim": "Document GEN-TEST-020-estimate.txt states a total amount of 710 EUR.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_amount",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "amount_eur": 710.0,
+          "span": "Montant total TTC: 710,00 EUR",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#Date du devis",
+        "claim": "Document GEN-TEST-020-estimate.txt is dated 2026-11-05.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_date",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "date": "2026-11-05",
+          "span": "Date du devis: 2026-11-05",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#zone",
+        "claim": "Document GEN-TEST-020-estimate.txt lists the repaired area as 'aile avant gauche et portiere avant gauche'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_zone",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "text": "aile avant gauche et portiere avant gauche",
+          "zones": [
+            "left",
+            "side"
+          ],
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-reference",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#reference",
+        "claim": "Document GEN-TEST-020-estimate.txt has reference DEV-020.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "document_reference",
+          "file": "GEN-TEST-020-estimate.txt",
+          "reference": "DEV-020",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-image-gen-test-020-photo-left-damage",
+        "source_type": "image",
+        "source_ref": "GEN-TEST-020-photo-left.svg#damage",
+        "claim": "Image GEN-TEST-020-photo-left.svg shows moderate damage (left, side).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "file": "GEN-TEST-020-photo-left.svg",
+          "damage_detected": true,
+          "severity": "moderate",
+          "regions": [
+            {
+              "bbox": [
+                465.0,
+                280.0,
+                620.0,
+                395.0
+              ],
+              "area_ratio": 0.0212
+            }
+          ],
+          "zones": [
+            "left",
+            "side"
+          ],
+          "caption": "Vue cote gauche synthetique avec dommage Vehicule vu cote gauche avec une zone endommagee sur portiere avant gauche.",
+          "visual_text_agree": true,
+          "confidence": 0.9,
+          "has_caption": true,
+          "analyser": "svg-vector-analysis",
+          "produced_by": "image_agent"
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.0,
+      "signals": []
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    }
+  },
+  "evidence_store_full": {
+    "claim_id": "GEN-TEST-020",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-03.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-03"
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The declared incident type is 'collision'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "collision"
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The declaration describes: \"Scraped a pillar with the driver side door.\"",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Scraped a pillar with the driver side door.",
+          "zones": [
+            "left",
+            "side"
+          ],
+          "weak_circumstances": [],
+          "mechanical_terms": [],
+          "unregulated_circumstances": []
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-claimed-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 753 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "claimed_amount",
+          "amount_eur": 753.0
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-policy-coverage",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-TEST-020/coverage",
+        "claim": "Policy POL-GEN-TEST-020 covers: third_party_liability.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_coverage",
+          "policy_id": "POL-GEN-TEST-020",
+          "coverage": [
+            "third_party_liability"
+          ],
+          "product": "auto-synthetic"
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-policy-deductible",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-TEST-020/deductible_eur",
+        "claim": "The policy deductible is 750 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_deductible",
+          "deductible_eur": 750.0
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-policy-period",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-TEST-020/effective_dates",
+        "claim": "Policy effective from 2026-06-24 to 2027-06-24; the incident date is within this period.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_period",
+          "effective_from": "2026-06-24",
+          "effective_to": "2027-06-24",
+          "active_at_incident": true,
+          "tenure_days": 132
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-type",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt",
+        "claim": "Document GEN-TEST-020-estimate.txt is classified as 'repair_estimate'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_type",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#Montant total TTC",
+        "claim": "Document GEN-TEST-020-estimate.txt states a total amount of 710 EUR.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_amount",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "amount_eur": 710.0,
+          "span": "Montant total TTC: 710,00 EUR"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#Date du devis",
+        "claim": "Document GEN-TEST-020-estimate.txt is dated 2026-11-05.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_date",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "date": "2026-11-05",
+          "span": "Date du devis: 2026-11-05"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#zone",
+        "claim": "Document GEN-TEST-020-estimate.txt lists the repaired area as 'aile avant gauche et portiere avant gauche'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_zone",
+          "file": "GEN-TEST-020-estimate.txt",
+          "document_type": "repair_estimate",
+          "text": "aile avant gauche et portiere avant gauche",
+          "zones": [
+            "left",
+            "side"
+          ]
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-test-020-estimate-reference",
+        "source_type": "pdf",
+        "source_ref": "GEN-TEST-020-estimate.txt#reference",
+        "claim": "Document GEN-TEST-020-estimate.txt has reference DEV-020.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "document_reference",
+          "file": "GEN-TEST-020-estimate.txt",
+          "reference": "DEV-020"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-image-gen-test-020-photo-left-damage",
+        "source_type": "image",
+        "source_ref": "GEN-TEST-020-photo-left.svg#damage",
+        "claim": "Image GEN-TEST-020-photo-left.svg shows moderate damage (left, side).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "file": "GEN-TEST-020-photo-left.svg",
+          "damage_detected": true,
+          "severity": "moderate",
+          "regions": [
+            {
+              "bbox": [
+                465.0,
+                280.0,
+                620.0,
+                395.0
+              ],
+              "area_ratio": 0.0212
+            }
+          ],
+          "zones": [
+            "left",
+            "side"
+          ],
+          "caption": "Vue cote gauche synthetique avec dommage Vehicule vu cote gauche avec une zone endommagee sur portiere avant gauche.",
+          "visual_text_agree": true,
+          "confidence": 0.9,
+          "has_caption": true,
+          "analyser": "svg-vector-analysis"
+        },
+        "produced_by": "image_agent"
+      }
+    ],
+    "fraud": {
+      "score": 0.0,
+      "level": "low",
+      "signals": [],
+      "method": "noisy-or over weighted rule signals"
+    },
+    "consistency": {
+      "status": "consistent",
+      "issues": []
+    },
+    "clauses": [
+      {
+        "clause_id": "C-01",
+        "title": "Collision damage",
+        "text": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "score": 0.897,
+        "query": "[coverage] collision damage covered when the incident occurs between the policy effective dates"
+      },
+      {
+        "clause_id": "C-02",
+        "title": "Mechanical failure",
+        "text": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "score": 0.8796,
+        "query": "[exclusion] collision without an insured collision is excluded from coverage"
+      },
+      {
+        "clause_id": "C-03",
+        "title": "Evidence requirement",
+        "text": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "score": 0.8806,
+        "query": "[evidence] missing evidence of the damage, description of the incident, requires human review"
+      },
+      {
+        "clause_id": "C-04",
+        "title": "Fraud review",
+        "text": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "score": 0.9409,
+        "query": "[fraud] material contradictions between declared date, damage description and repair estimate require fraud review"
+      },
+      {
+        "clause_id": "C-05",
+        "title": "Deductible",
+        "text": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "score": 0.9645,
+        "query": "[deductible] covered claim accepted, deductible subtracted from the eligible repair amount"
+      }
+    ],
+    "missing_evidence": [],
+    "agent_status": {
+      "form_agent": "ok",
+      "policy_agent": "ok",
+      "document_agent": "ok",
+      "image_agent": "ok",
+      "audio_agent": "skipped"
+    }
+  },
+  "letter": "Subject: your claim GEN-TEST-020\n\nDear policyholder,\n\nAfter review, we are unable to cover this claim. The reason is set out in clause(s) C-01 of your contract. You may contest this decision by replying to this letter with any additional information.\n\nThis draft was generated automatically and must be validated by a handler before sending.\n",
+  "trace": [
+    {
+      "step": "intake_validation",
+      "status": "ok",
+      "latency_ms": 0.38,
+      "issues": []
+    },
+    {
+      "step": "form_agent",
+      "status": "ok",
+      "latency_ms": 0.13,
+      "evidences": 4
+    },
+    {
+      "step": "policy_agent",
+      "status": "ok",
+      "latency_ms": 0.02,
+      "evidences": 3
+    },
+    {
+      "step": "document_agent",
+      "status": "ok",
+      "latency_ms": 0.72,
+      "evidences": 5
+    },
+    {
+      "step": "image_agent",
+      "status": "ok",
+      "latency_ms": 0.9,
+      "evidences": 1
+    },
+    {
+      "step": "audio_agent",
+      "status": "skipped",
+      "latency_ms": 0.0,
+      "evidences": 0
+    },
+    {
+      "step": "contract_rag",
+      "status": "ok",
+      "latency_ms": 0.23
+    },
+    {
+      "step": "consistency_audit",
+      "status": "ok",
+      "latency_ms": 0.08
+    },
+    {
+      "step": "fraud_scoring",
+      "status": "ok",
+      "latency_ms": 0.05
+    },
+    {
+      "step": "arbiter",
+      "status": "ok",
+      "latency_ms": 0.08
+    },
+    {
+      "step": "citation_validation",
+      "status": "ok",
+      "latency_ms": 0.01
+    }
+  ],
+  "llm": {
+    "used": false,
+    "fallback": "disabled_by_caller"
+  },
+  "schema_valid": true,
+  "latency_ms": 6.9,
+  "intake_issues": []
+}

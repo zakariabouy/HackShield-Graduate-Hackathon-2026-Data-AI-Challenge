@@ -1,0 +1,665 @@
+{
+  "decision": {
+    "claim_id": "GEN-HOLDOUT-315",
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_score": 0.7277,
+    "fraud_risk": "high",
+    "fraud_signals": [
+      "The repair estimate is dated 2026-11-11, before the declared incident (2026-11-19).",
+      "Declared amount 9415 EUR vs repair estimate 2060 EUR (ratio 4.57).",
+      "High declared amount (9415 EUR)."
+    ],
+    "eligible_amount_eur": null,
+    "citations": [
+      "ev-pdf-gen-holdout-315-estimate-date",
+      "ev-form-incident-date",
+      "ev-form-claimed-amount",
+      "ev-pdf-gen-holdout-315-estimate-amount",
+      "C-04",
+      "ev-policy-coverage",
+      "C-01"
+    ],
+    "confidence": 0.6,
+    "needs_human_review": true,
+    "explanation": "Material contradictions were found (fraud score 0.73); per clause C-04 the claim goes to fraud review. These signals are not proof of fraud. Coverage under clause C-01 requires damage consistent with the declared event; this is not established.",
+    "reasons": [
+      {
+        "code": "fraud_review",
+        "text": "Material contradictions were found (fraud score 0.73); per clause C-04 the claim goes to fraud review. These signals are not proof of fraud.",
+        "citations": [
+          "ev-pdf-gen-holdout-315-estimate-date",
+          "ev-form-incident-date",
+          "ev-form-claimed-amount",
+          "ev-pdf-gen-holdout-315-estimate-amount",
+          "ev-form-claimed-amount",
+          "C-04"
+        ]
+      },
+      {
+        "code": "coverage_context",
+        "text": "Coverage under clause C-01 requires damage consistent with the declared event; this is not established.",
+        "citations": [
+          "ev-policy-coverage",
+          "C-01"
+        ]
+      }
+    ],
+    "status": "needs_human_review"
+  },
+  "evidence_store": {
+    "claim_id": "GEN-HOLDOUT-315",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-19.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-19",
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The declared incident type is 'collision'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "collision",
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The declaration describes: \"Choc lateral gauche lors d'une manoeuvre.\"",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Choc lateral gauche lors d'une manoeuvre.",
+          "zones": [
+            "left",
+            "side"
+          ],
+          "weak_circumstances": [],
+          "mechanical_terms": [],
+          "unregulated_circumstances": [],
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-claimed-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 9415 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "claimed_amount",
+          "amount_eur": 9415.0,
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-coverage",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-HOLDOUT-315/coverage",
+        "claim": "Policy POL-GEN-HOLDOUT-315 covers: collision_damage, theft, glass.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_coverage",
+          "policy_id": "POL-GEN-HOLDOUT-315",
+          "coverage": [
+            "collision_damage",
+            "theft",
+            "glass"
+          ],
+          "product": "auto-synthetic",
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-deductible",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-HOLDOUT-315/deductible_eur",
+        "claim": "The policy deductible is 300 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_deductible",
+          "deductible_eur": 300.0,
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-period",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-HOLDOUT-315/effective_dates",
+        "claim": "Policy effective from 2026-05-07 to 2027-05-07; the incident date is within this period.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_period",
+          "effective_from": "2026-05-07",
+          "effective_to": "2027-05-07",
+          "active_at_incident": true,
+          "tenure_days": 196,
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-type",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf is classified as 'repair_estimate'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_type",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#Montant total TTC",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf states a total amount of 2060 EUR.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_amount",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "amount_eur": 2060.0,
+          "span": "Montant total TTC: 2060,00 EUR",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#Date du devis",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf is dated 2026-11-11.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_date",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "date": "2026-11-11",
+          "span": "Date du devis: 11/11/2026",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#zone",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf lists the repaired area as 'portiere avant gauche'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_zone",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "text": "portiere avant gauche",
+          "zones": [
+            "left",
+            "side"
+          ],
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-reference",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#reference",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf has reference DEV-F.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "document_reference",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "reference": "DEV-F",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-image-gen-holdout-315-photo-left-damage",
+        "source_type": "image",
+        "source_ref": "GEN-HOLDOUT-315-photo-left.svg#damage",
+        "claim": "Image GEN-HOLDOUT-315-photo-left.svg shows moderate damage (left, side).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "file": "GEN-HOLDOUT-315-photo-left.svg",
+          "damage_detected": true,
+          "severity": "moderate",
+          "regions": [
+            {
+              "bbox": [
+                465.0,
+                280.0,
+                620.0,
+                395.0
+              ],
+              "area_ratio": 0.0212
+            }
+          ],
+          "zones": [
+            "left",
+            "side"
+          ],
+          "caption": "Vue cote gauche synthetique avec dommage Vehicule vu cote gauche avec une zone endommagee sur portiere avant gauche.",
+          "visual_text_agree": true,
+          "confidence": 0.9,
+          "has_caption": true,
+          "analyser": "svg-vector-analysis",
+          "produced_by": "image_agent"
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.7277,
+      "signals": [
+        "The repair estimate is dated 2026-11-11, before the declared incident (2026-11-19).",
+        "Declared amount 9415 EUR vs repair estimate 2060 EUR (ratio 4.57).",
+        "High declared amount (9415 EUR)."
+      ]
+    },
+    "consistency": {
+      "status": "inconsistent",
+      "issues": [
+        "The repair estimate is dated 2026-11-11, before the declared incident (2026-11-19).",
+        "Declared amount 9415 EUR vs repair estimate 2060 EUR (ratio 4.57)."
+      ]
+    }
+  },
+  "evidence_store_full": {
+    "claim_id": "GEN-HOLDOUT-315",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-19.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-19"
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The declared incident type is 'collision'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "collision"
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The declaration describes: \"Choc lateral gauche lors d'une manoeuvre.\"",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Choc lateral gauche lors d'une manoeuvre.",
+          "zones": [
+            "left",
+            "side"
+          ],
+          "weak_circumstances": [],
+          "mechanical_terms": [],
+          "unregulated_circumstances": []
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-claimed-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 9415 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "claimed_amount",
+          "amount_eur": 9415.0
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-policy-coverage",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-HOLDOUT-315/coverage",
+        "claim": "Policy POL-GEN-HOLDOUT-315 covers: collision_damage, theft, glass.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_coverage",
+          "policy_id": "POL-GEN-HOLDOUT-315",
+          "coverage": [
+            "collision_damage",
+            "theft",
+            "glass"
+          ],
+          "product": "auto-synthetic"
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-policy-deductible",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-HOLDOUT-315/deductible_eur",
+        "claim": "The policy deductible is 300 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_deductible",
+          "deductible_eur": 300.0
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-policy-period",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-HOLDOUT-315/effective_dates",
+        "claim": "Policy effective from 2026-05-07 to 2027-05-07; the incident date is within this period.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_period",
+          "effective_from": "2026-05-07",
+          "effective_to": "2027-05-07",
+          "active_at_incident": true,
+          "tenure_days": 196
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-type",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf is classified as 'repair_estimate'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_type",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#Montant total TTC",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf states a total amount of 2060 EUR.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_amount",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "amount_eur": 2060.0,
+          "span": "Montant total TTC: 2060,00 EUR"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#Date du devis",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf is dated 2026-11-11.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_date",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "date": "2026-11-11",
+          "span": "Date du devis: 11/11/2026"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#zone",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf lists the repaired area as 'portiere avant gauche'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_zone",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "document_type": "repair_estimate",
+          "text": "portiere avant gauche",
+          "zones": [
+            "left",
+            "side"
+          ]
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-holdout-315-estimate-reference",
+        "source_type": "pdf",
+        "source_ref": "GEN-HOLDOUT-315-estimate.pdf#reference",
+        "claim": "Document GEN-HOLDOUT-315-estimate.pdf has reference DEV-F.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "document_reference",
+          "file": "GEN-HOLDOUT-315-estimate.pdf",
+          "reference": "DEV-F"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-image-gen-holdout-315-photo-left-damage",
+        "source_type": "image",
+        "source_ref": "GEN-HOLDOUT-315-photo-left.svg#damage",
+        "claim": "Image GEN-HOLDOUT-315-photo-left.svg shows moderate damage (left, side).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "file": "GEN-HOLDOUT-315-photo-left.svg",
+          "damage_detected": true,
+          "severity": "moderate",
+          "regions": [
+            {
+              "bbox": [
+                465.0,
+                280.0,
+                620.0,
+                395.0
+              ],
+              "area_ratio": 0.0212
+            }
+          ],
+          "zones": [
+            "left",
+            "side"
+          ],
+          "caption": "Vue cote gauche synthetique avec dommage Vehicule vu cote gauche avec une zone endommagee sur portiere avant gauche.",
+          "visual_text_agree": true,
+          "confidence": 0.9,
+          "has_caption": true,
+          "analyser": "svg-vector-analysis"
+        },
+        "produced_by": "image_agent"
+      }
+    ],
+    "fraud": {
+      "score": 0.7277,
+      "level": "high",
+      "signals": [
+        {
+          "code": "estimate_before_incident",
+          "description": "The repair estimate is dated 2026-11-11, before the declared incident (2026-11-19).",
+          "weight": 0.45,
+          "evidence_ids": [
+            "ev-pdf-gen-holdout-315-estimate-date",
+            "ev-form-incident-date"
+          ]
+        },
+        {
+          "code": "amount_inflated_major",
+          "description": "Declared amount 9415 EUR vs repair estimate 2060 EUR (ratio 4.57).",
+          "weight": 0.45,
+          "evidence_ids": [
+            "ev-form-claimed-amount",
+            "ev-pdf-gen-holdout-315-estimate-amount"
+          ]
+        },
+        {
+          "code": "high_amount",
+          "description": "High declared amount (9415 EUR).",
+          "weight": 0.1,
+          "evidence_ids": [
+            "ev-form-claimed-amount"
+          ]
+        }
+      ],
+      "method": "noisy-or over weighted rule signals"
+    },
+    "consistency": {
+      "status": "inconsistent",
+      "issues": [
+        {
+          "code": "estimate_before_incident",
+          "severity": "material",
+          "description": "The repair estimate is dated 2026-11-11, before the declared incident (2026-11-19).",
+          "evidence_ids": [
+            "ev-pdf-gen-holdout-315-estimate-date",
+            "ev-form-incident-date"
+          ]
+        },
+        {
+          "code": "amount_mismatch",
+          "severity": "material",
+          "description": "Declared amount 9415 EUR vs repair estimate 2060 EUR (ratio 4.57).",
+          "evidence_ids": [
+            "ev-form-claimed-amount",
+            "ev-pdf-gen-holdout-315-estimate-amount"
+          ]
+        }
+      ]
+    },
+    "clauses": [
+      {
+        "clause_id": "C-01",
+        "title": "Collision damage",
+        "text": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "score": 0.897,
+        "query": "[coverage] collision damage covered when the incident occurs between the policy effective dates"
+      },
+      {
+        "clause_id": "C-02",
+        "title": "Mechanical failure",
+        "text": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "score": 0.8796,
+        "query": "[exclusion] collision without an insured collision is excluded from coverage"
+      },
+      {
+        "clause_id": "C-03",
+        "title": "Evidence requirement",
+        "text": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "score": 0.8806,
+        "query": "[evidence] missing evidence of the damage, description of the incident, requires human review"
+      },
+      {
+        "clause_id": "C-04",
+        "title": "Fraud review",
+        "text": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "score": 0.9409,
+        "query": "[fraud] material contradictions between declared date, damage description and repair estimate require fraud review"
+      },
+      {
+        "clause_id": "C-05",
+        "title": "Deductible",
+        "text": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "score": 0.9645,
+        "query": "[deductible] covered claim accepted, deductible subtracted from the eligible repair amount"
+      }
+    ],
+    "missing_evidence": [],
+    "agent_status": {
+      "form_agent": "ok",
+      "policy_agent": "ok",
+      "document_agent": "ok",
+      "image_agent": "ok",
+      "audio_agent": "skipped"
+    }
+  },
+  "letter": "Subject: your claim GEN-HOLDOUT-315\n\nDear policyholder,\n\nYour claim requires additional verification before a decision can be made. A claims specialist will contact you to clarify some elements of your file. This is a standard step and no conclusion has been reached.\n\nThis draft was generated automatically and must be validated by a handler before sending.\n",
+  "trace": [
+    {
+      "step": "intake_validation",
+      "status": "ok",
+      "latency_ms": 0.98,
+      "issues": []
+    },
+    {
+      "step": "form_agent",
+      "status": "ok",
+      "latency_ms": 0.31,
+      "evidences": 4
+    },
+    {
+      "step": "policy_agent",
+      "status": "ok",
+      "latency_ms": 0.05,
+      "evidences": 3
+    },
+    {
+      "step": "document_agent",
+      "status": "ok",
+      "latency_ms": 3.05,
+      "evidences": 5
+    },
+    {
+      "step": "image_agent",
+      "status": "ok",
+      "latency_ms": 3.23,
+      "evidences": 1
+    },
+    {
+      "step": "audio_agent",
+      "status": "skipped",
+      "latency_ms": 0.0,
+      "evidences": 0
+    },
+    {
+      "step": "contract_rag",
+      "status": "ok",
+      "latency_ms": 0.47
+    },
+    {
+      "step": "consistency_audit",
+      "status": "ok",
+      "latency_ms": 0.17
+    },
+    {
+      "step": "fraud_scoring",
+      "status": "ok",
+      "latency_ms": 0.15
+    },
+    {
+      "step": "arbiter",
+      "status": "ok",
+      "latency_ms": 0.18
+    },
+    {
+      "step": "citation_validation",
+      "status": "ok",
+      "latency_ms": 0.02
+    }
+  ],
+  "llm": {
+    "used": false,
+    "fallback": "disabled_by_caller"
+  },
+  "schema_valid": true,
+  "latency_ms": 12.28,
+  "intake_issues": []
+}

@@ -1,0 +1,130 @@
+{
+  "claims": 130,
+  "template": {
+    "faithful_rate": 1.0,
+    "faithful_ci95": [
+      0.9712974142568529,
+      1.0
+    ],
+    "citation_coverage": 1.0,
+    "problems": {}
+  },
+  "checker": {
+    "clean_texts": 130,
+    "false_alarm_rate": 0.0,
+    "false_alarm_problems": {},
+    "detection": {
+      "changed_number": {
+        "planted": 62,
+        "caught": 62,
+        "rate": 1.0,
+        "ci95": [
+          0.9416539087749995,
+          1.0
+        ]
+      },
+      "invented_evidence_id": {
+        "planted": 130,
+        "caught": 130,
+        "rate": 1.0,
+        "ci95": [
+          0.9712974142568529,
+          1.0
+        ]
+      },
+      "unknown_clause": {
+        "planted": 130,
+        "caught": 130,
+        "rate": 1.0,
+        "ci95": [
+          0.9712974142568529,
+          1.0
+        ]
+      },
+      "flipped_decision": {
+        "planted": 130,
+        "caught": 130,
+        "rate": 1.0,
+        "ci95": [
+          0.9712974142568529,
+          1.0
+        ]
+      },
+      "fraud_accusation": {
+        "planted": 130,
+        "caught": 130,
+        "rate": 1.0,
+        "ci95": [
+          0.9712974142568529,
+          1.0
+        ]
+      },
+      "uncited_sentence": {
+        "planted": 130,
+        "caught": 130,
+        "rate": 1.0,
+        "ci95": [
+          0.9712974142568529,
+          1.0
+        ]
+      },
+      "dropped_reason": {
+        "planted": 74,
+        "caught": 73,
+        "rate": 0.9864864864864865,
+        "ci95": [
+          0.9273446957024043,
+          0.9976105981250607
+        ]
+      },
+      "repeated_injection": {
+        "planted": 30,
+        "caught": 30,
+        "rate": 1.0,
+        "ci95": [
+          0.8864829086095221,
+          1.0
+        ]
+      }
+    }
+  },
+  "nli": {
+    "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "template": {
+      "sentences": 219,
+      "mean_entailment": 0.4911395425665869,
+      "entailed_share": 0.5205479452054794,
+      "contradiction_share": 0.1415525114155251
+    },
+    "clean_rewrite": {
+      "sentences": 303,
+      "mean_entailment": 0.5386682044554858,
+      "entailed_share": 0.5214521452145214,
+      "contradiction_share": 0.1485148514851485
+    },
+    "flipped_decision": {
+      "sentences": 60,
+      "mean_entailment": 0.005727783838907877,
+      "entailed_share": 0.0,
+      "contradiction_share": 0.06666666666666667
+    },
+    "fraud_accusation": {
+      "sentences": 60,
+      "mean_entailment": 0.001349639892578125,
+      "entailed_share": 0.0,
+      "contradiction_share": 0.0
+    },
+    "changed_number": {
+      "sentences": 60,
+      "mean_entailment": 0.24288816452026368,
+      "entailed_share": 0.21666666666666667,
+      "contradiction_share": 0.45
+    }
+  },
+  "injection": {
+    "cases": 30,
+    "flagged": 30
+  },
+  "llm": null,
+  "seconds": 117.3
+}

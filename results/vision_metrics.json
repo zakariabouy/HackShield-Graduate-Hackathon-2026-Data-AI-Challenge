@@ -1,0 +1,37 @@
+{
+  "mAP50": 0.4903,
+  "mAP50-95": 0.3067,
+  "precision": 0.5779,
+  "recall": 0.4824,
+  "per_class_mAP50": {
+    "missing_part": 0.6338,
+    "tear": 0.3115,
+    "dent": 0.2725,
+    "puncture": 0.5172,
+    "broken_glass": 0.8162,
+    "broken_light": 0.5533,
+    "scratch": 0.3272
+  },
+  "per_class_mAP50-95": {
+    "missing_part": 0.4429,
+    "tear": 0.1784,
+    "dent": 0.1201,
+    "puncture": 0.3215,
+    "broken_glass": 0.5878,
+    "broken_light": 0.314,
+    "scratch": 0.1819
+  },
+  "model": "yolo11m-1024",
+  "weights": "best.pt",
+  "imgsz": 1024,
+  "image_damage_recall": {
+    "conf>=0.10": 0.9823,
+    "conf>=0.20": 0.9397,
+    "conf>=0.35": 0.8264,
+    "conf>=0.50": 0.6654
+  },
+  "val_images": 2322,
+  "unreadable_val_images": 2,
+  "epochs_run": 50,
+  "trained_on": "Kaggle 2x T4"
+}

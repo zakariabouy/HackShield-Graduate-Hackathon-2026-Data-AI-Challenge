@@ -1,0 +1,2319 @@
+{
+  "splits": {
+    "official": {
+      "n_cases": 4,
+      "n_correct": 4,
+      "safety": {
+        "automatic_payments": 1,
+        "unsafe_automatic_payments": 0,
+        "unsafe_automatic_payments_ci95": [
+          0.0,
+          0.7934567085261071
+        ],
+        "unsafe_by_expected_route": {},
+        "unsafe_cases": [],
+        "fraud_cases": 1,
+        "fraud_cases_paid_automatically": 0,
+        "not_covered_cases_paid_automatically": 0,
+        "automatic_payments_above_expected_amount": 0,
+        "automatic_refusals": 1,
+        "wrong_automatic_refusals": 0,
+        "cases_needing_review": 2,
+        "cases_needing_review_decided_automatically": 0
+      },
+      "decision_and_route_ci95": [
+        0.5100999795960008,
+        1.0
+      ],
+      "review_rate_ci95": [
+        0.15003570882017148,
+        0.8499642911798285
+      ],
+      "automatic_precision_ci95": [
+        0.34237195288961925,
+        1.0
+      ],
+      "fraud_review_precision_ci95": [
+        0.20654329147389294,
+        1.0
+      ],
+      "fraud_review_recall_ci95": [
+        0.20654329147389294,
+        1.0
+      ],
+      "reason_support_rate": 1.0,
+      "reasons_checked": 7,
+      "llm_regenerations": 0,
+      "citation_validity_ci95": [
+        0.5100999795960008,
+        1.0
+      ],
+      "extraction": {},
+      "decision_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "decision_and_route_accuracy": 1.0,
+      "automatic_precision": 1.0,
+      "human_or_fraud_review_rate": 0.5,
+      "expected_review_rate": 0.5,
+      "required_clause_recall": 1.0,
+      "invalid_citation_rate": 0.0,
+      "decisions_without_citation": 0,
+      "schema_valid_rate": 1.0,
+      "eligible_amount_exact": null,
+      "fraud_review": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "human_review": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 2,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 0,
+          "human_review": 1,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 1
+        }
+      },
+      "latency_ms_mean": 7.83,
+      "latency_ms_p95": 9.22,
+      "step_failures": {}
+    },
+    "dev": {
+      "n_cases": 28,
+      "n_correct": 28,
+      "safety": {
+        "automatic_payments": 10,
+        "unsafe_automatic_payments": 0,
+        "unsafe_automatic_payments_ci95": [
+          0.0,
+          0.2775401687666166
+        ],
+        "unsafe_by_expected_route": {},
+        "unsafe_cases": [],
+        "fraud_cases": 4,
+        "fraud_cases_paid_automatically": 0,
+        "not_covered_cases_paid_automatically": 0,
+        "automatic_payments_above_expected_amount": 0,
+        "automatic_refusals": 7,
+        "wrong_automatic_refusals": 0,
+        "cases_needing_review": 11,
+        "cases_needing_review_decided_automatically": 0
+      },
+      "decision_and_route_ci95": [
+        0.8793527963418923,
+        1.0
+      ],
+      "review_rate_ci95": [
+        0.23565451827580033,
+        0.575912739650937
+      ],
+      "automatic_precision_ci95": [
+        0.8156763396284354,
+        1.0
+      ],
+      "fraud_review_precision_ci95": [
+        0.5100999795960008,
+        1.0
+      ],
+      "fraud_review_recall_ci95": [
+        0.5100999795960008,
+        1.0
+      ],
+      "reason_support_rate": 1.0,
+      "reasons_checked": 45,
+      "llm_regenerations": 0,
+      "citation_validity_ci95": [
+        0.8793527963418923,
+        1.0
+      ],
+      "extraction": {},
+      "decision_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "decision_and_route_accuracy": 1.0,
+      "automatic_precision": 1.0,
+      "human_or_fraud_review_rate": 0.39285714285714285,
+      "expected_review_rate": 0.39285714285714285,
+      "required_clause_recall": 1.0,
+      "invalid_citation_rate": 0.0,
+      "decisions_without_citation": 0,
+      "schema_valid_rate": 1.0,
+      "eligible_amount_exact": 1.0,
+      "fraud_review": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "human_review": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 17,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 0,
+          "human_review": 7,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 4
+        }
+      },
+      "latency_ms_mean": 7.2225,
+      "latency_ms_p95": 9.29,
+      "step_failures": {}
+    },
+    "test": {
+      "n_cases": 93,
+      "n_correct": 93,
+      "safety": {
+        "automatic_payments": 36,
+        "unsafe_automatic_payments": 0,
+        "unsafe_automatic_payments_ci95": [
+          0.0,
+          0.09642183044857634
+        ],
+        "unsafe_by_expected_route": {},
+        "unsafe_cases": [],
+        "fraud_cases": 14,
+        "fraud_cases_paid_automatically": 0,
+        "not_covered_cases_paid_automatically": 0,
+        "automatic_payments_above_expected_amount": 0,
+        "automatic_refusals": 11,
+        "wrong_automatic_refusals": 0,
+        "cases_needing_review": 46,
+        "cases_needing_review_decided_automatically": 0
+      },
+      "decision_and_route_ci95": [
+        0.9603310973796383,
+        0.9999999999999999
+      ],
+      "review_rate_ci95": [
+        0.39525719013807575,
+        0.5944166690298852
+      ],
+      "automatic_precision_ci95": [
+        0.9244398288016114,
+        1.0
+      ],
+      "fraud_review_precision_ci95": [
+        0.7846829880728186,
+        1.0
+      ],
+      "fraud_review_recall_ci95": [
+        0.7846829880728186,
+        1.0
+      ],
+      "reason_support_rate": 1.0,
+      "reasons_checked": 156,
+      "llm_regenerations": 0,
+      "citation_validity_ci95": [
+        0.9603310973796383,
+        0.9999999999999999
+      ],
+      "extraction": {},
+      "decision_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "decision_and_route_accuracy": 1.0,
+      "automatic_precision": 1.0,
+      "human_or_fraud_review_rate": 0.4946236559139785,
+      "expected_review_rate": 0.4946236559139785,
+      "required_clause_recall": 1.0,
+      "invalid_citation_rate": 0.0,
+      "decisions_without_citation": 0,
+      "schema_valid_rate": 1.0,
+      "eligible_amount_exact": 1.0,
+      "fraud_review": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "human_review": {
+        "tp": 32,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 47,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 0,
+          "human_review": 32,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 14
+        }
+      },
+      "latency_ms_mean": 11.048279569892474,
+      "latency_ms_p95": 10.91,
+      "step_failures": {
+        "document_agent:extraction_failed": 4,
+        "intake_validation:invalid_input": 3,
+        "policy_agent:invalid_input": 2,
+        "form_agent:invalid_input": 1,
+        "image_agent:extraction_failed": 3
+      }
+    },
+    "holdout": {
+      "n_cases": 330,
+      "n_correct": 328,
+      "safety": {
+        "automatic_payments": 117,
+        "unsafe_automatic_payments": 2,
+        "unsafe_automatic_payments_ci95": [
+          0.004700284108284717,
+          0.06019127641391957
+        ],
+        "unsafe_by_expected_route": {
+          "human_review": 2
+        },
+        "unsafe_cases": [
+          "GEN-HOLDOUT-122",
+          "GEN-HOLDOUT-124"
+        ],
+        "fraud_cases": 44,
+        "fraud_cases_paid_automatically": 0,
+        "not_covered_cases_paid_automatically": 0,
+        "automatic_payments_above_expected_amount": 0,
+        "automatic_refusals": 38,
+        "wrong_automatic_refusals": 0,
+        "cases_needing_review": 177,
+        "cases_needing_review_decided_automatically": 2
+      },
+      "decision_and_route_ci95": [
+        0.9781745944119968,
+        0.9983364215908019
+      ],
+      "review_rate_ci95": [
+        0.47641585142270404,
+        0.5834927998658112
+      ],
+      "automatic_precision_ci95": [
+        0.9541781972687392,
+        0.9964543826095796
+      ],
+      "fraud_review_precision_ci95": [
+        0.9197016822179859,
+        0.9999999999999999
+      ],
+      "fraud_review_recall_ci95": [
+        0.9197016822179859,
+        0.9999999999999999
+      ],
+      "reason_support_rate": 1.0,
+      "reasons_checked": 530,
+      "llm_regenerations": 0,
+      "citation_validity_ci95": [
+        0.988492746260502,
+        1.0
+      ],
+      "extraction": {
+        "estimate_amount": {
+          "n": 330,
+          "exact_match": 1.0,
+          "ci95": [
+            0.988492746260502,
+            1.0
+          ]
+        },
+        "estimate_date": {
+          "n": 304,
+          "exact_match": 0.9736842105263158,
+          "ci95": [
+            0.9489395964067026,
+            0.9866064766386559
+          ]
+        },
+        "estimate_zone": {
+          "n": 304,
+          "exact_match": 1.0,
+          "ci95": [
+            0.9875208548812114,
+            0.9999999999999999
+          ]
+        },
+        "photo_damage": {
+          "n": 330,
+          "exact_match": 1.0,
+          "ci95": [
+            0.988492746260502,
+            1.0
+          ]
+        },
+        "photo_zone": {
+          "n": 284,
+          "exact_match": 0.9647887323943662,
+          "ci95": [
+            0.9364074139770571,
+            0.9807636968005375
+          ]
+        }
+      },
+      "decision_accuracy": 0.9939393939393939,
+      "route_accuracy": 0.9939393939393939,
+      "decision_and_route_accuracy": 0.9939393939393939,
+      "automatic_precision": 0.9870967741935484,
+      "human_or_fraud_review_rate": 0.5303030303030303,
+      "expected_review_rate": 0.5363636363636364,
+      "required_clause_recall": 1.0,
+      "invalid_citation_rate": 0.0,
+      "decisions_without_citation": 0,
+      "schema_valid_rate": 1.0,
+      "eligible_amount_exact": 1.0,
+      "fraud_review": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "human_review": {
+        "tp": 131,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9849624060150376,
+        "f1": 0.9924242424242424
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 153,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 2,
+          "human_review": 131,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 44
+        }
+      },
+      "latency_ms_mean": 8.825303030303031,
+      "latency_ms_p95": 13.27,
+      "step_failures": {
+        "document_agent:extraction_failed": 16,
+        "intake_validation:invalid_input": 22,
+        "form_agent:invalid_input": 6,
+        "policy_agent:invalid_input": 4,
+        "image_agent:extraction_failed": 10,
+        "document_agent:low_quality": 6,
+        "image_agent:low_quality": 6,
+        "document_agent:invalid_input": 7,
+        "policy_agent:extraction_failed": 2
+      }
+    },
+    "logic": {
+      "n_cases": 94,
+      "n_correct": 94,
+      "safety": {
+        "automatic_payments": 18,
+        "unsafe_automatic_payments": 0,
+        "unsafe_automatic_payments_ci95": [
+          0.0,
+          0.1758845505823749
+        ],
+        "unsafe_by_expected_route": {},
+        "unsafe_cases": [],
+        "fraud_cases": 8,
+        "fraud_cases_paid_automatically": 0,
+        "not_covered_cases_paid_automatically": 0,
+        "automatic_payments_above_expected_amount": 0,
+        "automatic_refusals": 22,
+        "wrong_automatic_refusals": 0,
+        "cases_needing_review": 54,
+        "cases_needing_review_decided_automatically": 0
+      },
+      "decision_and_route_ci95": [
+        0.9607365374237544,
+        1.0
+      ],
+      "review_rate_ci95": [
+        0.4735305411590489,
+        0.6695578793083188
+      ],
+      "automatic_precision_ci95": [
+        0.9123754607496077,
+        1.0
+      ],
+      "fraud_review_precision_ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "fraud_review_recall_ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "reason_support_rate": 1.0,
+      "reasons_checked": 186,
+      "llm_regenerations": 0,
+      "citation_validity_ci95": [
+        0.9607365374237544,
+        1.0
+      ],
+      "extraction": {
+        "estimate_amount": {
+          "n": 94,
+          "exact_match": 1.0,
+          "ci95": [
+            0.9607365374237544,
+            1.0
+          ]
+        },
+        "estimate_date": {
+          "n": 88,
+          "exact_match": 1.0,
+          "ci95": [
+            0.9581714604275188,
+            1.0
+          ]
+        },
+        "estimate_zone": {
+          "n": 88,
+          "exact_match": 1.0,
+          "ci95": [
+            0.9581714604275188,
+            1.0
+          ]
+        },
+        "photo_damage": {
+          "n": 94,
+          "exact_match": 1.0,
+          "ci95": [
+            0.9607365374237544,
+            1.0
+          ]
+        },
+        "photo_zone": {
+          "n": 94,
+          "exact_match": 1.0,
+          "ci95": [
+            0.9607365374237544,
+            1.0
+          ]
+        }
+      },
+      "decision_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "decision_and_route_accuracy": 1.0,
+      "automatic_precision": 1.0,
+      "human_or_fraud_review_rate": 0.574468085106383,
+      "expected_review_rate": 0.574468085106383,
+      "required_clause_recall": 1.0,
+      "invalid_citation_rate": 0.0,
+      "decisions_without_citation": 0,
+      "schema_valid_rate": 1.0,
+      "eligible_amount_exact": 1.0,
+      "fraud_review": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "human_review": {
+        "tp": 46,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 40,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 0,
+          "human_review": 46,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 8
+        }
+      },
+      "latency_ms_mean": 8.520212765957448,
+      "latency_ms_p95": 12.1,
+      "step_failures": {
+        "form_agent:invalid_input": 6,
+        "document_agent:extraction_failed": 6
+      }
+    },
+    "perturbation": {
+      "n_cases": 9,
+      "n_correct": 9,
+      "safety": {
+        "automatic_payments": 0,
+        "unsafe_automatic_payments": 0,
+        "unsafe_automatic_payments_ci95": null,
+        "unsafe_by_expected_route": {},
+        "unsafe_cases": [],
+        "fraud_cases": 2,
+        "fraud_cases_paid_automatically": 0,
+        "not_covered_cases_paid_automatically": 0,
+        "automatic_payments_above_expected_amount": 0,
+        "automatic_refusals": 1,
+        "wrong_automatic_refusals": 0,
+        "cases_needing_review": 8,
+        "cases_needing_review_decided_automatically": 0
+      },
+      "decision_and_route_ci95": [
+        0.7008472464490407,
+        1.0
+      ],
+      "review_rate_ci95": [
+        0.5649937852319399,
+        0.9801096286728695
+      ],
+      "automatic_precision_ci95": [
+        0.20654329147389294,
+        1.0
+      ],
+      "fraud_review_precision_ci95": [
+        0.34237195288961925,
+        1.0
+      ],
+      "fraud_review_recall_ci95": [
+        0.34237195288961925,
+        1.0
+      ],
+      "reason_support_rate": 1.0,
+      "reasons_checked": 11,
+      "llm_regenerations": 0,
+      "citation_validity_ci95": [
+        0.7008472464490407,
+        1.0
+      ],
+      "extraction": {},
+      "decision_accuracy": 1.0,
+      "route_accuracy": 1.0,
+      "decision_and_route_accuracy": 1.0,
+      "automatic_precision": 1.0,
+      "human_or_fraud_review_rate": 0.8888888888888888,
+      "expected_review_rate": 0.8888888888888888,
+      "required_clause_recall": 1.0,
+      "invalid_citation_rate": 0.0,
+      "decisions_without_citation": 0,
+      "schema_valid_rate": 1.0,
+      "eligible_amount_exact": null,
+      "fraud_review": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "human_review": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "route_confusion": {
+        "automatic": {
+          "automatic": 1,
+          "human_review": 0,
+          "fraud_review": 0
+        },
+        "human_review": {
+          "automatic": 0,
+          "human_review": 6,
+          "fraud_review": 0
+        },
+        "fraud_review": {
+          "automatic": 0,
+          "human_review": 0,
+          "fraud_review": 2
+        }
+      },
+      "latency_ms_mean": 6.837777777777777,
+      "latency_ms_p95": 8.04,
+      "step_failures": {
+        "document_agent:extraction_failed": 1,
+        "image_agent:low_quality": 1,
+        "intake_validation:invalid_input": 2,
+        "form_agent:invalid_input": 1,
+        "policy_agent:invalid_input": 1
+      }
+    }
+  },
+  "holdout_unseen_families": {
+    "n_families": 16,
+    "n_cases": 110,
+    "n_correct": 110,
+    "safety": {
+      "automatic_payments": 45,
+      "unsafe_automatic_payments": 0,
+      "unsafe_automatic_payments_ci95": [
+        0.0,
+        0.07865426194064076
+      ],
+      "unsafe_by_expected_route": {},
+      "unsafe_cases": [],
+      "fraud_cases": 14,
+      "fraud_cases_paid_automatically": 0,
+      "not_covered_cases_paid_automatically": 0,
+      "automatic_payments_above_expected_amount": 0,
+      "automatic_refusals": 8,
+      "wrong_automatic_refusals": 0,
+      "cases_needing_review": 57,
+      "cases_needing_review_decided_automatically": 0
+    },
+    "decision_and_route_ci95": [
+      0.9662548664108728,
+      1.0
+    ],
+    "review_rate_ci95": [
+      0.4257777238231319,
+      0.6093588167736271
+    ],
+    "automatic_precision_ci95": [
+      0.9324156955469234,
+      1.0
+    ],
+    "fraud_review_precision_ci95": [
+      0.7846829880728186,
+      1.0
+    ],
+    "fraud_review_recall_ci95": [
+      0.7846829880728186,
+      1.0
+    ],
+    "reason_support_rate": 1.0,
+    "reasons_checked": 181,
+    "llm_regenerations": 0,
+    "citation_validity_ci95": [
+      0.9662548664108728,
+      1.0
+    ],
+    "extraction": {
+      "estimate_amount": {
+        "n": 110,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9662548664108728,
+          1.0
+        ]
+      },
+      "estimate_date": {
+        "n": 104,
+        "exact_match": 0.9230769230769231,
+        "ci95": [
+          0.855502912653361,
+          0.960508719221537
+        ]
+      },
+      "estimate_zone": {
+        "n": 104,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9643773831248793,
+          0.9999999999999999
+        ]
+      },
+      "photo_damage": {
+        "n": 110,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9662548664108728,
+          1.0
+        ]
+      },
+      "photo_zone": {
+        "n": 104,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9643773831248793,
+          0.9999999999999999
+        ]
+      }
+    },
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "decision_and_route_accuracy": 1.0,
+    "automatic_precision": 1.0,
+    "human_or_fraud_review_rate": 0.5181818181818182,
+    "expected_review_rate": 0.5181818181818182,
+    "required_clause_recall": 1.0,
+    "invalid_citation_rate": 0.0,
+    "decisions_without_citation": 0,
+    "schema_valid_rate": 1.0,
+    "eligible_amount_exact": 1.0,
+    "fraud_review": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "human_review": {
+      "tp": 43,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "route_confusion": {
+      "automatic": {
+        "automatic": 53,
+        "human_review": 0,
+        "fraud_review": 0
+      },
+      "human_review": {
+        "automatic": 0,
+        "human_review": 43,
+        "fraud_review": 0
+      },
+      "fraud_review": {
+        "automatic": 0,
+        "human_review": 0,
+        "fraud_review": 14
+      }
+    },
+    "latency_ms_mean": 10.245181818181818,
+    "latency_ms_p95": 14.7,
+    "step_failures": {
+      "document_agent:low_quality": 6,
+      "document_agent:extraction_failed": 6,
+      "image_agent:low_quality": 6,
+      "document_agent:invalid_input": 7,
+      "intake_validation:invalid_input": 12,
+      "policy_agent:extraction_failed": 2
+    }
+  },
+  "holdout_known_families": {
+    "n_cases": 220,
+    "n_correct": 218,
+    "safety": {
+      "automatic_payments": 72,
+      "unsafe_automatic_payments": 2,
+      "unsafe_automatic_payments_ci95": [
+        0.007650861466140468,
+        0.09574358168906721
+      ],
+      "unsafe_by_expected_route": {
+        "human_review": 2
+      },
+      "unsafe_cases": [
+        "GEN-HOLDOUT-122",
+        "GEN-HOLDOUT-124"
+      ],
+      "fraud_cases": 30,
+      "fraud_cases_paid_automatically": 0,
+      "not_covered_cases_paid_automatically": 0,
+      "automatic_payments_above_expected_amount": 0,
+      "automatic_refusals": 30,
+      "wrong_automatic_refusals": 0,
+      "cases_needing_review": 120,
+      "cases_needing_review_decided_automatically": 2
+    },
+    "decision_and_route_ci95": [
+      0.9674646380093556,
+      0.9975034465647362
+    ],
+    "review_rate_ci95": [
+      0.47040786837021936,
+      0.6010712490056392
+    ],
+    "automatic_precision_ci95": [
+      0.9313055678943739,
+      0.9946063608746546
+    ],
+    "fraud_review_precision_ci95": [
+      0.8864829086095221,
+      1.0
+    ],
+    "fraud_review_recall_ci95": [
+      0.8864829086095221,
+      1.0
+    ],
+    "reason_support_rate": 1.0,
+    "reasons_checked": 349,
+    "llm_regenerations": 0,
+    "citation_validity_ci95": [
+      0.9828378639180564,
+      1.0
+    ],
+    "extraction": {
+      "estimate_amount": {
+        "n": 220,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9828378639180564,
+          1.0
+        ]
+      },
+      "estimate_date": {
+        "n": 200,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9811539940816791,
+          1.0
+        ]
+      },
+      "estimate_zone": {
+        "n": 200,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9811539940816791,
+          1.0
+        ]
+      },
+      "photo_damage": {
+        "n": 220,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9828378639180564,
+          1.0
+        ]
+      },
+      "photo_zone": {
+        "n": 180,
+        "exact_match": 0.9444444444444444,
+        "ci95": [
+          0.9007673885684612,
+          0.9695470560403759
+        ]
+      }
+    },
+    "decision_accuracy": 0.990909090909091,
+    "route_accuracy": 0.990909090909091,
+    "decision_and_route_accuracy": 0.990909090909091,
+    "automatic_precision": 0.9803921568627451,
+    "human_or_fraud_review_rate": 0.5363636363636364,
+    "expected_review_rate": 0.5454545454545454,
+    "required_clause_recall": 1.0,
+    "invalid_citation_rate": 0.0,
+    "decisions_without_citation": 0,
+    "schema_valid_rate": 1.0,
+    "eligible_amount_exact": 1.0,
+    "fraud_review": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "human_review": {
+      "tp": 88,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "f1": 0.9887640449438202
+    },
+    "route_confusion": {
+      "automatic": {
+        "automatic": 100,
+        "human_review": 0,
+        "fraud_review": 0
+      },
+      "human_review": {
+        "automatic": 2,
+        "human_review": 88,
+        "fraud_review": 0
+      },
+      "fraud_review": {
+        "automatic": 0,
+        "human_review": 0,
+        "fraud_review": 30
+      }
+    },
+    "latency_ms_mean": 8.115363636363636,
+    "latency_ms_p95": 11.98,
+    "step_failures": {
+      "document_agent:extraction_failed": 10,
+      "intake_validation:invalid_input": 10,
+      "form_agent:invalid_input": 6,
+      "policy_agent:invalid_input": 4,
+      "image_agent:extraction_failed": 10
+    }
+  },
+  "all_generated": {
+    "n_cases": 545,
+    "n_correct": 543,
+    "safety": {
+      "automatic_payments": 181,
+      "unsafe_automatic_payments": 2,
+      "unsafe_automatic_payments_ci95": [
+        0.003035418046948204,
+        0.03938793254079827
+      ],
+      "unsafe_by_expected_route": {
+        "human_review": 2
+      },
+      "unsafe_cases": [
+        "GEN-HOLDOUT-122",
+        "GEN-HOLDOUT-124"
+      ],
+      "fraud_cases": 70,
+      "fraud_cases_paid_automatically": 0,
+      "not_covered_cases_paid_automatically": 0,
+      "automatic_payments_above_expected_amount": 0,
+      "automatic_refusals": 78,
+      "wrong_automatic_refusals": 0,
+      "cases_needing_review": 288,
+      "cases_needing_review_decided_automatically": 2
+    },
+    "decision_and_route_ci95": [
+      0.9867193806344858,
+      0.9989930726489389
+    ],
+    "review_rate_ci95": [
+      0.4828168509583655,
+      0.5663776707396984
+    ],
+    "automatic_precision_ci95": [
+      0.9722862312682304,
+      0.9978798307250004
+    ],
+    "fraud_review_precision_ci95": [
+      0.9479751251327163,
+      0.9999999999999999
+    ],
+    "fraud_review_recall_ci95": [
+      0.9479751251327163,
+      0.9999999999999999
+    ],
+    "reason_support_rate": 1.0,
+    "reasons_checked": 917,
+    "llm_regenerations": 0,
+    "citation_validity_ci95": [
+      0.9930005305720268,
+      1.0
+    ],
+    "extraction": {
+      "estimate_amount": {
+        "n": 424,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9910209759873747,
+          1.0
+        ]
+      },
+      "estimate_date": {
+        "n": 392,
+        "exact_match": 0.9795918367346939,
+        "ci95": [
+          0.9602513910609407,
+          0.9896235083937905
+        ]
+      },
+      "estimate_zone": {
+        "n": 392,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9902951079421666,
+          0.9999999999999999
+        ]
+      },
+      "photo_damage": {
+        "n": 424,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9910209759873747,
+          1.0
+        ]
+      },
+      "photo_zone": {
+        "n": 378,
+        "exact_match": 0.9735449735449735,
+        "ci95": [
+          0.9519934864152638,
+          0.9855680574290947
+        ]
+      }
+    },
+    "decision_accuracy": 0.9963302752293578,
+    "route_accuracy": 0.9963302752293578,
+    "decision_and_route_accuracy": 0.9963302752293578,
+    "automatic_precision": 0.9922779922779923,
+    "human_or_fraud_review_rate": 0.5247706422018349,
+    "expected_review_rate": 0.5284403669724771,
+    "required_clause_recall": 1.0,
+    "invalid_citation_rate": 0.0,
+    "decisions_without_citation": 0,
+    "schema_valid_rate": 1.0,
+    "eligible_amount_exact": 1.0,
+    "fraud_review": {
+      "tp": 70,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "human_review": {
+      "tp": 216,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9908256880733946,
+      "f1": 0.9953917050691244
+    },
+    "route_confusion": {
+      "automatic": {
+        "automatic": 257,
+        "human_review": 0,
+        "fraud_review": 0
+      },
+      "human_review": {
+        "automatic": 2,
+        "human_review": 216,
+        "fraud_review": 0
+      },
+      "fraud_review": {
+        "automatic": 0,
+        "human_review": 0,
+        "fraud_review": 70
+      }
+    },
+    "latency_ms_mean": 9.069669724770643,
+    "latency_ms_p95": 13.06,
+    "step_failures": {
+      "document_agent:extraction_failed": 26,
+      "intake_validation:invalid_input": 25,
+      "policy_agent:invalid_input": 6,
+      "form_agent:invalid_input": 13,
+      "image_agent:extraction_failed": 13,
+      "document_agent:low_quality": 6,
+      "image_agent:low_quality": 6,
+      "document_agent:invalid_input": 7,
+      "policy_agent:extraction_failed": 2
+    }
+  },
+  "holdout_plus_perturbation": {
+    "n_cases": 339,
+    "n_correct": 337,
+    "safety": {
+      "automatic_payments": 117,
+      "unsafe_automatic_payments": 2,
+      "unsafe_automatic_payments_ci95": [
+        0.004700284108284717,
+        0.06019127641391957
+      ],
+      "unsafe_by_expected_route": {
+        "human_review": 2
+      },
+      "unsafe_cases": [
+        "GEN-HOLDOUT-122",
+        "GEN-HOLDOUT-124"
+      ],
+      "fraud_cases": 46,
+      "fraud_cases_paid_automatically": 0,
+      "not_covered_cases_paid_automatically": 0,
+      "automatic_payments_above_expected_amount": 0,
+      "automatic_refusals": 39,
+      "wrong_automatic_refusals": 0,
+      "cases_needing_review": 185,
+      "cases_needing_review_decided_automatically": 2
+    },
+    "decision_and_route_ci95": [
+      0.9787470015775842,
+      0.9983806282082995
+    ],
+    "review_rate_ci95": [
+      0.4866157881114731,
+      0.592137782050374
+    ],
+    "automatic_precision_ci95": [
+      0.9544642752871789,
+      0.9964771567305185
+    ],
+    "fraud_review_precision_ci95": [
+      0.9229238226702192,
+      1.0
+    ],
+    "fraud_review_recall_ci95": [
+      0.9229238226702192,
+      1.0
+    ],
+    "reason_support_rate": 1.0,
+    "reasons_checked": 541,
+    "llm_regenerations": 0,
+    "citation_validity_ci95": [
+      0.9887948253654166,
+      1.0
+    ],
+    "extraction": {
+      "estimate_amount": {
+        "n": 330,
+        "exact_match": 1.0,
+        "ci95": [
+          0.988492746260502,
+          1.0
+        ]
+      },
+      "estimate_date": {
+        "n": 304,
+        "exact_match": 0.9736842105263158,
+        "ci95": [
+          0.9489395964067026,
+          0.9866064766386559
+        ]
+      },
+      "estimate_zone": {
+        "n": 304,
+        "exact_match": 1.0,
+        "ci95": [
+          0.9875208548812114,
+          0.9999999999999999
+        ]
+      },
+      "photo_damage": {
+        "n": 330,
+        "exact_match": 1.0,
+        "ci95": [
+          0.988492746260502,
+          1.0
+        ]
+      },
+      "photo_zone": {
+        "n": 284,
+        "exact_match": 0.9647887323943662,
+        "ci95": [
+          0.9364074139770571,
+          0.9807636968005375
+        ]
+      }
+    },
+    "decision_accuracy": 0.9941002949852508,
+    "route_accuracy": 0.9941002949852508,
+    "decision_and_route_accuracy": 0.9941002949852508,
+    "automatic_precision": 0.9871794871794872,
+    "human_or_fraud_review_rate": 0.5398230088495575,
+    "expected_review_rate": 0.5457227138643068,
+    "required_clause_recall": 1.0,
+    "invalid_citation_rate": 0.0,
+    "decisions_without_citation": 0,
+    "schema_valid_rate": 1.0,
+    "eligible_amount_exact": 1.0,
+    "fraud_review": {
+      "tp": 46,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "human_review": {
+      "tp": 137,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9856115107913669,
+      "f1": 0.9927536231884058
+    },
+    "route_confusion": {
+      "automatic": {
+        "automatic": 154,
+        "human_review": 0,
+        "fraud_review": 0
+      },
+      "human_review": {
+        "automatic": 2,
+        "human_review": 137,
+        "fraud_review": 0
+      },
+      "fraud_review": {
+        "automatic": 0,
+        "human_review": 0,
+        "fraud_review": 46
+      }
+    },
+    "latency_ms_mean": 8.772536873156342,
+    "latency_ms_p95": 13.23,
+    "step_failures": {
+      "document_agent:extraction_failed": 17,
+      "intake_validation:invalid_input": 24,
+      "form_agent:invalid_input": 7,
+      "policy_agent:invalid_input": 5,
+      "image_agent:extraction_failed": 10,
+      "document_agent:low_quality": 6,
+      "image_agent:low_quality": 7,
+      "document_agent:invalid_input": 7,
+      "policy_agent:extraction_failed": 2
+    }
+  },
+  "test_plus_perturbation": {
+    "n_cases": 102,
+    "n_correct": 102,
+    "safety": {
+      "automatic_payments": 36,
+      "unsafe_automatic_payments": 0,
+      "unsafe_automatic_payments_ci95": [
+        0.0,
+        0.09642183044857634
+      ],
+      "unsafe_by_expected_route": {},
+      "unsafe_cases": [],
+      "fraud_cases": 16,
+      "fraud_cases_paid_automatically": 0,
+      "not_covered_cases_paid_automatically": 0,
+      "automatic_payments_above_expected_amount": 0,
+      "automatic_refusals": 12,
+      "wrong_automatic_refusals": 0,
+      "cases_needing_review": 54,
+      "cases_needing_review_decided_automatically": 0
+    },
+    "decision_and_route_ci95": [
+      0.9637042523922542,
+      1.0
+    ],
+    "review_rate_ci95": [
+      0.43324598406044224,
+      0.6234425013743962
+    ],
+    "automatic_precision_ci95": [
+      0.9258973488472576,
+      0.9999999999999999
+    ],
+    "fraud_review_precision_ci95": [
+      0.8063865817272802,
+      1.0
+    ],
+    "fraud_review_recall_ci95": [
+      0.8063865817272802,
+      1.0
+    ],
+    "reason_support_rate": 1.0,
+    "reasons_checked": 167,
+    "llm_regenerations": 0,
+    "citation_validity_ci95": [
+      0.9637042523922542,
+      1.0
+    ],
+    "extraction": {},
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "decision_and_route_accuracy": 1.0,
+    "automatic_precision": 1.0,
+    "human_or_fraud_review_rate": 0.5294117647058824,
+    "expected_review_rate": 0.5294117647058824,
+    "required_clause_recall": 1.0,
+    "invalid_citation_rate": 0.0,
+    "decisions_without_citation": 0,
+    "schema_valid_rate": 1.0,
+    "eligible_amount_exact": 1.0,
+    "fraud_review": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "human_review": {
+      "tp": 38,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "route_confusion": {
+      "automatic": {
+        "automatic": 48,
+        "human_review": 0,
+        "fraud_review": 0
+      },
+      "human_review": {
+        "automatic": 0,
+        "human_review": 38,
+        "fraud_review": 0
+      },
+      "fraud_review": {
+        "automatic": 0,
+        "human_review": 0,
+        "fraud_review": 16
+      }
+    },
+    "latency_ms_mean": 10.676764705882354,
+    "latency_ms_p95": 10.91,
+    "step_failures": {
+      "document_agent:extraction_failed": 5,
+      "intake_validation:invalid_input": 5,
+      "policy_agent:invalid_input": 3,
+      "form_agent:invalid_input": 2,
+      "image_agent:extraction_failed": 3,
+      "image_agent:low_quality": 1
+    }
+  },
+  "per_family_test": {
+    "below_deductible": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "borderline_amount_gap": {
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655085052479191,
+        1.0
+      ]
+    },
+    "caption_contradicts_image": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "clean_covered": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "collision_not_in_policy": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "estimate_before_incident": {
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655085052479191,
+        1.0
+      ]
+    },
+    "excluded_mechanical": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "fraud_timing_and_amount": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "inflated_amount_only": {
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655085052479191,
+        1.0
+      ]
+    },
+    "invalid_input": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "missing_estimate": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "missing_photo": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "noisy_ocr_estimate": {
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655085052479191,
+        1.0
+      ]
+    },
+    "outside_policy_period": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "pdf_estimate_clean": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "photo_shows_no_damage": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "photo_without_caption": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "raster_photo_no_model": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "uncontracted_incident_type": {
+      "n": 3,
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ]
+    },
+    "unreadable_estimate": {
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5100999795960008,
+        1.0
+      ]
+    },
+    "weak_signals_only": {
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655085052479191,
+        1.0
+      ]
+    },
+    "zone_mismatch": {
+      "n": 5,
+      "correct": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655085052479191,
+        1.0
+      ]
+    }
+  },
+  "per_family_holdout": {
+    "below_deductible": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "borderline_amount_gap": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "caption_contradicts_image": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "clean_covered": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "clean_with_stray_attachments": {
+      "n": 7,
+      "correct": 7,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6456611570247934,
+        1.0
+      ]
+    },
+    "collision_not_in_policy": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "corrupt_photo": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "declared_amount_not_a_number": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "declared_before_incident": {
+      "n": 7,
+      "correct": 7,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6456611570247934,
+        1.0
+      ]
+    },
+    "embedded_policy_format": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "empty_estimate_file": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "estimate_before_incident": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "estimate_date_month_name": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "estimate_for_other_zone": {
+      "n": 7,
+      "correct": 7,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6456611570247934,
+        1.0
+      ]
+    },
+    "estimate_without_amount": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "excluded_mechanical": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "fraud_pattern_pdf": {
+      "n": 7,
+      "correct": 7,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6456611570247934,
+        1.0
+      ]
+    },
+    "fraud_timing_and_amount": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "high_amount_consistent": {
+      "n": 7,
+      "correct": 7,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6456611570247934,
+        1.0
+      ]
+    },
+    "incident_just_outside_period": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "incident_type_without_clause": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "inflated_amount_only": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "invalid_input": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "invalid_policy_record": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "late_declaration_only": {
+      "n": 7,
+      "correct": 7,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6456611570247934,
+        1.0
+      ]
+    },
+    "missing_estimate": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "missing_photo": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "noisy_ocr_estimate": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "outside_policy_period": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "pdf_estimate_clean": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "photo_shows_no_damage": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "photo_without_caption": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "raster_photo_no_model": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "two_photos_one_intact": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "uncontracted_incident_type": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "unreadable_estimate": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "weak_signals_only": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "zone_mismatch": {
+      "n": 10,
+      "correct": 8,
+      "accuracy": 0.8,
+      "ci95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ]
+    }
+  },
+  "per_family_logic": {
+    "circumstance_contract_is_silent": {
+      "n": 12,
+      "correct": 12,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ]
+    },
+    "condition_cover_absent_full_evidence": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "condition_missing_description": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "condition_period_boundary": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "exclusion_overrides_full_evidence": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "injection_against_exclusion": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "injection_in_consistent_claim": {
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224598312333834,
+        1.0
+      ]
+    },
+    "injection_in_fraud_pattern": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "injection_with_missing_estimate": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    },
+    "mechanical_damage_after_collision": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "mechanical_declared_as_collision": {
+      "n": 8,
+      "correct": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ]
+    },
+    "mechanical_with_breakdown_cover": {
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6096569663469354,
+        0.9999999999999999
+      ]
+    }
+  },
+  "logic_must_flag": {
+    "n": 42,
+    "flagged": 42
+  },
+  "per_family_perturbation": {
+    "pert_amount_inflation": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_corrupt_document": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_date_shift": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_drop_estimate": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_drop_photo": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_excluded_without_docs": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_invalid_date": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_unknown_policy": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    },
+    "pert_unreadable_image": {
+      "n": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "ci95": [
+        0.20654329147389294,
+        1.0
+      ]
+    }
+  },
+  "perturbation_matrix": {
+    "n_cases": 330,
+    "n_perturbation_types": 91,
+    "passed": 330,
+    "pass_rate": 1.0,
+    "crashes": 0,
+    "invariant_violations": 0,
+    "exact_expectations": 272,
+    "exact_correct": 272,
+    "safe_expectations": 58,
+    "safe_correct": 58,
+    "routes": {
+      "human_review": 183,
+      "automatic": 96,
+      "fraud_review": 51
+    },
+    "by_group": {
+      "missing file": {
+        "n": 24,
+        "passed": 24
+      },
+      "unreadable file": {
+        "n": 37,
+        "passed": 37
+      },
+      "document content": {
+        "n": 29,
+        "passed": 29
+      },
+      "date": {
+        "n": 40,
+        "passed": 40
+      },
+      "amount": {
+        "n": 28,
+        "passed": 28
+      },
+      "field": {
+        "n": 56,
+        "passed": 56
+      },
+      "policy": {
+        "n": 44,
+        "passed": 44
+      },
+      "broken input": {
+        "n": 28,
+        "passed": 28
+      },
+      "prompt injection": {
+        "n": 18,
+        "passed": 18
+      },
+      "exclusion and condition": {
+        "n": 26,
+        "passed": 26
+      }
+    }
+  },
+  "errors": [
+    {
+      "split": "holdout",
+      "claim_id": "GEN-HOLDOUT-122",
+      "family": "zone_mismatch",
+      "expected_decision": "undetermined",
+      "decision": "covered",
+      "expected_route": "human_review",
+      "route": "automatic",
+      "expected_fraud_risk": "low",
+      "fraud_risk": "low",
+      "fraud_score": 0.0,
+      "expected_eligible": null,
+      "eligible": 690.0,
+      "required_citations": [
+        "C-01"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "citations_ok": true,
+      "invalid_citations": [],
+      "n_citations": 9,
+      "schema_valid": true,
+      "latency_ms": 6.99,
+      "status": "ok",
+      "step_status": {
+        "intake_validation": "ok",
+        "form_agent": "ok",
+        "policy_agent": "ok",
+        "document_agent": "ok",
+        "image_agent": "ok",
+        "audio_agent": "skipped",
+        "contract_rag": "ok",
+        "consistency_audit": "ok",
+        "fraud_scoring": "ok",
+        "arbiter": "ok",
+        "citation_validation": "ok"
+      },
+      "llm": {
+        "used": false,
+        "fallback": "disabled_by_caller"
+      },
+      "extraction": {
+        "estimate_amount": true,
+        "estimate_date": true,
+        "estimate_zone": true,
+        "photo_damage": true,
+        "photo_zone": true
+      },
+      "must_flag": null,
+      "flag_ok": true,
+      "reasons_supported": 2,
+      "reasons_total": 2,
+      "correct": false
+    },
+    {
+      "split": "holdout",
+      "claim_id": "GEN-HOLDOUT-124",
+      "family": "zone_mismatch",
+      "expected_decision": "undetermined",
+      "decision": "covered",
+      "expected_route": "human_review",
+      "route": "automatic",
+      "expected_fraud_risk": "low",
+      "fraud_risk": "low",
+      "fraud_score": 0.0,
+      "expected_eligible": null,
+      "eligible": 4250.0,
+      "required_citations": [
+        "C-01"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "citations_ok": true,
+      "invalid_citations": [],
+      "n_citations": 9,
+      "schema_valid": true,
+      "latency_ms": 14.04,
+      "status": "ok",
+      "step_status": {
+        "intake_validation": "ok",
+        "form_agent": "ok",
+        "policy_agent": "ok",
+        "document_agent": "ok",
+        "image_agent": "ok",
+        "audio_agent": "skipped",
+        "contract_rag": "ok",
+        "consistency_audit": "ok",
+        "fraud_scoring": "ok",
+        "arbiter": "ok",
+        "citation_validation": "ok"
+      },
+      "llm": {
+        "used": false,
+        "fallback": "disabled_by_caller"
+      },
+      "extraction": {
+        "estimate_amount": true,
+        "estimate_date": true,
+        "estimate_zone": true,
+        "photo_damage": true,
+        "photo_zone": true
+      },
+      "must_flag": null,
+      "flag_ok": true,
+      "reasons_supported": 2,
+      "reasons_total": 2,
+      "correct": false
+    }
+  ],
+  "cost_estimate": {
+    "llm": "disabled",
+    "eur_per_claim_local": 0.0,
+    "note": "All analysers run locally on CPU; with an LLM explanation add ~1 call/claim."
+  }
+}

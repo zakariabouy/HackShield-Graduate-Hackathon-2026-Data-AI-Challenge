@@ -1,0 +1,629 @@
+{
+  "decision": {
+    "claim_id": "GEN-LOGIC-004",
+    "decision": "not_covered",
+    "route": "automatic",
+    "fraud_score": 0.15,
+    "fraud_risk": "low",
+    "fraud_signals": [
+      "Declared zone ['engine'] differs from damaged zone in photos ['front']."
+    ],
+    "eligible_amount_eur": 0.0,
+    "citations": [
+      "ev-form-incident-type",
+      "ev-form-description",
+      "ev-policy-coverage",
+      "C-02"
+    ],
+    "confidence": 0.95,
+    "needs_human_review": false,
+    "explanation": "A mechanical failure is excluded under clause C-02 ('Mechanical failure') and the policy has no mechanical_breakdown cover.",
+    "reasons": [
+      {
+        "code": "exclusion",
+        "text": "A mechanical failure is excluded under clause C-02 ('Mechanical failure') and the policy has no mechanical_breakdown cover.",
+        "citations": [
+          "ev-form-incident-type",
+          "ev-form-description",
+          "ev-policy-coverage",
+          "C-02"
+        ]
+      }
+    ],
+    "status": "ok"
+  },
+  "evidence_store": {
+    "claim_id": "GEN-LOGIC-004",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-02.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-02",
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The declared incident type is 'mechanical_failure'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "mechanical_failure",
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The declaration describes: \"Engine failure on the motorway, no impact with anything.\"",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Engine failure on the motorway, no impact with anything.",
+          "zones": [
+            "engine"
+          ],
+          "weak_circumstances": [],
+          "mechanical_terms": [
+            "engine"
+          ],
+          "unregulated_circumstances": [],
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-form-claimed-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 2646 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "claimed_amount",
+          "amount_eur": 2646.0,
+          "produced_by": "form_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-coverage",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-LOGIC-004/coverage",
+        "claim": "Policy POL-GEN-LOGIC-004 covers: collision_damage, theft, glass.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_coverage",
+          "policy_id": "POL-GEN-LOGIC-004",
+          "coverage": [
+            "collision_damage",
+            "theft",
+            "glass"
+          ],
+          "product": "auto-synthetic",
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-deductible",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-LOGIC-004/deductible_eur",
+        "claim": "The policy deductible is 500 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_deductible",
+          "deductible_eur": 500.0,
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-policy-period",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-LOGIC-004/effective_dates",
+        "claim": "Policy effective from 2026-01-26 to 2027-01-26; the incident date is within this period.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_period",
+          "effective_from": "2026-01-26",
+          "effective_to": "2027-01-26",
+          "active_at_incident": true,
+          "tenure_days": 280,
+          "produced_by": "policy_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-type",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt",
+        "claim": "Document GEN-LOGIC-004-estimate.txt is classified as 'repair_estimate'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_type",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#Total amount",
+        "claim": "Document GEN-LOGIC-004-estimate.txt states a total amount of 2510 EUR.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_amount",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "amount_eur": 2510.0,
+          "span": "Total amount: EUR 2,510.00",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#Estimate date",
+        "claim": "Document GEN-LOGIC-004-estimate.txt is dated 2026-11-08.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_date",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "date": "2026-11-08",
+          "span": "Estimate date: 2026-11-08",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#zone",
+        "claim": "Document GEN-LOGIC-004-estimate.txt lists the repaired area as 'capot et pare-chocs avant'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_zone",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "text": "capot et pare-chocs avant",
+          "zones": [
+            "front"
+          ],
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-reference",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#reference",
+        "claim": "Document GEN-LOGIC-004-estimate.txt has reference DEV-004.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "document_reference",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "reference": "DEV-004",
+          "produced_by": "document_agent"
+        }
+      },
+      {
+        "evidence_id": "ev-image-gen-logic-004-photo-front-damage",
+        "source_type": "image",
+        "source_ref": "GEN-LOGIC-004-photo-front.svg#damage",
+        "claim": "Image GEN-LOGIC-004-photo-front.svg shows moderate damage (front).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "file": "GEN-LOGIC-004-photo-front.svg",
+          "damage_detected": true,
+          "severity": "moderate",
+          "regions": [
+            {
+              "bbox": [
+                420.0,
+                400.0,
+                780.0,
+                470.0
+              ],
+              "area_ratio": 0.03
+            }
+          ],
+          "zones": [
+            "front"
+          ],
+          "caption": "Vue avant synthetique avec dommage Vehicule vu avant avec une zone endommagee sur pare-chocs avant.",
+          "visual_text_agree": true,
+          "confidence": 0.9,
+          "has_caption": true,
+          "analyser": "svg-vector-analysis",
+          "produced_by": "image_agent"
+        }
+      }
+    ],
+    "fraud": {
+      "score": 0.15,
+      "signals": [
+        "Declared zone ['engine'] differs from damaged zone in photos ['front']."
+      ]
+    },
+    "consistency": {
+      "status": "ambiguous",
+      "issues": [
+        "Declared zone ['engine'] differs from damaged zone in photos ['front'].",
+        "Document GEN-LOGIC-004-estimate.txt concerns 'capot et pare-chocs avant', not the declared mechanical_failure; it is not used as evidence of this damage."
+      ]
+    }
+  },
+  "evidence_store_full": {
+    "claim_id": "GEN-LOGIC-004",
+    "domain": "auto",
+    "evidences": [
+      {
+        "evidence_id": "ev-form-incident-date",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/date",
+        "claim": "The declared incident date is 2026-11-02.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_date",
+          "incident_date": "2026-11-02"
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-incident-type",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/type",
+        "claim": "The declared incident type is 'mechanical_failure'.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "incident_type",
+          "incident_type": "mechanical_failure"
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-description",
+        "source_type": "form",
+        "source_ref": "claim.json#/incident/description",
+        "claim": "The declaration describes: \"Engine failure on the motorway, no impact with anything.\"",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "description",
+          "text": "Engine failure on the motorway, no impact with anything.",
+          "zones": [
+            "engine"
+          ],
+          "weak_circumstances": [],
+          "mechanical_terms": [
+            "engine"
+          ],
+          "unregulated_circumstances": []
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-form-claimed-amount",
+        "source_type": "form",
+        "source_ref": "claim.json#/estimated_amount_eur",
+        "claim": "The claimant declares an estimated amount of 2646 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "claimed_amount",
+          "amount_eur": 2646.0
+        },
+        "produced_by": "form_agent"
+      },
+      {
+        "evidence_id": "ev-policy-coverage",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-LOGIC-004/coverage",
+        "claim": "Policy POL-GEN-LOGIC-004 covers: collision_damage, theft, glass.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_coverage",
+          "policy_id": "POL-GEN-LOGIC-004",
+          "coverage": [
+            "collision_damage",
+            "theft",
+            "glass"
+          ],
+          "product": "auto-synthetic"
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-policy-deductible",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-LOGIC-004/deductible_eur",
+        "claim": "The policy deductible is 500 EUR.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_deductible",
+          "deductible_eur": 500.0
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-policy-period",
+        "source_type": "contract",
+        "source_ref": "policies.json#POL-GEN-LOGIC-004/effective_dates",
+        "claim": "Policy effective from 2026-01-26 to 2027-01-26; the incident date is within this period.",
+        "confidence": 1.0,
+        "attributes": {
+          "kind": "policy_period",
+          "effective_from": "2026-01-26",
+          "effective_to": "2027-01-26",
+          "active_at_incident": true,
+          "tenure_days": 280
+        },
+        "produced_by": "policy_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-type",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt",
+        "claim": "Document GEN-LOGIC-004-estimate.txt is classified as 'repair_estimate'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_type",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-amount",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#Total amount",
+        "claim": "Document GEN-LOGIC-004-estimate.txt states a total amount of 2510 EUR.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_amount",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "amount_eur": 2510.0,
+          "span": "Total amount: EUR 2,510.00"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-date",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#Estimate date",
+        "claim": "Document GEN-LOGIC-004-estimate.txt is dated 2026-11-08.",
+        "confidence": 0.97,
+        "attributes": {
+          "kind": "document_date",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "date": "2026-11-08",
+          "span": "Estimate date: 2026-11-08"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-zone",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#zone",
+        "claim": "Document GEN-LOGIC-004-estimate.txt lists the repaired area as 'capot et pare-chocs avant'.",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "document_zone",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "document_type": "repair_estimate",
+          "text": "capot et pare-chocs avant",
+          "zones": [
+            "front"
+          ]
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-pdf-gen-logic-004-estimate-reference",
+        "source_type": "pdf",
+        "source_ref": "GEN-LOGIC-004-estimate.txt#reference",
+        "claim": "Document GEN-LOGIC-004-estimate.txt has reference DEV-004.",
+        "confidence": 0.95,
+        "attributes": {
+          "kind": "document_reference",
+          "file": "GEN-LOGIC-004-estimate.txt",
+          "reference": "DEV-004"
+        },
+        "produced_by": "document_agent"
+      },
+      {
+        "evidence_id": "ev-image-gen-logic-004-photo-front-damage",
+        "source_type": "image",
+        "source_ref": "GEN-LOGIC-004-photo-front.svg#damage",
+        "claim": "Image GEN-LOGIC-004-photo-front.svg shows moderate damage (front).",
+        "confidence": 0.9,
+        "attributes": {
+          "kind": "image_damage",
+          "file": "GEN-LOGIC-004-photo-front.svg",
+          "damage_detected": true,
+          "severity": "moderate",
+          "regions": [
+            {
+              "bbox": [
+                420.0,
+                400.0,
+                780.0,
+                470.0
+              ],
+              "area_ratio": 0.03
+            }
+          ],
+          "zones": [
+            "front"
+          ],
+          "caption": "Vue avant synthetique avec dommage Vehicule vu avant avec une zone endommagee sur pare-chocs avant.",
+          "visual_text_agree": true,
+          "confidence": 0.9,
+          "has_caption": true,
+          "analyser": "svg-vector-analysis"
+        },
+        "produced_by": "image_agent"
+      }
+    ],
+    "fraud": {
+      "score": 0.15,
+      "level": "low",
+      "signals": [
+        {
+          "code": "zone_mismatch",
+          "description": "Declared zone ['engine'] differs from damaged zone in photos ['front'].",
+          "weight": 0.15,
+          "evidence_ids": [
+            "ev-form-description",
+            "ev-image-gen-logic-004-photo-front-damage"
+          ]
+        }
+      ],
+      "method": "noisy-or over weighted rule signals"
+    },
+    "consistency": {
+      "status": "ambiguous",
+      "issues": [
+        {
+          "code": "zone_mismatch_form_image",
+          "severity": "minor",
+          "description": "Declared zone ['engine'] differs from damaged zone in photos ['front'].",
+          "evidence_ids": [
+            "ev-form-description",
+            "ev-image-gen-logic-004-photo-front-damage"
+          ]
+        },
+        {
+          "code": "document_scope_mismatch",
+          "severity": "minor",
+          "description": "Document GEN-LOGIC-004-estimate.txt concerns 'capot et pare-chocs avant', not the declared mechanical_failure; it is not used as evidence of this damage.",
+          "evidence_ids": [
+            "ev-pdf-gen-logic-004-estimate-amount",
+            "ev-pdf-gen-logic-004-estimate-zone"
+          ]
+        }
+      ]
+    },
+    "clauses": [
+      {
+        "clause_id": "C-01",
+        "title": "Collision damage",
+        "text": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "score": 0.8518,
+        "query": "[coverage] mechanical failure damage covered when the incident occurs between the policy effective dates"
+      },
+      {
+        "clause_id": "C-02",
+        "title": "Mechanical failure",
+        "text": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "score": 0.9509,
+        "query": "[exclusion] mechanical failure without an insured collision is excluded from coverage"
+      },
+      {
+        "clause_id": "C-03",
+        "title": "Evidence requirement",
+        "text": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "score": 0.8806,
+        "query": "[evidence] missing evidence of the damage, description of the incident, requires human review"
+      },
+      {
+        "clause_id": "C-04",
+        "title": "Fraud review",
+        "text": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "score": 0.9409,
+        "query": "[fraud] material contradictions between declared date, damage description and repair estimate require fraud review"
+      },
+      {
+        "clause_id": "C-05",
+        "title": "Deductible",
+        "text": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "score": 0.9645,
+        "query": "[deductible] covered claim accepted, deductible subtracted from the eligible repair amount"
+      }
+    ],
+    "missing_evidence": [],
+    "agent_status": {
+      "form_agent": "ok",
+      "policy_agent": "ok",
+      "document_agent": "ok",
+      "image_agent": "ok",
+      "audio_agent": "skipped"
+    }
+  },
+  "letter": "Subject: your claim GEN-LOGIC-004\n\nDear policyholder,\n\nAfter review, we are unable to cover this claim. The reason is set out in clause(s) C-02 of your contract. You may contest this decision by replying to this letter with any additional information.\n\nThis draft was generated automatically and must be validated by a handler before sending.\n",
+  "trace": [
+    {
+      "step": "intake_validation",
+      "status": "ok",
+      "latency_ms": 0.71,
+      "issues": []
+    },
+    {
+      "step": "form_agent",
+      "status": "ok",
+      "latency_ms": 0.16,
+      "evidences": 4
+    },
+    {
+      "step": "policy_agent",
+      "status": "ok",
+      "latency_ms": 0.04,
+      "evidences": 3
+    },
+    {
+      "step": "document_agent",
+      "status": "ok",
+      "latency_ms": 1.35,
+      "evidences": 5
+    },
+    {
+      "step": "image_agent",
+      "status": "ok",
+      "latency_ms": 0.6,
+      "evidences": 1
+    },
+    {
+      "step": "audio_agent",
+      "status": "skipped",
+      "latency_ms": 0.0,
+      "evidences": 0
+    },
+    {
+      "step": "contract_rag",
+      "status": "ok",
+      "latency_ms": 0.23
+    },
+    {
+      "step": "consistency_audit",
+      "status": "ok",
+      "latency_ms": 0.09
+    },
+    {
+      "step": "fraud_scoring",
+      "status": "ok",
+      "latency_ms": 0.11
+    },
+    {
+      "step": "arbiter",
+      "status": "ok",
+      "latency_ms": 0.09
+    },
+    {
+      "step": "citation_validation",
+      "status": "ok",
+      "latency_ms": 0.01
+    }
+  ],
+  "llm": {
+    "used": false,
+    "fallback": "disabled_by_caller"
+  },
+  "schema_valid": true,
+  "latency_ms": 8.82,
+  "intake_issues": []
+}
