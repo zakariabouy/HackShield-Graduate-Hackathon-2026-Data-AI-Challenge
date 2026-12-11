@@ -4,6 +4,6 @@ pypdf>=4.0
 pillow>=10.0
 numpy>=1.26
 pytest>=8.0
-streamlit>=1.50
+streamlit>=1.68,<2   # st.iframe (st.components.v1.html is deprecated)
 matplotlib>=3.8
 reportlab>=4.0

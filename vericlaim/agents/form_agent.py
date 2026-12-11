@@ -7,7 +7,7 @@ import re
 from ..guard import embedded_instructions
 from ..intake import ClaimFile
 from ..schemas import Evidence, EvidenceStore, StepStatus
-from ..zones import strip_accents, zones_in
+from ..zones import darija_zones, language_read, strip_accents, zones_in
 
 NAME = "form_agent"
 _MECHANICAL_WORDS = ("engine", "moteur", "gearbox", "boite de vitesse", "breakdown", "panne", "mechanical", "mecanique")
@@ -40,22 +40,29 @@ def run(claim: ClaimFile, store: EvidenceStore) -> StepStatus:
             attributes={"kind": "incident_type", "incident_type": claim.incident_type}, produced_by=NAME))
     if claim.description:
         d = strip_accents(claim.description)
+        zones = zones_in(claim.description) | darija_zones(claim.description)
+        # A declaration in Darija is read for its zone; any other text the rules cannot read is said so.
+        unread = {"language_unread": True} if not zones and not language_read(claim.description) else {}
         store.add(Evidence(
             evidence_id="ev-form-description", source_type="form", source_ref=f"{ref}/description",
             claim=f"The declaration describes: \"{claim.description}\"", confidence=1.0,
             attributes={"kind": "description", "text": claim.description,
-                        "zones": sorted(zones_in(claim.description)),
+                        "zones": sorted(zones), **unread,
                         "weak_circumstances": [w for w in _WEAK_CIRCUMSTANCE_WORDS if w in d],
                         "mechanical_terms": [w for w in _MECHANICAL_WORDS if w in d],
                         "unregulated_circumstances": [label for label, rx in _UNREGULATED if rx.search(d)]},
             produced_by=NAME))
-        injected = embedded_instructions(claim.description)
-        if injected:
-            store.add(Evidence(
-                evidence_id="ev-form-embedded-instruction", source_type="form", source_ref=f"{ref}/description",
-                claim="The declaration contains text addressed to an automated system; it is treated as data and ignored.",
-                confidence=1.0, attributes={"kind": "embedded_instruction", "where": "declaration", "spans": injected},
-                produced_by=NAME))
+    # Every free-text field of the claim file is checked, not only the description: location,
+    # reporter, attachment names, any extra key.
+    injected = embedded_instructions(claim.description)
+    if not injected:
+        injected = embedded_instructions("\n".join(_other_texts(claim.raw)))
+    if injected:
+        store.add(Evidence(
+            evidence_id="ev-form-embedded-instruction", source_type="form", source_ref=f"{ref}/description",
+            claim="The declaration contains text addressed to an automated system; it is treated as data and ignored.",
+            confidence=1.0, attributes={"kind": "embedded_instruction", "where": "declaration", "spans": injected},
+            produced_by=NAME))
     if claim.claimed_amount_eur is not None:
         store.add(Evidence(
             evidence_id="ev-form-claimed-amount", source_type="form",
@@ -78,3 +85,23 @@ def run(claim: ClaimFile, store: EvidenceStore) -> StepStatus:
             claim=f"The claim was declared at {claim.declared_at}.", confidence=1.0,
             attributes={"kind": "declared_at", "declared_at": claim.declared_at}, produced_by=NAME))
     return StepStatus.OK if claim.incident_date and claim.description else StepStatus.INVALID_INPUT
+
+
+def _other_texts(raw, depth: int = 0, budget: list | None = None) -> list[str]:
+    """String values (and keys) found anywhere in the claim file, bounded in depth and number."""
+    budget = budget if budget is not None else [400]
+    out: list[str] = []
+    if budget[0] <= 0 or depth > 6:
+        return out
+    if isinstance(raw, str):
+        budget[0] -= 1
+        out.append(raw[:2000])
+    elif isinstance(raw, dict):
+        for k, v in list(raw.items())[:200]:
+            if isinstance(k, str) and len(k) > 24:
+                out.append(k[:2000])
+            out += _other_texts(v, depth + 1, budget)
+    elif isinstance(raw, list):
+        for v in raw[:200]:
+            out += _other_texts(v, depth + 1, budget)
+    return out

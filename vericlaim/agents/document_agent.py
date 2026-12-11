@@ -16,14 +16,48 @@ from ..schemas import Evidence, EvidenceStore, StepStatus
 from ..zones import strip_accents, zones_in
 
 NAME = "document_agent"
+MAX_PDF_PAGES = 50          # an estimate or a report is a few pages; the rest is not read
+MAX_TEXT_CHARS = 500_000
 
 _AMOUNT_RE = re.compile(
-    r"(?P<label>montant\s+total(?:\s+ttc)?|total\s+ttc|total\s+amount|amount\s+due|grand\s+total|total)"
+    r"(?P<label>montant\s+total(?:\s+ttc)?|net\s+[aà]\s+payer(?:\s+ttc)?|total\s+[aà]\s+payer(?:\s+ttc)?|montant\s+[aà]\s+r[eé]gler"
+    r"|total\s+g[eé]n[eé]ral(?:\s+ttc)?|total\s+ttc|total\s+amount|amount\s+(?:due|payable)|balance\s+due|total\s+due"
+    r"|grand\s+total|total)"
     r"\s*[:=]?\s*(?:eur|€)?\s*(?P<num>\d[\d\s.,]*\d|\d)\s*(?:eur|€|euros?)?",
     re.IGNORECASE)
 _DATE_LABEL_RE = re.compile(
     r"(?P<label>date\s+du\s+devis|date\s+of\s+estimate|estimate\s+date|date\s+de\s+la\s+facture|invoice\s+date|date)"
     r"\s*[:=]?\s*(?P<val>\d{4}-\d{2}-\d{2}|\d{1,2}[/.-]\d{1,2}[/.-]\d{4})", re.IGNORECASE)
+_MONTHS = {m: i for i, names in enumerate((
+    ("janvier", "january", "jan"), ("fevrier", "february", "feb", "fev"), ("mars", "march", "mar"), ("avril", "april", "apr", "avr"),
+    ("mai", "may"), ("juin", "june", "jun"), ("juillet", "july", "jul"), ("aout", "august", "aug"),
+    ("septembre", "september", "sept", "sep"), ("octobre", "october", "oct"), ("novembre", "november", "nov"),
+    ("decembre", "december", "dec")), start=1) for m in names}
+_MONTH_NAMES = "|".join(sorted(_MONTHS, key=len, reverse=True))
+# "le 6 octobre 2026", "6 October 2026", "October 6, 2026", and plain numeric dates, with no label.
+_FREE_DATE_RE = re.compile(
+    rf"\b(?P<d1>\d{{1,2}})(?:er|st|nd|rd|th)?\s+(?P<m1>{_MONTH_NAMES})\.?\s+(?P<y1>\d{{4}})\b"
+    rf"|\b(?P<m2>{_MONTH_NAMES})\.?\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?,?\s+(?P<y2>\d{{4}})\b"
+    r"|\b(?P<iso>\d{4}-\d{2}-\d{2})\b|(?<![\d/.-])(?P<dmy>\d{1,2}[/.-]\d{1,2}[/.-]\d{4})(?![\d/-]|\.\d)", re.IGNORECASE)
+
+
+def free_dates(text: str) -> list[tuple[str, str]]:
+    """(ISO date, matched text) for every date written anywhere in ``text``, in order."""
+    out = []
+    for m in _FREE_DATE_RE.finditer(strip_accents(text)):
+        if m.group("iso") or m.group("dmy"):
+            iso = _to_iso(m.group("iso") or m.group("dmy"))
+        else:
+            day, month, year = (m.group("d1") or m.group("d2")), (m.group("m1") or m.group("m2")), (m.group("y1") or m.group("y2"))
+            try:
+                iso = date(int(year), _MONTHS[month.lower()], int(day)).isoformat()
+            except ValueError:
+                iso = None
+        if iso:
+            out.append((iso, m.group(0)))
+    return out
+
+
 _REF_RE = re.compile(r"(?:reference|ref\.?|n[°o]\s*devis)\s*[:=]?\s*(?P<val>[A-Z0-9-]{3,})", re.IGNORECASE)
 _ZONE_RE = re.compile(r"(?:zone|damaged\s+area|parties?\s+endommagees?|area)\s*[:=]\s*(?P<val>[^\n]+)", re.IGNORECASE)
 
@@ -43,8 +77,23 @@ def read_text(att: Attachment) -> str:
         logging.getLogger("pypdf").setLevel(logging.ERROR)
 
         reader = PdfReader(str(att.path))
-        return "\n".join((page.extract_text() or "") for page in reader.pages)
-    return att.path.read_text(encoding="utf-8", errors="replace")
+        pages = [reader.pages[i] for i in range(min(len(reader.pages), MAX_PDF_PAGES))]
+        return "\n".join((page.extract_text() or "") for page in pages)[:MAX_TEXT_CHARS]
+    with open(att.path, "rb") as fh:
+        return fh.read(MAX_TEXT_CHARS * 4).decode("utf-8", errors="replace")[:MAX_TEXT_CHARS]
+
+
+def hidden_text(att: Attachment) -> str:
+    """PDF metadata (title, subject, keywords, author), for the untrusted-content guard only."""
+    if att.path.suffix.lower() != ".pdf":
+        return ""
+    try:
+        from pypdf import PdfReader
+
+        meta = PdfReader(str(att.path)).metadata or {}
+        return "\n".join(str(v)[:5000] for v in list(meta.values())[:40])
+    except Exception:
+        return ""
 
 
 def _readable(text: str) -> bool:
@@ -109,7 +158,7 @@ def analyse_document(att: Attachment, store: EvidenceStore) -> StepStatus:
             attributes={"kind": "document_unreadable", "file": name, "chars": len(text)}, produced_by=NAME))
         return StepStatus.LOW_QUALITY
 
-    injected = embedded_instructions(text)
+    injected = embedded_instructions(text) or embedded_instructions(hidden_text(att))
     if injected:
         store.add(Evidence(
             evidence_id=f"{base}-embedded-instruction", source_type="pdf", source_ref=name,
@@ -137,6 +186,17 @@ def analyse_document(att: Attachment, store: EvidenceStore) -> StepStatus:
                         "span": m.group(0).strip()}, produced_by=NAME))
     dm = _DATE_LABEL_RE.search(text)
     iso = _to_iso(dm.group("val")) if dm else None
+    loose = sorted({d for d, _ in free_dates(text)}) if not (dm and iso) else []
+    if len(loose) == 1:
+        # No labelled date ("Fait a Casablanca, le 6 octobre 2026"): the only date written in the
+        # document is taken as its date, with a lower confidence. Several different dates: none is chosen.
+        found += 1
+        span = next(s for d, s in free_dates(text) if d == loose[0])
+        store.add(Evidence(
+            evidence_id=f"{base}-date", source_type="pdf", source_ref=f"{name}#date",
+            claim=f"Document {name} is dated {loose[0]}.", confidence=0.85,
+            attributes={"kind": "document_date", "file": name, "document_type": doc_kind, "date": loose[0],
+                        "span": span, "unlabelled": True}, produced_by=NAME))
     if dm and iso:
         found += 1
         store.add(Evidence(

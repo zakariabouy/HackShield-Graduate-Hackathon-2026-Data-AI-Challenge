@@ -11,7 +11,9 @@ orchestrator can keep going and route the claim to a human with an explicit stat
 
 from __future__ import annotations
 
+import hashlib
 import json
+import os
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -20,6 +22,16 @@ from typing import Any
 IMAGE_EXT = {".svg", ".png", ".jpg", ".jpeg", ".webp", ".bmp"}
 DOCUMENT_EXT = {".pdf", ".txt", ".md"}
 AUDIO_EXT = {".wav", ".mp3", ".m4a", ".ogg"}
+# Limits on what a claim file may carry. Anything above is not read and a handler is told.
+MAX_ATTACHMENTS = 40
+MAX_ATTACHMENT_BYTES = 25 * 1024 * 1024       # photos, PDFs, recordings
+MAX_TEXT_BYTES = 2 * 1024 * 1024              # .txt / .md / .svg
+MAX_DESCRIPTION_CHARS = 250_000
+MAX_CLAIM_ID_CHARS = 80
+TEXT_EXT = {".txt", ".md", ".svg"}
+# Attachments must sit in the claim folder or in the repository's data folder (the official
+# cases reference ``../sample-claim/``). Anything else is refused, never opened.
+DATA_ROOT = Path(__file__).resolve().parent.parent / "data"
 KNOWN_INCIDENT_TYPES = {"collision", "mechanical_failure", "theft", "glass", "vandalism", "fire", "natural_event"}
 
 
@@ -36,7 +48,11 @@ class Attachment:
     @property
     def slug(self) -> str:
         stem = self.path.stem.lower()
-        return "".join(c if c.isalnum() else "-" for c in stem).strip("-") or "file"
+        slug = "".join(c if c.isascii() and c.isalnum() else "-" for c in stem).strip("-")
+        if all(c.isascii() for c in stem):
+            return slug or "file"
+        # Evidence ids are ASCII: a name in Arabic (or with emoji) keeps a short stable hash instead.
+        return f"{slug or 'file'}-{hashlib.sha1(stem.encode('utf-8', 'replace')).hexdigest()[:8]}"
 
 
 @dataclass
@@ -73,7 +89,7 @@ def _kind_for(path: Path, declared: str | None) -> str:
 def _parse_date(value: Any) -> date | None:
     try:
         return date.fromisoformat(str(value)[:10])
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         return None
 
 
@@ -82,20 +98,46 @@ def load_policies(path: Path) -> dict[str, dict[str, Any]]:
     return {p["policy_id"]: p for p in data}
 
 
-def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str, Any]] | None = None) -> ClaimFile:
+def _inside(path: Path, roots: list[Path]) -> bool:
+    return any(path == r or r in path.parents for r in roots)
+
+
+def safe_name(value: Any, limit: int = MAX_CLAIM_ID_CHARS) -> str:
+    """A claim id reduced to characters that are safe in a file name and in a log line."""
+    text = "".join(c if (c.isalnum() and c.isascii()) or c in "-_." else "-" for c in str(value))
+    return text.strip(".-")[:limit] or "UNKNOWN"
+
+
+def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str, Any]] | None = None,
+              attachment_roots: list[Path] | None = None) -> ClaimFile:
     """Turn either input format into a ``ClaimFile`` and collect validation issues."""
     issues: list[dict[str, str]] = []
     base_dir = Path(base_dir)
+    if attachment_roots is None:
+        # An operator can allow more folders (e.g. a shared recordings folder); a claim file cannot.
+        extra = [r for r in os.environ.get("VERICLAIM_ATTACHMENT_ROOTS", "").split(os.pathsep) if r.strip()]
+        attachment_roots = [base_dir, DATA_ROOT, *extra]
+    roots = [Path(r).resolve() for r in attachment_roots]
+    if not isinstance(raw, dict):
+        issues.append({"code": "invalid_claim_file", "severity": "blocking",
+                       "detail": f"the claim file is a {type(raw).__name__}, not an object"})
+        raw = {}
     incident = raw.get("incident") or {}
     if not isinstance(incident, dict):
         issues.append({"code": "invalid_incident", "severity": "blocking",
                        "detail": "the incident block is not an object"})
         incident = {}
 
-    claim_id = str(raw.get("claim_id") or "").strip()
+    claim_id = raw.get("claim_id")
+    claim_id = claim_id.strip() if isinstance(claim_id, str) else ("" if claim_id is None or isinstance(claim_id, (dict, list, bool)) else str(claim_id))
     if not claim_id:
         issues.append({"code": "missing_claim_id", "severity": "blocking", "detail": "claim_id is missing"})
         claim_id = "UNKNOWN"
+    elif safe_name(claim_id) != claim_id:
+        # Path separators, control characters or an over-long id: it ends up in file names and logs.
+        issues.append({"code": "invalid_claim_id", "severity": "blocking",
+                       "detail": f"claim_id '{safe_name(claim_id)}' contained characters that are not allowed or was too long"})
+        claim_id = safe_name(claim_id)
 
     # Policy: embedded (sample-claim) or referenced (synthetic-dataset).
     policy = None
@@ -124,7 +166,19 @@ def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str,
         incident_date = None
 
     incident_type = incident.get("type")
-    description = str(incident.get("description") or "").strip()
+    if incident_type is not None and not isinstance(incident_type, str):
+        incident_type = str(incident_type)[:60]
+    description = incident.get("description")
+    if description is not None and not isinstance(description, str):
+        issues.append({"code": "invalid_description", "severity": "blocking",
+                       "detail": "the incident description is not text"})
+        description = ""
+    description = (description or "").strip()
+    if len(description) > MAX_DESCRIPTION_CHARS:
+        issues.append({"code": "description_too_long", "severity": "blocking",
+                       "detail": f"the incident description has {len(description)} characters (limit {MAX_DESCRIPTION_CHARS}); "
+                                 "only the beginning was read"})
+        description = description[:MAX_DESCRIPTION_CHARS]
     if not incident_type:
         incident_type = _infer_type(description)
         issues.append({"code": "missing_incident_type", "severity": "warning",
@@ -138,12 +192,14 @@ def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str,
 
     amount = raw.get("estimated_amount_eur", incident.get("estimated_amount_eur"))
     try:
+        if isinstance(amount, (bool, dict, list)):
+            raise TypeError
         amount = float(amount) if amount is not None else None
         if amount is not None and (amount < 0 or amount != amount or amount in (float("inf"), float("-inf"))):
             issues.append({"code": "negative_amount", "severity": "blocking",
                            "detail": "claimed amount is negative or not a finite number"})
             amount = None
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         issues.append({"code": "invalid_amount", "severity": "blocking",
                        "detail": f"claimed amount '{str(amount)[:60]}' is not a number"})
         amount = None
@@ -154,6 +210,10 @@ def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str,
         issues.append({"code": "invalid_attachments", "severity": "blocking",
                        "detail": "attachments is not a list"})
         listed = []
+    if len(listed) > MAX_ATTACHMENTS:
+        issues.append({"code": "too_many_attachments", "severity": "blocking",
+                       "detail": f"{len(listed)} attachments listed (limit {MAX_ATTACHMENTS}); the rest was not read"})
+        listed = listed[:MAX_ATTACHMENTS]
     for item in listed:
         declared = None
         if isinstance(item, dict):
@@ -167,13 +227,48 @@ def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str,
         if not rel.strip():
             issues.append({"code": "invalid_attachment_entry", "severity": "warning", "detail": "empty attachment path"})
             continue
-        path = (base_dir / rel).resolve()
+        shown = safe_name(Path(rel.replace("\\", "/")).name, 60)
+        try:
+            if "\x00" in rel or any(ord(ch) < 32 for ch in rel):
+                raise ValueError("control character in path")
+            if any(len(part) > 255 for part in Path(rel.replace("\\", "/")).parts):
+                # no file system stores such a name; Windows reports it as merely missing, so say it here
+                raise ValueError("file name too long")
+            path = (base_dir / rel).resolve()
+            inside = _inside(path, roots)
+            exists = inside and path.is_file()
+            size = path.stat().st_size if exists else 0
+        except (ValueError, OSError, RuntimeError) as exc:
+            issues.append({"code": "invalid_attachment_path", "severity": "blocking",
+                           "detail": f"attachment path '{shown}' cannot be used ({type(exc).__name__})"})
+            continue
+        if not inside:
+            # Path traversal or an absolute path: the file is never opened and a handler is told.
+            issues.append({"code": "attachment_outside_claim_folder", "severity": "blocking",
+                           "detail": f"attachment '{shown}' points outside the claim folder and was not opened"})
+            continue
         att = Attachment(path=path, kind=_kind_for(path, declared), declared_type=declared)
-        if not att.exists:
-            issues.append({"code": "attachment_missing", "severity": "warning", "detail": f"attachment {rel} not found"})
+        if not exists:
+            issues.append({"code": "attachment_missing", "severity": "warning", "detail": f"attachment {rel[:200]} not found"})
         elif att.kind == "unsupported":
-            issues.append({"code": "unsupported_file_type", "severity": "warning", "detail": f"{rel} has an unsupported type"})
+            issues.append({"code": "unsupported_file_type", "severity": "warning", "detail": f"{rel[:200]} has an unsupported type"})
+        elif size > (MAX_TEXT_BYTES if path.suffix.lower() in TEXT_EXT else MAX_ATTACHMENT_BYTES):
+            issues.append({"code": "attachment_too_large", "severity": "blocking",
+                           "detail": f"attachment '{shown}' is {size / 1e6:.1f} MB, above the size limit, and was not read"})
+            att.kind = "unsupported"
         attachments.append(att)
+    seen: dict[str, str] = {}
+    for att in attachments:
+        if att.kind == "unsupported" or not att.exists:
+            continue
+        try:
+            digest = hashlib.sha1(att.path.read_bytes()).hexdigest()
+        except OSError:
+            continue
+        if digest in seen and seen[digest] != att.path.name:
+            issues.append({"code": "duplicate_attachment", "severity": "warning",
+                           "detail": f"{att.path.name} is the same file as {seen[digest]}; it adds no evidence"})
+        seen.setdefault(digest, att.path.name)
     if not attachments:
         issues.append({"code": "no_attachments", "severity": "warning", "detail": "the claim has no attachments"})
 
@@ -183,9 +278,9 @@ def normalise(raw: dict[str, Any], base_dir: Path, policies: dict[str, dict[str,
         incident_date=incident_date,
         incident_type=incident_type,
         description=description,
-        location=incident.get("location"),
+        location=incident.get("location") if isinstance(incident.get("location"), str) else None,
         claimed_amount_eur=amount,
-        declared_at=raw.get("declared_at"),
+        declared_at=raw.get("declared_at") if isinstance(raw.get("declared_at"), str) else None,
         policy=policy,
         attachments=attachments,
         base_dir=base_dir,
@@ -218,7 +313,7 @@ def _policy_issues(policy: dict[str, Any], from_register: bool) -> list[dict[str
     try:
         if ded is None or isinstance(ded, bool) or float(ded) < 0:
             raise ValueError
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, OverflowError):
         block("invalid_policy_deductible", "the policy deductible is missing or not a non-negative number")
     return out
 

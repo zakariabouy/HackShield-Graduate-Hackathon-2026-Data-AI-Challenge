@@ -118,6 +118,7 @@ def _blur_score(img) -> float:
 
 # Detection threshold for raster photos. 0.20 keeps image-level recall high on VehiDE val;
 # see image_damage_recall in results/vision_metrics.json.
+WEAK_DETECTION = 0.50   # below this the photo is described as a doubt
 DETECT_CONF = float(os.environ.get("VERICLAIM_VISION_CONF", "0.20"))
 
 
@@ -163,6 +164,36 @@ def analyse_raster(att: Attachment) -> dict:
     }
 
 
+def hidden_text(att: Attachment, limit: int = 200_000) -> str:
+    """Non-pixel text of an image file, for the untrusted-content guard only. Never raises."""
+    try:
+        if att.path.suffix.lower() == ".svg":
+            with open(att.path, "rb") as fh:
+                return fh.read(limit).decode("utf-8", errors="replace")
+        from PIL import Image
+
+        parts: list[str] = []
+        with Image.open(att.path) as img:
+            for key, value in list(img.info.items())[:50]:
+                if isinstance(value, bytes):
+                    value = value[:20_000].decode("utf-8", errors="replace")
+                if isinstance(value, str):
+                    parts.append(f"{key}: {value[:20_000]}")
+            exif = img.getexif()
+            values = list(exif.values()) + list(exif.get_ifd(0x8769).values())
+            for value in values[:200]:
+                if isinstance(value, bytes):
+                    # Windows comment tags are UTF-16, the others ASCII or UTF-8: read both ways.
+                    raw = value[:20_000]
+                    parts.append(raw.decode("utf-16-le", errors="replace"))
+                    value = raw.decode("utf-8", errors="replace")
+                if isinstance(value, str):
+                    parts.append(value[:20_000])
+        return "\n".join(parts).replace("\x00", "")[:limit]
+    except Exception:
+        return ""
+
+
 def analyse_image(att: Attachment, store: EvidenceStore) -> StepStatus:
     base = f"ev-image-{att.slug}"
     name = att.path.name
@@ -174,7 +205,9 @@ def analyse_image(att: Attachment, store: EvidenceStore) -> StepStatus:
             claim=f"Image {name} could not be decoded ({type(exc).__name__}).", confidence=1.0,
             attributes={"kind": "image_unreadable", "file": name, "error": str(exc)[:200]}, produced_by=NAME))
         return StepStatus.LOW_QUALITY
-    injected = embedded_instructions(info.get("caption"))
+    # Text a file can carry besides its pixels: SVG captions, comments and attributes, and the
+    # metadata of a photo (EXIF description, user comment, PNG text chunks, XMP).
+    injected = embedded_instructions(info.get("caption")) or embedded_instructions(hidden_text(att))
     if injected:
         store.add(Evidence(
             evidence_id=f"{base}-embedded-instruction", source_type="image", source_ref=name,
@@ -200,7 +233,12 @@ def analyse_image(att: Attachment, store: EvidenceStore) -> StepStatus:
             confidence=1.0, attributes={"kind": "image_unanalysed", "file": name, **info}, produced_by=NAME))
         return StepStatus.EXTRACTION_FAILED
     zones = ", ".join(info["zones"]) or "unspecified zone"
-    if info["damage_detected"]:
+    if info["damage_detected"] and info.get("analyser") == "yolo-vehide" and info["confidence"] < WEAK_DETECTION:
+        # A real photo on which the detector is unsure (an undamaged car, or not a car at all, can
+        # give this): reported as a doubt, never as a finding. The low confidence sends it to a person.
+        text = (f"The detector is unsure about image {name}: a possible damage area at confidence "
+                f"{info['confidence']:.2f}, too low to say the photo shows damage. A person must look at it.")
+    elif info["damage_detected"]:
         text = f"Image {name} shows {info['severity']} damage ({zones})."
     else:
         text = f"Image {name} shows no notable damage ({zones})."

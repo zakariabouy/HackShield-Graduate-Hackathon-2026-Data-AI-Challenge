@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 from .orchestrator import DEFAULT_POLICIES, ROOT, process_claim
-from .intake import load_policies
+from .intake import load_policies, safe_name
 
 SYN = ROOT / "data/synthetic-dataset"
 
@@ -57,7 +57,15 @@ def main(argv=None) -> int:
     policies = load_policies(args.policies)
     jobs = []
     if args.claim:
-        jobs.append((json.loads(args.claim.read_text(encoding="utf-8")), args.claim.parent))
+        if not args.claim.is_file():
+            ap.error(f"claim file not found: {args.claim}")
+        try:
+            raw = json.loads(args.claim.read_text(encoding="utf-8", errors="replace"))
+        except (ValueError, RecursionError) as exc:
+            # Not JSON: still produce a record, routed to a human, instead of a stack trace.
+            print(f"warning: {args.claim.name} is not valid JSON ({type(exc).__name__})", file=sys.stderr)
+            raw = None
+        jobs.append((raw, args.claim.parent))
     else:
         claims = json.loads((SYN / "claims.json").read_text(encoding="utf-8"))
         wanted = None if args.all else {args.claim_id}
@@ -67,7 +75,7 @@ def main(argv=None) -> int:
     args.out.mkdir(parents=True, exist_ok=True)
     for raw, base in jobs:
         res = process_claim(raw, base, policies, use_llm=not args.no_llm)
-        cid = res["decision"]["claim_id"]
+        cid = safe_name(res["decision"]["claim_id"])  # never a path: the id comes from the claim file
         (args.out / f"{cid}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
         print(json.dumps(res if args.full else res["decision"], indent=2, ensure_ascii=False))
     return 0
