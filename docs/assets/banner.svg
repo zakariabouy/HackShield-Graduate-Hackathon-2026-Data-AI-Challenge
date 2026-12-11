@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" role="img" aria-label="VeriClaim, explainable auto-claim decisions, team Outliers">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00008F"/><stop offset="1" stop-color="#1B2FB8"/></linearGradient>
+    <clipPath id="c"><rect width="1280" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="300" fill="url(#g)"/>
+    <circle cx="1130" cy="40" r="230" fill="#fff" opacity=".05"/>
+    <circle cx="1230" cy="290" r="170" fill="#fff" opacity=".05"/>
+    <g opacity=".16" transform="translate(960,48) scale(3.2)">
+      <path d="M32 4 L56 13 V30 C56 45 46 55.5 32 60 C18 55.5 8 45 8 30 V13 Z" fill="none" stroke="#fff" stroke-width="2"/>
+      <path d="M20.5 32.5 L28.5 40.5 L44 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="57.0" y="55.0" width="70.0" height="70.0" rx="14.0" fill="#fff"/><g transform="translate(64,62) scale(0.875)"><path d="M32 4 L56 13 V30 C56 45 46 55.5 32 60 C18 55.5 8 45 8 30 V13 Z" fill="#00008F"/><path d="M32 9.5 L51 16.6 V30 C51 42 43.2 50.6 32 54.6 Z" fill="#1F3FD0" opacity="0.55"/><path d="M20.5 32.5 L28.5 40.5 L44 24" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="150" y="104" font-size="60" font-weight="700" fill="#fff" letter-spacing="-1">VeriClaim</text>
+  <text x="150" y="150" font-size="25" fill="#fff" opacity=".92">Explainable auto-claim decisions, with every fact traced to its source</text>
+  <text x="150" y="186" font-size="17" fill="#fff" opacity=".7">Team Outliers  ·  HackShield Graduate Hackathon 2026  ·  Data &amp; AI challenge  ·  synthetic data only</text>
+  <rect x="150" y="214" width="93" height="34" rx="17" fill="#E7F6EE"/><text x="197" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="#14633B">Covered</text><rect x="255.2" y="214" width="132" height="34" rx="17" fill="#FDECEB"/><text x="321" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="#8F1D17">Not covered</text><rect x="398.79999999999995" y="214" width="141" height="34" rx="17" fill="#FFF3E0"/><text x="469" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="#8A4A00">Human review</text><rect x="552.0" y="214" width="141" height="34" rx="17" fill="#B3261E" stroke="#fff" stroke-opacity=".5"/><text x="623" y="237" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFFFF">Fraud review</text>
+</svg>

@@ -17,7 +17,7 @@ produced on our machine, and everything after transcription runs live.
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python -m vericlaim run --all --no-llm                  # the 4 official cases
-python -m pytest -q                                     # 146 tests pass, 12 skipped (they need the speech or vision models)
+python -m pytest -q                                     # 245 tests: 231 pass on a fresh clone, 14 skipped (13 need the local models)
 streamlit run app/streamlit_app.py                      # demo
 ```
 
@@ -27,6 +27,8 @@ streamlit run app/streamlit_app.py                      # demo
 | --- | --- | --- |
 | **Prototype works and is complete (25)** | `python -m vericlaim run --all --no-llm` | Four structured decisions: SYN-001 covered and automatic with 1,550 EUR, SYN-002 human review, SYN-003 fraud review, SYN-004 not covered. |
 | | `python -m eval.perturb` | 330 damaged claims (missing files, bad dates, unreadable documents, wrong types): 330 end in a valid, explained state, 0 crashes. Result in [results/perturbation_matrix.md](results/perturbation_matrix.md). |
+| | `python -m eval.robustness` | Security and stress run: 768 prompt-injection attempts (declaration, file names, estimate, PDF metadata, photo metadata, recorded statement) with 0 outcomes improved for the claimant, 87 hostile or broken inputs (path traversal, huge, corrupt, wrong format, extreme values) handled with 0 crashes, 500 fuzzed claims with 0 violations, 1,000 claims at about 120 per second. Result in [docs/ROBUSTNESS.md](docs/ROBUSTNESS.md). |
+| | **➕ Your own claim** in the app, or `python -m eval.jury_acceptance` | Try a claim of your own: a form in the sidebar (policy, date, type, description, files) or a `claim.json` upload. 38 fresh claims written like an outsider would (clean, excluded, outside the period, contradictions, missing pieces, fraud pattern, French, English, Darija, PDF) all end where expected. How to submit and the scorecard: [docs/JURY_ACCEPTANCE.md](docs/JURY_ACCEPTANCE.md). |
 | **Multimodal approach (20)** | Demo, claims list **Recorded statements (audio)**, case `AUD-001`, tab **EvidenceStore** | Evidence from five kinds of source in one store: form, policy, document, photo and recorded statement. Conflicts between them are listed in the tab **Fraud score**, under "Cross-source consistency". |
 | | Demo, claims list **Recorded statements (audio)**, case `AUD-003` | The spoken date contradicts the written one: fraud review under C-04, with the recording playable at the cited second. Code: `vericlaim/agents/`, `vericlaim/analysis.py::audit_consistency`. |
 | **Fraud and decision (15)** | Demo, case `CLM-SYN-003`, tab **Fraud score** | Score 0.76 built from four named signals, each with its weight and its evidence ids. The claim is sent to a person and is not refused. Code: `vericlaim/analysis.py` (`WEIGHTS`, `score_fraud`). |
@@ -36,8 +38,8 @@ streamlit run app/streamlit_app.py                      # demo
 | **Traceability and explainability (10)** | `python -m vericlaim run CLM-SYN-001 --no-llm --full` | Every reason lists evidence ids and clause ids; each id exists in `evidence_store.evidences`. |
 | | `python -m pytest -q tests/test_traceability.py` | An invented evidence id is rejected, an unknown clause is rejected, and the arbiter still decides after the raw files are deleted, because it only reads the EvidenceStore. |
 | | Demo, any case, click a grey citation pill | The exact estimate line, form field, photo area, recording span or contract clause opens. |
-| **Code and documentation (10)** | `python -m pytest -q` | 146 passed. Schemas in `vericlaim/schemas.py` and `contracts/evidence-store.schema.json`, checked on every run. |
-| | [README.md](README.md), [docs/report/REPORT.md](docs/report/REPORT.md) | Architecture, technical choices, error states, limits. No key or personal data in the repository. |
+| **Code and documentation (10)** | `python -m pytest -q` | 231 passed, 14 skipped on a fresh clone (245 tests; 13 need the local models). Schemas in `vericlaim/schemas.py` and `contracts/evidence-store.schema.json`, checked on every run. |
+| | [README.md](README.md), [VeriClaim_Outliers_Report.pdf](VeriClaim_Outliers_Report.pdf) | Architecture, technical choices, error states, limits. No key or personal data in the repository. |
 | **Presentation and demo (5)** | [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) | The 6-minute run-through, the figures quoted and the answers to the defence questions. |
 
 ## 2. The surprise tests of EVALUATOR_GUIDE.md

@@ -1,7 +1,12 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="VeriClaim: explainable auto-claim decisions, with every fact traced to its source. Team Outliers." width="100%">
+</p>
+
 # VeriClaim: team Outliers
 
 **Jury: start with [JURY_GUIDE.md](JURY_GUIDE.md)**, one command or screen per grading criterion.
 **Hosted demo, nothing to install:** <https://appaxa.streamlit.app/>
+**Report (PDF):** [VeriClaim_Outliers_Report.pdf](VeriClaim_Outliers_Report.pdf)
 
 A prototype that processes an auto insurance claim and produces an **explainable, traceable
 decision**: `covered`, `not_covered`, or a referral to **human review** or **fraud review**.
@@ -10,6 +15,42 @@ and a draft letter.
 
 > HackShield Graduate Hackathon 2026: Data & AI challenge. All data is synthetic.
 > The original starter README is kept in [docs/STARTER_README.md](docs/STARTER_README.md).
+
+## Results at a glance
+
+| What we measured | Result |
+| --- | --- |
+| Decision and route correct on the hold-out | **99.4%** (328 of 330 sealed cases, 95% CI 97.8–99.8%) |
+| Unsafe automatic payments on the hold-out | **2 of 117**, and no fraud case was paid (0 of 44) |
+| Decisions with an invalid citation | **0%** |
+| Perturbed official claims that keep a valid, explained state | **330 of 330** (91 kinds of perturbation) |
+| Prompt-injection attempts that improve the outcome for the claimant | **0 of 768** (24 payloads, 12 places in the file; [docs/ROBUSTNESS.md](docs/ROBUSTNESS.md)) |
+| Hostile or broken inputs handled without a crash or a blind decision | **87 of 87**, plus 500 fuzzed claims with 0 violations |
+| Damage detection on real photos (VehiDE) | **0.490 mAP50** (YOLO11m at 1024 px) |
+| Automated tests | **231 pass** on a fresh clone (245 in all, 13 need the local models) |
+
+The hold-out was generated after the rules were frozen and run once. Method, earlier runs and
+limits are in [Evaluation](#evaluation); the full report is [results/metrics.md](results/metrics.md).
+
+**Testing it with your own claim:** in the app click **➕ Your own claim** and fill in the form, or upload a
+`claim.json` with its files. The steps, the accepted formats and a 38-claim acceptance run are in
+[docs/JURY_ACCEPTANCE.md](docs/JURY_ACCEPTANCE.md).
+
+## The demo in four screens
+
+| | |
+| :---: | :---: |
+| [![Evidence graph of a suspect claim: one fraud signal is selected and its evidence and source files are highlighted](docs/demo/07-evidence-graph.jpg)](docs/demo/07-evidence-graph.jpg) | [![A statement recorded in Darija: the date heard in the recording is traced to the audio file](docs/demo/08-darija-statement.jpg)](docs/demo/08-darija-statement.jpg) |
+| **From the decision to its proof.** Click any box of the evidence graph: its reasons, the evidence and clauses they cite, and the source files light up. A high fraud score sends the file to a person, never to an automatic refusal. | **A statement in Darija.** The date, the damage zone and the amount are read from the recording and checked against the form. A difference sends the claim to a handler. |
+| [![The repair estimate is removed live and the claim goes to human review](docs/demo/04-perturbed-missing-estimate.jpg)](docs/demo/04-perturbed-missing-estimate.jpg) | [![The review queue of a claims handler on the 330 hold-out claims](docs/demo/05-review-queue.jpg)](docs/demo/05-review-queue.jpg) |
+| **What if.** Remove the estimate and the decision becomes human review; missing evidence is not treated as fraud. | **Review queue.** What a claims handler sees: fraud reviews first, one click to open a file. |
+
+The Claim view opens with four one-click cases: a statement recorded in Darija, a clean claim,
+a fraud case and a broken file. Under the evidence graph, a damage map of the car shows where
+each source places the damage: seen on a photo, only named in the file, or in disagreement.
+Click a zone to see its evidence and the photo. More captures are in [docs/demo](docs/demo).
+
+[![Damage map: the left side is red because a photo shows damage there, the front and rear are green because their photos show none](docs/demo/10-damage-map.jpg)](docs/demo/10-damage-map.jpg)
 
 ## Quick start
 
@@ -20,9 +61,11 @@ pip install -r requirements.txt
 python -m vericlaim run --all --no-llm                  # the 4 official synthetic cases -> results/*.json
 python -m vericlaim run CLM-SYN-003 --no-llm --full     # one case with its evidence store, trace and letter
 python -m vericlaim run --claim data/sample-claim/claim.json --no-llm
-python -m pytest -q                                     # 146 tests (+12 that need the speech or vision models)
+python -m pytest -q                                     # 245 tests: 231 pass on a fresh clone, 14 skipped (13 need the local models)
 python -m eval.run_eval                                 # full evaluation -> results/metrics.md
 python -m eval.perturb                                  # 330 perturbed claims -> results/perturbation_matrix.md
+python -m eval.robustness                               # injection corpus, hostile files, fuzzing, load -> docs/ROBUSTNESS.md
+python -m eval.jury_acceptance                          # 38 fresh jury-style claims -> docs/JURY_ACCEPTANCE.md
 python -m eval.run_audio_eval                           # 11 recorded statements -> results/audio_metrics.md
 python -m eval.run_rag_eval                             # clause retrieval: Recall/Precision@K, MRR, nDCG -> results/rag_metrics.md
 python -m eval.run_llm_eval                             # explanation faithfulness and reliability -> results/llm_metrics.md
@@ -56,6 +99,17 @@ Python 3.10 or newer. No GPU, cloud service or API key is needed. Three pieces a
 
 ## Architecture
 
+<p align="center">
+  <img src="docs/assets/architecture.svg" alt="Architecture: intake and validation, five specialist agents (form, policy, document, image, audio with Darija), the EvidenceStore, contract RAG, consistency auditor, fraud scoring, the blind arbiter, the citation validator and the decision" width="100%">
+</p>
+
+Five specialist agents read the claim file in parallel and write only evidence. The audio
+agent transcribes French and English with Whisper and hands Darija statements to a dedicated
+Darija speech model. The arbiter then decides from the EvidenceStore alone.
+
+<details>
+<summary>The same pipeline as text</summary>
+
 ```
 claim.json + attachments
         │
@@ -77,6 +131,8 @@ claim.json + attachments
         │
   decision JSON + trace (status and latency per step)
 ```
+
+</details>
 
 **Deterministic and probabilistic parts.** The coordinator, the arbiter rules and the
 citation validation are plain code. The probabilistic parts are the image model, retrieval
@@ -268,7 +324,7 @@ with the form:
 | Contradiction | Severity | Route |
 | --- | --- | --- |
 | Incident date or incident type differs | material if transcript confidence ≥ 0.80, otherwise minor; in Darija, a difference in the year only is minor | fraud review (C-04) / human review |
-| Damage zone differs | minor (+ `zone_mismatch` signal 0.15) | human review |
+| Damage zone differs from the declaration, or (when the declaration is vague, e.g. "lateral") from the estimate or the photos; left and right never agree | minor (+ `zone_mismatch` signal 0.15) | human review |
 | Amount differs by more than 25% (same currency only: EUR with EUR, MAD with MAD) | minor | human review |
 | No checkable fact, a Darija statement with fewer than two, or Darija without the Darija model | `audio_not_checked`, blocking | human review (a handler listens) |
 | Recording silent, undecodable or not transcribed | unusable attachment, not blocking | unchanged |
@@ -358,6 +414,19 @@ on the 8 French and English statements and 31% on the Arabic-voiced Darija one. 
 is the noisy recording (10 dB SNR): the transcript degraded (confidence 0.69, "17" heard as "10"),
 so the claim went to human review instead of being approved. That is the safe direction, and the
 label was not changed to hide it.
+
+**In the demo.** In the Claim view, the sidebar panel **🎙️ Add a recorded statement (live)**
+attaches a microphone recording or an audio file to the open claim, and the whole pipeline runs
+again on it: transcript, facts, comparison with the form, decision with citations, and the cited
+seconds play back. The button **🎤 Live statement** opens the written declaration behind the
+recording scripts (`CLM-DAR-001`: 17 November 2026, collision while parking, left side, 18 500 MAD),
+so saying scenario S1 gives an automatic decision and S2 (another date) a fraud review. The set
+**Darija statements (real voices)** also lists every recording put in `data/audio-real/` (named
+`DAR-S<n>-<A|B|C>-<speaker>-<place>`), with the route its scenario expects shown above the
+decision. Recordings stay on the machine. Transcription needs the speech models, so it runs live
+only where they are installed; elsewhere the recording is attached and marked as not analysed.
+The app keeps each transcript in memory, so clicking around a claim does not run the models again
+(about 7 s for a 28 s Darija statement on an M4 Pro, then instant).
 
 **Limits.** Text-to-speech voices are much cleaner than real phone calls; accuracy on real claim
 calls is not measured. Darija facts are tested on written scripts and on one synthetic voice, not
