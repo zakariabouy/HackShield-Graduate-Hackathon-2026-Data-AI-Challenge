@@ -93,18 +93,32 @@ def _transcript(path: Path, case: dict) -> dict:
             "duration": seconds, "segments": segments}
 
 
+def _from_darija_model(case: dict) -> bool:
+    """True when the recorded run read facts from an Arabic-script transcript, which only the Darija model allows."""
+    text = case.get("transcript") or ""
+    facts = [e for e in case.get("audio_evidence", []) if not e.endswith(("-transcript", "-not-checked"))]
+    return bool(facts) and audio_agent.arabic_script_share(text) > 0.5
+
+
 def analyse_audio(att, store):
     case = _case_for(Path(att.path)) if _real_backend() == "none" else None
     if case is None:
         return _real_analyse(att, store)
-    saved = audio_agent.backend, audio_agent.transcribe, audio_agent.darija_model
+    saved = audio_agent.backend, audio_agent.transcribe, audio_agent.darija_model, audio_agent.darija_transcribe
     audio_agent.backend = lambda: "replay"
     audio_agent.transcribe = lambda p: _transcript(Path(p), case)
     audio_agent.darija_model = lambda: None
+    if _from_darija_model(case):
+        # The recorded transcript is the Darija model's: replay that model too, so that the facts
+        # are read from it here exactly as they were on the team's machine.
+        text = case["transcript"]
+        audio_agent.darija_model = lambda: audio_agent.DARIJA_MODEL
+        audio_agent.darija_transcribe = lambda p, model: {"text": text, "tokens": len(text.split()),
+                                                          "max_tokens": 10 * len(text.split()) + 20}
     try:
         return _real_analyse(att, store)
     finally:
-        audio_agent.backend, audio_agent.transcribe, audio_agent.darija_model = saved
+        audio_agent.backend, audio_agent.transcribe, audio_agent.darija_model, audio_agent.darija_transcribe = saved
 
 
 def install() -> bool:

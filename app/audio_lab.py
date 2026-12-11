@@ -36,14 +36,14 @@ def _engine_panel() -> None:
         import mlx.core as mx
 
         info = mx.device_info()
-        cols[0].metric("Inference engine", "MLX (Apple)", help="Apple's array framework; runs the models on the GPU through Metal.")
-        cols[1].metric("Device", f"{info.get('device_name', '?')} · GPU", help=str(mx.default_device()))
-        cols[2].metric("Unified memory", f"{info.get('memory_size', 0) / 2**30:.0f} GB")
+        cols[0].metric("Inference engine", "MLX (Apple)", help="Apple's array framework; runs the models on the GPU through Metal.", border=True)
+        cols[1].metric("Device", f"{info.get('device_name', '?')} · GPU", help=str(mx.default_device()), border=True)
+        cols[2].metric("Unified memory", f"{info.get('memory_size', 0) / 2**30:.0f} GB", border=True)
         cols[3].metric("GPU memory held by models", f"{mx.get_active_memory() / 2**30:.2f} GB",
-                       help="Grows when a model is loaded; stays while the app runs.")
+                       help="Grows when a model is loaded; stays while the app runs.", border=True)
     elif engine == "faster-whisper":
-        cols[0].metric("Inference engine", "CTranslate2 (faster-whisper)")
-        cols[1].metric("Device", "CPU or NVIDIA GPU")
+        cols[0].metric("Inference engine", "CTranslate2 (faster-whisper)", border=True)
+        cols[1].metric("Device", "CPU or NVIDIA GPU", border=True)
     else:
         from app import audio_replay
 
@@ -195,7 +195,6 @@ def _evidence_card(ev: dict, path: Path) -> None:
 
 
 def audio_lab_view() -> None:
-    st.title("🎙️ Audio lab")
     st.caption("Run the audio agent on one recording and see what happens inside: which model runs, on which "
                "chip, how long it takes, what it hears, and the evidence it hands to the arbiter.")
     _engine_panel()
@@ -219,10 +218,10 @@ def audio_lab_view() -> None:
 
     w, d = probe.get("whisper"), probe.get("darija")
     cols = st.columns(4)
-    cols[0].metric("Audio length", f"{(w or {}).get('duration') or (len(audio) / SR if audio is not None else 0):.1f} s")
-    cols[1].metric("Whisper", f"{w['seconds']:.2f} s" if w else "—")
-    cols[2].metric("Darija model", f"{d['seconds']:.2f} s" if d else "not run")
-    cols[3].metric("Agent total", f"{probe['total']:.2f} s")
+    cols[0].metric("Audio length", f"{(w or {}).get('duration') or (len(audio) / SR if audio is not None else 0):.1f} s", border=True)
+    cols[1].metric("Whisper", f"{w['seconds']:.2f} s" if w else "—", border=True)
+    cols[2].metric("Darija model", f"{d['seconds']:.2f} s" if d else "not run", border=True)
+    cols[3].metric("Agent total", f"{probe['total']:.2f} s", border=True)
 
     # 1. Whisper
     _step("1 · Whisper listens (speech detection + French/English transcription)", bool(w))

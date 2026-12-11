@@ -25,8 +25,12 @@ def test_replay_reproduces_the_recorded_routes(replay):
     recorded = replay._recorded()
     assert len(recorded) == 11
     for claim in json.loads((AUDIO / "claims.json").read_text(encoding="utf-8")):
-        d = process_claim(claim, AUDIO, policies, use_llm=False)["decision"]
+        res = process_claim(claim, AUDIO, policies, use_llm=False)
+        d = res["decision"]
         assert f"{d['decision']}/{d['route']}" == recorded[claim["claim_id"]]["predicted"], claim["claim_id"]
+        # the same audio evidence as on the team's machine, including the facts read from the Darija statement
+        audio = [e["evidence_id"] for e in res["evidence_store_full"]["evidences"] if e["source_type"] == "audio"]
+        assert audio == recorded[claim["claim_id"]]["audio_evidence"], claim["claim_id"]
 
 
 def test_replay_never_covers_an_unknown_recording(replay, tmp_path):
