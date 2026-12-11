@@ -164,7 +164,7 @@ record the statement again.
 
 ## How this video was made
 
-1. **The scene list** follows the run-through and the video plan in [DEMO_SCRIPT.md](../DEMO_SCRIPT.md).
+1. **The scene list** follows the run-through and the video plan in [DEMO_SCRIPT.md](DEMO_SCRIPT.md).
    Each point is shown on a real case.
 2. **The recorder was built scene by scene.** After each run, a frame from every caption was
    checked: the right part outlined, the label readable, no spinner. Every missed box was fixed.

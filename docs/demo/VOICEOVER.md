@@ -96,7 +96,7 @@ without voice-over.
 > VeriClaim: every decision is cited, and a suspicion never refuses a claim: it calls a person.
 > Thank you.
 
-The figures come from [`docs/DEMO_SCRIPT.md`](../DEMO_SCRIPT.md) and
+The figures come from [`docs/demo/DEMO_SCRIPT.md`](DEMO_SCRIPT.md) and
 [`results/metrics.md`](../../results/metrics.md): hold-out of 330 claims, mean latency 8.8 ms.
 
 ## 3. Make the videos

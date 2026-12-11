@@ -250,7 +250,7 @@ test split before a bug fix). On the test split the pipeline scored 96.8% before
 refinements and 100% after, which is why that split is no longer reported as held-out.
 
 The proof for each grading criterion is listed in [docs/SCORING_EVIDENCE.md](docs/SCORING_EVIDENCE.md),
-and the demo run-through in [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md).
+and the demo run-through in [docs/demo/DEMO_SCRIPT.md](docs/demo/DEMO_SCRIPT.md).
 
 ## Retrieval and explanation quality
 
@@ -493,16 +493,25 @@ the vehicle zone, so the zone cross-check only applies to the SVG photos.
 ## Repository layout
 
 ```
-vericlaim/            pipeline package (intake, agents/, contract_rag, analysis, arbiter, citations, llm, letter, orchestrator)
-eval/                 case generator, evaluation harness, perturbation matrix
-tests/                pytest: official cases, traceability, robustness, perturbations, units, vision, audio
+README.md                      this page
+JURY_GUIDE.md                  one command or screen per grading criterion
+VeriClaim_Outliers_Report.pdf  the report
+vericlaim/            pipeline package (intake, agents/, contract_rag, analysis, arbiter, citations, guard, llm, letter, orchestrator)
 app/                  Streamlit demo
-vision/               VehiDE training / evaluation script
-data/generated/       generated dev/test cases (synthetic)
-data/audio-claims/    11 claims with a recorded statement (macOS text-to-speech, synthetic)
-results/              decisions, metrics, charts
+eval/                 case generator, evaluation harness, perturbation matrix, robustness and acceptance runs
+tests/                pytest: official cases, traceability, robustness, perturbations, units, vision, audio
+vision/               VehiDE training and evaluation scripts
+docs/                 our documentation, indexed in docs/README.md (report source, demo, robustness, acceptance)
+results/              decisions, metrics and charts, written by the evaluation scripts
+data/generated/       generated evaluation cases (synthetic)
+data/audio-claims/    11 claims with a recorded statement (text-to-speech, synthetic)
 contracts/, data/     starter kit (unchanged)
 ```
+
+The other Markdown files at the root (`BRIEF.md`, `ARCHITECTURE.md`, `DATASETS.md`, `EVALUATION.md`,
+`EVALUATOR_GUIDE.md`, `RESULTS_EXPECTATIONS.md`, `SUBMISSION.md`, `COLLABORATION.md`) and the `.docx` are
+the organisers' starter kit, left unchanged. Their original README is kept as
+[docs/STARTER_README.md](docs/STARTER_README.md).
 
 ## Limitations
 
